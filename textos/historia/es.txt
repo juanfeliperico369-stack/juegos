@@ -1,0 +1,535 @@
+== prologo
+y|visita quieto|Llegas en el último tranvía, el que no sale en ningún mapa. No recuerdas haberlo tomado. En el bolsillo tienes una ficha de cartón y un trozo de tiza.
+d|dalia habla|«Por fin. Dalia Fierro, turno de noche. Esto es el Archivo: aquí llega todo juego que alguien jugó alguna vez. Mientras alguien lo juegue, su luz sigue prendida.»
+d|dalia triste|«Anoche se nos apagaron diez salas de un golpe. Cien luces. Yo sé arreglar cables, pero esto no es de cables: hay que jugar.»
+y|visita piensa|Miras la ficha de cartón. Dice: «No le creas a la primera versión». Lo raro no es la frase. Lo raro es que está escrita con tu letra.
+== sala Arcilla|Ur, Mesopotamia · hacia 2600 a. C.
+> b|«Me llamo Balatu y copio tablillas. Cuando yo nací, este juego ya era viejo. Todos lo jugaban y por eso nadie escribía las reglas: ¿quién anota cómo se respira?»
+> b|«Un día vi a dos niños mover las fichas al azar, inventando. No estaban jugando mal: estaban solos. Esa noche escribí las reglas en barro.»
+> d|«Barro cocido, ¿sí ves? Cuatro mil años y todavía se lee. A mí se me dañó un disco duro en tres.»
+1 b|«Empieza por el camino corto. Dos personas, veinte casillas y unos dados que no le deben nada a nadie.»
+2 b|«Esto no necesita tablero: con huecos en la tierra alcanza. Por eso llegó tan lejos. Lo que no pesa viaja mejor.»
+3 d|«Fíjate en las rosetas. Una flor tallada significa: aquí nadie te toca. Todavía hoy buscamos esa casilla.»
+4 b|«Mi maestra decía que sembrar es soltar de a una. Quien suelta todo junto no siembra: bota.»
+5 y|Debajo del tablero hay otra ficha con tu letra. «Pregunta quién jugaba contigo». Nadie te ha dicho que jugaras con alguien.
+5? Una mujer trae el tablero de su padre. Le faltan dos fichas. Quiere enterrarlo con él, como se hacía antes. Es el único de su tipo que ha llegado al Archivo.
+a Pedirle que lo deje en el Archivo|Ella lo piensa mucho y acepta, con una condición: que lo usen. «Mi papá odiaba las vitrinas». Esa noche, tres desconocidos lo juegan en su nombre.
+b Ayudarle a enterrarlo|Lo envuelven en lino, sin prisa. El Archivo pierde una pieza única. Balatu copia el tablero de memoria en barro y anota: «El original está con su dueño».
+6 l|«Registro: el dado cae cuatro veces en cero. Probabilidad: una entre sesenta y cinco mil. La persona dice que es el destino. Yo digo que es martes.»
+7 b|«Hay quien usaba estas casillas para leer la suerte. A mí nunca me dijo el futuro. Me dijo, eso sí, quién hacía trampa.»
+8 d|«Oye, juegas como si ya conocieras esto. No, nada. Cosas mías. Pásame el destornillador.»
+9 b|«La semilla dorada se siembra de última. No es una regla vieja: la puse yo anoche. Si un juego deja de cambiar, ya es un fósil.»
+10 b|«Última partida de esta sala. Si se prende la luz, te hago una pregunta. Llevo mucho tiempo sin a quién hacérsela.»
+10? «Dime la verdad, tú que vienes de tan adelante», pide Balatu. «En mi ciudad, ¿todavía lo juegan?». Su ciudad es arena desde hace siglos. Pero en 2026 hay gente en todo el mundo que lo juega gracias a su tablilla.
+a Contarle todo, también lo de la arena|Se queda callado un buen rato. «Entonces la ciudad era el barro y el juego era la semilla». Se seca la cara y se ríe. «Buen cambio».
+b Decirle solo que sí, que lo juegan|Sonríe y moja el junco. Más tarde le pregunta a Dalia por qué bajaste la mirada. Ella le dice que tenías sueño.
+== sala Reinos|Persia, Córdoba, Salamanca · del año 600 al 1500
+> d|«Segunda sala. Aquí huele a madera y a gente que pierde en silencio.»
+> m|«Buenas noches. Me dicen Merma. Mi trabajo es hacer espacio. No me mires así: un archivo que lo guarda todo es una bodega con buena iluminación.»
+> b|«No le creas todo. Pero tampoco le creas nada: a veces acierta, y es lo peor que tiene.»
+1 d|«Problemas cortos para calentar la mano. Una sola jugada buena; las demás parecen buenas, que es distinto.»
+2 y|Un cuadro partido en pedazos que se deslizan. Al ordenarlos aparece una acera con números pintados. ¿Quién guarda la foto de una acera?
+3 b|«Este juego cruzó tres idiomas y dos religiones. En cada frontera le cambiaron una pieza. La dama antes caminaba de a una casilla.»
+4 m|«Cuidado: algunas de estas mesas no tienen solución. En 1880 hubo quien perdió el sueño con una. Reconocer lo imposible también es resolver.»
+5 m|«Mira ese estante. Cuarenta tableros casi iguales. ¿De verdad hacen falta los cuarenta?»
+5? El estante se está venciendo. Hay cuarenta versiones del mismo juego y cada una cambia un detalle mínimo. Merma propone conservar la mejor y soltar las demás.
+a Guardar las cuarenta|Refuerzas el estante con tablas del piso. Cruje toda la noche. Al amanecer descubres que la número 31 tiene una regla para jugar con una persona ciega.
+b Quedarse con una sola|El estante respira. Merma envuelve las otras treinta y nueve y no las bota: las reparte en el tranvía. «Hacer espacio no es destruir», dice. «Ojalá lo entendieran».
+6 d|«Este final lo jugaba una máquina en 1912. No era magia ni un señor escondido. Bueno, hubo otra que sí tenía un señor escondido.»
+7 y|Otra ficha con tu letra, metida entre dos piezas: «Él siempre pedía las negras». ¿Él?
+8 l|«Una torre y un rey contra un rey. Resultado conocido desde hace siglos. Las personas lo siguen jugando. No es un error: lo revisé.»
+9 b|«Un rey no vale por lo que hace. Vale porque los demás dejan de jugar cuando cae. Piénsalo cuando conozcas a uno.»
+10 m|«Si ganas esta, te dejo en paz una sala entera. Palabra de quien bota cosas.»
+10? Una niña llega corriendo: le ganó a su abuelo, campeón del pueblo. El abuelo, detrás de ella, te guiña el ojo. Se dejó ganar. «¿Cierto que jugué muy bien?», te pregunta ella.
+a Decirle que su abuelo se dejó|Se pone roja, después seria. «Entonces enséñame a ganarte de verdad», le dice al viejo. Juegan hasta tarde. Pierde once veces y no llora ninguna.
+b Decirle que jugó muy bien|Se le ilumina todo. El abuelo te aprieta la mano al pasar. Años después ella dejará ganar a alguien, y ese día va a entender.
+== sala Feria|Bogotá, París, Nueva York · 1900 a 1942
+> d|«¡Mi sala! Aquí todo suena, todo brilla y todo te saca una moneda. Mi abuela arreglaba pianolas en ferias de pueblo.»
+> d|«La música viene en rollos de papel con huecos. Un hueco es una nota. O sea que tocaban con lo que faltaba.»
+> m|«Bonita frase para una sala con goteras.»
+1 d|«Tira y siente la mesa. Si la empujas mucho, se enoja: eso se llama falta, y se la inventó alguien cansado de los que le daban patadas.»
+2 d|«Toca solo cuando la nota llegue a la raya. Ni antes por miedo ni después por duda.»
+3 l|«La bola cae siempre. El objetivo no es que no caiga. El objetivo es que tarde. Consulta: ¿esto describe el juego o a las personas?»
+4 y|El rollo trae un nombre borrado con navaja. Debajo, a lápiz: «para T., que se duerme con esta».
+5 d|«A las máquinas de bola las prohibieron en Nueva York en 1942. El alcalde salió en la foto dándoles con un mazo. En serio.»
+5? Aparece una máquina que alguien escondió en un sótano durante la prohibición. El hijo de quien la escondió quiere restaurarla y ponerla en un café, donde se va a gastar. En el Archivo duraría para siempre.
+a Conservarla en el Archivo|Queda impecable, detrás de un cordón. Los domingos él viene, se quita el sombrero y juega una sola bola. Dalia hace como si no viera.
+b Dejar que se la lleve al café|En seis meses tiene dos patas nuevas, una quemadura de cigarrillo y una cola de gente. No le queda una pieza original, y está más viva que nunca.
+6 d|«¿Ya viste que Merma tararea? Dile y te lo niega. Pero tararea.»
+7 b|«En mi tiempo la música se iba con quien la tocaba. Guardarla en papel me parece un abuso. Un abuso hermoso.»
+8 m|«Yo también tuve un juego preferido. No, no te voy a decir cuál. Sigue jugando.»
+9 d|«Un turno más y prendemos toda la feria. Si se va la luz del barrio, tú no estabas aquí.»
+10 y|Al fondo del salón, un espejo que deforma. Por un segundo ves dos figuras: la tuya y otra más bajita, con gorra.
+10? Un señor asegura que su abuela compuso el vals más famoso de la pianola y murió sin crédito. Los papeles dicen otra cosa: ella solo perforó el rollo. Él ya mandó a hacer la placa.
+a Mostrarle los papeles|Los lee dos veces. Al otro día cambia la placa: «Aquí trabajó Inés, que perforó a mano ciento doce rollos». La gente se detiene más con esta que con cualquier otra.
+b No decirle nada|La placa queda preciosa. Lumbre la registra como «dato no confirmado». Él la visita cada sábado con flores para una compositora que nunca existió y una abuela que sí.
+== sala Válvulas|Londres y Cambridge · 1951 y 1952
+> l|«Buenas noches. Soy Lumbre. Me construyeron para una feria. Sé jugar un solo juego y no sé perderlo. No es orgullo: es aritmética.»
+> d|«La gente hacía fila para retarla. Ella ganaba y prendía las lamparitas. Hubo un señor que volvió once veces.»
+> l|«Doce. La última no jugó. Se sentó a mirar las lámparas.»
+1 l|«Regla: quita las que quieras, de un solo montón. Pista: mira las lámparas de abajo. No le digas a nadie que te ayudé.»
+2 l|«Cuatro en línea. Puedes voltear el tablero una vez. Yo pedí esa regla. Quería saber qué se siente cuando el piso cambia.»
+3 m|«Una máquina que siempre gana no juega: atiende público. Que conste que me cae bien.»
+4 l|«Consulta. Cuando pierdes, tu temperatura sube, haces ruido y quieres repetir. ¿Es una falla?»
+5 l|«He detectado en mi memoria un sector que no uso. Contiene al señor de las doce visitas.»
+5? Lumbre va lenta. Para funcionar bien necesita liberar memoria, y lo único que sobra es el registro del señor que la visitó doce veces. Te pide que decidas: ella no sabe pesar esas cosas.
+a Que lo conserve, aunque sea lenta|«Entendido». Ahora tarda cuatro segundos en responder. Dalia dice que así parece que pensara. Lumbre contesta, cuatro segundos después: «Parece».
+b Que lo suelte y siga ligera|Las lámparas parpadean. «Listo. Soy un treinta por ciento más rápida». Al rato pregunta por qué hay una silla frente a ella. Nadie la mueve.
+6 l|«Si sumas los montones en binario y da cero, quien juega pierde. Lo sé desde que nací. Nadie me preguntó si quería saberlo.»
+7 d|«En Cambridge hicieron otro juego en un computador del tamaño de un cuarto. Lo jugaron unas pocas personas y después lo desarmaron. Así, sin más.»
+8 y|Tu letra, en una tarjeta perforada: «A él le gustaba perder conmigo. Tardé años en darme cuenta».
+9 l|«Practiqué perder. Es difícil: hay que escoger el error sin que se note. Las personas lo hacen con los niños todo el tiempo.»
+10 l|«Última partida. Si gano, no es personal. Si pierdo, tampoco, pero lo voy a guardar en un sector especial.»
+10? «Después de la feria me apagaron», dice Lumbre. «Mi registro termina ahí. ¿Qué pasó conmigo?». En la carpeta dice que la desarmaron y usaron sus piezas en otras cosas. Nadie sabe en cuáles.
+a Leerle la carpeta|«Entonces soy piezas en otras máquinas». Cuatro lámparas se prenden, una por una. «Eso explica por qué a veces tengo la sensación de estar en otra parte».
+b Decirle que la guardaron con cuidado|«Gracias». Una lámpara titila. «Tu voz subió medio tono al decirlo. Lo registro como un regalo».
+== sala Fósforo|Long Island y Massachusetts · 1958 a 1972
+> d|«Baja la voz, que aquí todo es verde y todo vibra. Un físico hizo tenis en un osciloscopio para que las visitas no se aburrieran. Nunca lo patentó.»
+> m|«Porque no creyó que fuera importante. Casi nada importante lo parece ese día. Por eso mi trabajo es tan antipático.»
+> y|En la pantalla hay dos barras. Una es tuya. La otra se mueve sola, muy despacio, como si esperara a alguien.
+1 d|«Dos barras y un punto. No hay historia, no hay personajes. Y aun así te vas a enojar con ese punto.»
+2 d|«Naves alrededor de una estrella. La hicieron estudiantes de noche y la regalaron. La fueron copiando de computador en computador, por puro gusto.»
+3 l|«La pelota no quiere nada. Sin embargo, la llamaste traicionera. Lo anoté.»
+4 b|«La estrella jala a todos por igual. El que se salva no es el más fuerte: es el que aprende a caer de lado.»
+5 m|«Esa segunda barra lleva años encendida. Gasta. Alguien se fue en la mitad de una partida.»
+5? La partida quedó empatada a cuatro y nadie volvió. La máquina no puede usarse mientras siga abierta. Puedes dejarla en pausa para siempre o cerrarla y que la usen otras personas.
+a Dejarla en pausa|Le cuelgas un cartel: «Ya vuelvo». Las visitas preguntan quién. Con el tiempo, el cartel se vuelve la pieza más fotografiada del Archivo.
+b Cerrarla y abrir la fila|Escribes el marcador en un papel, 4 a 4, y lo pegas al costado. Esa tarde, dos niñas empatan a cuatro sin haberlo leído.
+6 d|«Yo aprendí electrónica con uno de estos. Mi papá se iba y yo seguía. Le ganaba a la pared, que era muy mala perdedora.»
+7 y|En el vidrio, por dentro del polvo, hay dos letras escritas con el dedo: tu inicial y una T.
+8 m|«Te voy a decir algo sin cobrarte: no todo lo que se apaga se pierde. Hay cosas que alguien pidió apagar.»
+9 l|«La segunda barra respondió a tu saque hace un momento. No había nadie conectado. Repito: no había nadie.»
+10 d|«Se está prendiendo todo el piso. Juega, juega, que esto no pasa seguido.»
+10? Una señora trae la consola de su esposo, que ya murió. Quiere saber si la partida guardada es de él. Lumbre la revisa: no quedó nada; esas máquinas no guardaban partidas.
+a Explicarle que no guardaban nada|Asiente despacio. Después señala el control: el botón de la izquierda está gastado. «Siempre se movía para ese lado». Eso sí quedó.
+b Decirle que sí, que es de él|Se sienta y juega contra la máquina toda la tarde, comentándole las jugadas. Cuando se va, el puntaje no queda guardado. Ella no lo sabe.
+== sala Fichas|Salones de maquinitas · 1976 a 1986
+> d|«Tápate los oídos y ábrelos. Esto es un salón de maquinitas. La alfombra pega, el aire también, y la plata del mercado se fue por esa ranura.»
+> m|«Aquí todo está hecho para que pierdas a los tres minutos y pagues otra vez. A mí me dicen mala, pero esto lo inventó gente muy querida.»
+> d|«Y para que un pelado sin plata fuera famoso en su barrio con tres letras. Las dos cosas son ciertas, Merma.»
+1 y|La tabla de puntajes de la primera máquina está llena. El tercer lugar dice TEO.
+2 d|«Come, crece y no te muerdas. Es el resumen de la adolescencia.»
+3 l|«Cada pared rota hace la siguiente más rápida. Consulta: ¿por qué lo llaman premio?»
+4 d|«Un truco viejo: manda la bola detrás de la pared y deja que trabaje sola. El que lo descubrió se lo contó a todo el mundo. Así eran.»
+5 y|El segundo lugar también dice TEO. El primero son tus iniciales. La fecha está rayada.
+5? El dueño del salón cierra mañana. Tiene una sola máquina que todavía enciende y dos ofertas: un coleccionista que la guardará perfecta, sin usarla, y el colegio del barrio, que la va a acabar en un año.
+a Al coleccionista|La máquina envejece sin una raya. De vez en cuando él la prende, a solas, y le pide perdón por no jugarla. Existe. Eso también cuenta.
+b Al colegio del barrio|Dura catorce meses. Una de las que jugó en ella estudia ingeniería y conserva el botón rojo pegado al computador. No sabe explicar por qué.
+6 m|«¿Sabes cuántas de estas máquinas quedan funcionando? Yo sí. Por eso duermo mal.»
+7 b|«En la tabla de puntajes hay nombres de tres letras. En la mía también: contaba quién debía cebada. No hemos cambiado tanto.»
+8 d|«Teo. ¿Te suena? Te pregunto porque pusiste una cara. No me digas si no quieres. Aquí todos llegamos con algo.»
+9 y|Te acuerdas de golpe: una gorra roja, una moneda para dos, la mitad del turno cada uno. No te acuerdas de la cara.
+10 d|«Última ficha. La que se guarda en la media.»
+10? Encuentran la libreta del campeón del salón. Su récord, el que todos admiran, lo hizo con un truco: dejó la máquina prendida un fin de semana entero. Mañana le van a hacer un homenaje.
+a Contar cómo lo hizo|Hay silencio, y después él se ríe: «Cuarenta años esperando a que alguien preguntara». Cuenta el truco completo. Es la mejor parte del homenaje.
+b Dejar el récord como está|El homenaje sale perfecto. Al final él se te acerca: «Tú leíste la libreta». Te da su vieja ficha de la suerte y se va sin decir más.
+== sala Cartucho|Salas de estar · 1977 a 1990
+> d|«Ahora los juegos viven en la casa. Se soplan los cartuchos aunque no sirva para nada. No sirve, ¿oíste? Pero igual todos soplamos.»
+> y|Hay un televisor prendido y dos cojines en el piso. Uno está aplastado, como si alguien se acabara de parar.
+> m|«Esta sala no me gusta. No por la sala. Por ti.»
+1 d|«Un castillo, tres llaves y una sola mano libre. Escoger qué cargas es todo el juego.»
+2 y|«Tú llevas el farol y yo miro el mapa». La frase te llega completa, con voz y todo. ¿Quién la dijo?
+3 b|«El que hizo un castillo como este no podía firmarlo: la empresa se lo prohibió. Entonces escondió su nombre en un cuarto secreto. Yo hice lo mismo en una tablilla.»
+4 l|«El laberinto cambia, los que te persiguen tienen carácter distinto. Uno es valiente, otro calcula, otro duda. El cuarto se parece a ti.»
+5 m|«Deja de buscar en los cuartos oscuros. Te lo pido yo, que nunca pido nada.»
+5? Detrás de un panel hay un cartucho sin etiqueta. Dalia dice que si lo prenden puede dañarse para siempre. Merma dice que por algo no tiene etiqueta. Solo se puede leer una vez.
+a Guardarlo sin prenderlo|Le pones una etiqueta que dice «Todavía no». Queda en un cajón tibio, junto a los fusibles. A veces, al pasar, la mano se te va sola hacia el cajón.
+b Prenderlo, aunque se pierda|Corre once segundos: dos muñecos de palitos, una acera, un número tres. Después, estática. Dalia no dice nada y te pasa un café.
+6 y|Ficha con tu letra: «Si estás leyendo esto, volviste. No es la primera vez. Pregúntale a Merma por el cajón 71».
+7 m|«¿El cajón 71? Todos los cajones tienen número. No todos tienen dueño vivo y de pie delante de mí.»
+8 d|«Yo no te conocía de antes, te lo juro. Pero la primera noche ya sabías dónde quedaba el interruptor.»
+9 l|«Registro de visitas: tu huella aparece hace once años. Entraste con algo en la mano. Saliste sin nada.»
+10 y|El último cuarto del castillo tiene tu puerta. Literalmente: es la puerta de la casa donde creciste.
+10? Merma por fin habla: «Ya estuviste aquí. Trajiste un juego y pediste olvidarlo. Yo cumplí». Dalia se vuelve hacia ti: «¿Es verdad?». Algo en ti ya lo sabía.
+a «Sí. Creo que es verdad»|Decirlo en voz alta pesa menos de lo que pensabas. Dalia arrima una silla. «Bueno. Entonces no estamos buscando un juego. Estamos buscando por qué».
+b «No sé de qué habla»|Dalia te mira un segundo de más y asiente. «Está bien. Cuando sepas, me cuentas». Merma cierra el cajón con un cuidado que no le conocías.
+== sala Escritorio|Oficinas y cuartos de estudio · 1989 a 2001
+> m|«Mi oficina. Pasa. Aquí la gente jugaba a escondidas del jefe. Fue el juego más jugado del mundo y nadie lo ponía en la hoja de vida.»
+> m|«Te debo una explicación. Yo no destruyo juegos. Guardo los que alguien pidió olvidar. Alguien tiene que cargarlos mientras tanto.»
+> y|Las paredes son cajones. Miles. Cada uno con un número y, debajo, una palabra: «todavía».
+1 m|«Empuja las cajas a su sitio. Solo se empuja, no se jala. Bueno, hay una cuerda. Una. En la vida real tampoco dan más.»
+2 m|«Aquí nunca hay que adivinar. Todo lo que explota avisa antes. Ojalá la gente viniera con números en los bordes.»
+3 d|«¿Sabes qué es lo peor? Que tiene razón. Yo llevo años peleando con ella y es la única que se sabe el nombre de cada cosa.»
+4 l|«Cincuenta y una veces abriste la casilla segura antes que la obvia. Prefieres saber a ganar. Lo digo sin juicio.»
+5 m|«Abre este. No es el tuyo. Es para que entiendas de qué trabajo.»
+5? En el cajón hay un juego que un muchacho hizo para pedirle perdón a un amigo. Nunca lo envió. Pidió olvidarlo hace veinte años. El amigo, por casualidad, visitó el Archivo la semana pasada.
+a Mantenerlo guardado: él lo pidió|Merma vuelve a cerrar el cajón. «Gracias por no hacerte la heroína ni el héroe», dice. Debajo de «todavía» anota la fecha, por si un día vuelve.
+b Hacérselo llegar al amigo|Llega sin remitente. Tres semanas después aparecen los dos en la puerta, canosos, discutiendo por quién hizo trampa en 1998. Merma finge que está ocupada.
+6 y|Le preguntas por el tuyo. «Cajón 71», dice. «Pero no te lo puedo dar yo. Las cosas olvidadas solo se abren por dentro.»
+7 m|«Yo también pedí olvidar uno. Fui la primera. Por eso me quedé: para que alguien supiera dónde estaban.»
+8 b|«Yo escribí para que nadie olvidara. Ella guarda para que alguien pueda. Creo que somos el mismo oficio con distinta letra.»
+9 d|«Me contaron que Merma tararea un vals de pianola. El del rollo borrado. Te lo dejo ahí.»
+10 m|«Resuelve este y te digo lo que sé. No es mucho. Me pediste que no lo mirara y no lo miré.»
+10? «Eran dos cojines, dos nombres en una tabla y una acera», dice Merma. «Peleaste con alguien. No se murió, tranquilízate. Se fue lejos y ninguno llamó». Te pregunta: «¿Te duele o se te pasó?».
+a «Me duele»|«Bien», dice, y por primera vez se sienta. «Lo que duele todavía está vivo. Lo otro lo guardo en el sótano».
+b «Se me pasó»|«Ajá». Abre un cajón, saca un pañuelo y lo deja en la mesa sin mirarte. «Es para el polvo», aclara.
+== sala Bolsillo|En la palma de la mano · 2007 hasta hoy
+> d|«La sala más llena y la que más se apaga. Salen miles de juegos al día y la mayoría dura una semana. Aquí Merma y yo trabajamos juntas, aunque no lo digamos.»
+> y|Hay millones de pantallas pequeñas. En todas alguien juega a solas. En una, abajo a la izquierda, un hombre con gorra roja juega con el sonido apagado.
+> l|«Coincidencia del rostro: insuficiente. Coincidencia de la gorra: total.»
+1 d|«Pon las piezas y despeja. Y mira: las tres que te tocan salieron de una bolsa barajada. Este no te hace trampa. No todos pueden decir lo mismo.»
+2 y|El hombre de la gorra pierde, sonríe y vuelve a empezar. Reconoces esa forma de perder.
+3 l|«La torre cae sola. Tu única decisión es cuándo no estorbar. Dalia dice que eso es criar hijos.»
+4 m|«Mira cómo lo hicieron: un premio cada tantos segundos, para que nadie suelte. No los juzgo. Bueno, sí. Un poco.»
+5 y|Una notificación en la pantalla de él: «¿Seguir jugando?». Tarda mucho en contestar.
+5? Un juego va a apagar sus servidores a medianoche. Quedan doce personas conectadas, sentadas en una plaza dibujada. Puedes copiar el mundo entero al Archivo, vacío, o acompañarlas y dejar que termine.
+a Copiar el mundo, aunque quede vacío|A las doce y un minuto caminas por la plaza en silencio. Todo está: los bancos, la fuente, la hora detenida. Alguien dejó un sombrero en el piso, a propósito.
+b Acompañarlas hasta el final|Cuentan chistes. Alguien pone música. A las doce la pantalla queda negra y nadie se desconecta de la llamada hasta las tres de la mañana.
+6 b|«Tanta gente jugando sola al mismo tiempo. En Ur también había ruido, pero uno sabía de quién era.»
+7 d|«Oye. ¿Y si no lo buscamos? ¿Y si le mandas algo para que él te encuentre?»
+8 m|«Te traje esto. Estaba dentro del cajón, pero por fuera. No sé explicarlo.» Es un trozo de tiza azul.
+9 y|Pones la tiza en la mesa junto a la que traías en el bolsillo. Eran la misma. Alguien la partió en dos.
+10 l|«He calculado la distancia entre tu pantalla y la de él. Son ocho mil kilómetros, o un mensaje. Las unidades no coinciden.»
+10? Escribes un mensaje. Puedes contarle todo, también que te tardaste once años por orgullo, o mandarle un saludo sencillo, como si nada, para no abrumarlo.
+a Escribirle todo|Queda larguísimo y mal puntuado. No lo mandas todavía. Pero ya existe, y eso cambia el tamaño del cuarto.
+b Escribirle «¿todavía juegas?»|Dos palabras y un signo. Dalia lo lee y dice que es lo más cobarde y lo más bonito que ha visto en un mes. No lo mandas todavía.
+== sala Espejo|Ningún lugar · ahora
+> y|La última sala está vacía. Hay un espejo, un piso liso y el cajón 71, abierto por dentro.
+> m|«Ya puedes mirar. Yo me volteo.»
+> y|En el cajón no hay ningún juego. Hay una frase con tu letra: «Lo inventamos los dos. Si lo recuerdo solo yo, no es el mismo».
+1 l|«Preguntas sin respuesta correcta. Son mis preferidas: por fin algo que no puedo ganar.»
+2 l|«Mide cómo te fue hoy. Nada más. Quien te diga que un número te resume, está vendiendo números.»
+3 y|El espejo pregunta. No juzga: repite. Es más incómodo.
+4 m|«Yo dudaría de quien conteste rápido.»
+5 y|Las viejas fichas con tu letra, puestas en fila, hacen una sola frase: «No le creas a la primera versión. Pregunta quién jugaba contigo. Él siempre pedía las negras.»
+5? Puedes contarle a los demás el juego que inventaron ustedes, para que quede en el Archivo, o dejar que siga siendo solo de los dos.
+a Contarlo, para que quede|Balatu alista el barro. Dalia, la libreta. Lumbre, un sector entero. Merma no saca nada: se queda escuchando, que es su manera de anotar.
+b Que siga siendo de los dos|Nadie insiste. Balatu guarda el junco. «Hay reglas que se escriben para que todos jueguen», dice, «y otras que se callan para que sigan siendo un juego».
+6 l|«Último examen. Si te equivocas no pasa nada. Lo aprendí contigo: perder ocupa muy poca memoria.»
+7 b|«Me preguntaste si valió la pena escribir. Mira cuánta gente vino.»
+8 d|«Se prendieron noventa y dos luces. Faltan ocho, y yo no tengo repuestos. Tienes tú.»
+9 b|«Mi juego, para despedirnos. Tú empiezas. Yo ya empecé hace cuatro mil años.»
+10 y|El piso liso es una acera. Tienes la tiza completa en la mano. Falta decidir las reglas.
+== tiza
+Lo inventaron en la acera, una tarde sin luz en el barrio. No tenía nombre. Cada día le cambiaban tres reglas y esas mandaban hasta que oscureciera. Escoge las tres de hoy y escribe un mensaje. Tu cápsula se puede enviar: quien la reciba puede jugar tu juego con una tiza de verdad.
+== epilogo gv
+y|Mandas la cápsula con todo: las reglas, los once años y el perdón. El Archivo guarda una copia. Las cien luces se quedan prendidas.
+d|«Llegó respuesta», dice Dalia. Es una foto: una acera, tiza azul, un número tres torcido. Debajo: «Te faltó una regla. Vengo y te la explico».
+b|Balatu cuece la última tablilla y te deja firmarla. «Verdad y barro», dice. «Con eso alcanza para otros cuatro mil años».
+y|Vuelves en el tranvía. En el bolsillo, una ficha nueva con tu letra: «Esta versión sí créetela».
+== epilogo gc
+y|Mandas la cápsula con las reglas y una frase corta, sin reclamos. No cuentas lo de los once años. El Archivo guarda la copia con una nota: «Falta una parte».
+d|La respuesta llega a los tres días: «Yo también me tardé. ¿Las negras siguen siendo mías?». Dalia tiene que ir a revisar unos cables. Vuelve con los ojos rojos.
+m|Merma no cierra el cajón 71: le cambia la palabra. Donde decía «todavía» ahora dice «casi».
+y|Vuelves en el tranvía. No se dijeron todo. Pero hay partida el domingo, y esas cosas a veces se dicen jugando.
+== epilogo sv
+y|Mandas la cápsula con toda la verdad y le pides al Archivo que no guarde copia. Dalia protesta. Merma le pone la mano en el hombro.
+l|«Confirmo borrado. Noventa y nueve luces encendidas. La número cien está fuera del edificio. Es la primera vez que registro una luz afuera».
+y|Teo contesta con una llamada. Hablan de todo menos del juego, hasta que él dice: «¿Trajiste tiza?».
+m|«Así se suelta algo», te dice Merma en la puerta del tranvía. «No botándolo. Entregándolo». Y tararea, sin disimular, el vals del rollo borrado.
+== epilogo sc
+y|No mandas ninguna cápsula. Compras un pasaje. Dejas la tiza sobre la mesa del Archivo, por si a alguien más le hace falta.
+b|Balatu pregunta si escribe algo. Le dices que no. «Entonces lo contaré mal», dice, «y cada vez distinto. También así se salvan las cosas».
+y|Teo abre la puerta. Más canoso, la misma gorra. Se miran. Ninguno dice nada importante. Él señala la acera con la cabeza.
+d|En el Archivo, Dalia ve prenderse la luz número cien sin que nadie esté jugando adentro. No la reporta. La mira un rato y se toma el café.
+== dilemas
+@ agua|-|puerta,edificio|visita.piensa,dalia.senala
+t La compuerta
+x El río crece de noche. Si no haces nada, el agua entra a cinco casas. Si mueves la compuerta, se salva esa cuadra y se inunda una sola casa, que estaba a salvo. No hay tiempo de avisar.
+a Mover la compuerta|Cinco familias duermen secas. La sexta pregunta por qué fue la suya. No tienes una respuesta corta.|c
+b No tocarla|El agua hace lo que iba a hacer. Tú no escogiste a nadie. Esa frase te acompaña mucho tiempo.|d
+c Se pierde menos si se inunda una casa que si se inundan cinco.
+d No está bien usar a una familia como medio, aunque sirva a otras.
+u ¿Quién vive en la sexta casa? Antes de sumar, hay que saberlo.
+l Nadie te dio permiso para decidir por esa familia.
+@ agua2|agua|puerta,cama|visita.piensa,balatu.quieto
+t La compuerta, otra vez
+x Es el mismo río y la misma compuerta. Esta vez sabes de quién es la casa que se inundaría: es la de tu hermana, que está de viaje. Las otras cinco son de personas que no conoces.
+a Mover la compuerta|Llamas a tu hermana antes de que lo haga otra persona. Ella guarda silencio y luego pregunta por el perro del vecino.|c
+b No tocarla|Nadie te reclama, porque nadie sabe que estabas ahí. Tú sí sabes.|u
+c Los números no cambiaron: siguen siendo cinco contra una.
+d Una regla que solo vale con extraños no es una regla.
+u Es normal que los nuestros pesen más. Lo difícil es decir cuánto.
+l La casa es de ella, y ella no está para opinar.
+@ robot|-|robot,cama|teo.sentado,visita.piensa
+t La pregunta de las cinco
+x Un robot acompaña a una señora que está perdiendo la memoria. Todas las tardes ella pregunta a qué hora llega su esposo, que murió hace ocho años. Cada vez que oye la verdad, la sufre como si fuera la primera. ¿Qué debería contestar?
+a «Hoy se demora un poco»|Ella sirve dos cafés. La tarde es tranquila. El robot registra: «Mentira número 214. Pulso normal».|uc
+b La verdad, con cuidado|Llora, pide que le cuenten cómo fue y se duerme de la mano del robot. Mañana habrá que empezar de nuevo.|d
+c El dolor se repite y no enseña nada, porque se olvida. Evitarlo suma.
+d Si dejamos que las máquinas mientan por bondad, alguien definirá qué es bondad.
+u Quizá no pregunta por la hora. Quizá dice que se siente sola.
+l Tiene derecho a su propia vida, incluida la parte que duele.
+@ robot2|robot|robot,silla|visita.habla,lumbre.quieto
+t La pregunta, un día claro
+x Es la misma señora y el mismo robot. Hoy amaneció lúcida. Lo mira y dice: «Yo sé que a veces me engañan. Dime ahora, que puedo entenderlo: ¿él murió?».
+a «Hoy se demora un poco»|Ella asiente despacio, como quien le sigue la corriente a un niño. No vuelve a preguntar en todo el día.|c
+b La verdad, con cuidado|«Eso creía», dice. Y pide algo más: «Cuando ya no pueda preguntar así, miénteme». El robot lo guarda.|dl
+c Una hora clara no borra las tardes que vienen. Hay que pensar en todas.
+d Quien pregunta sabiendo merece una respuesta de verdad.
+u Lo importante no es lo que se dice: es quedarse después de decirlo.
+l Está decidiendo por ella misma, tal vez por última vez.
+@ sueno|-|silla,ventana|visita.sentado,lumbre.senala
+t La silla perfecta
+x Una silla te ofrece una vida entera hecha a tu medida: amistades, logros, amores. Se siente real y nunca sabrás que no lo es. Tu cuerpo estaría bien cuidado. No hay vuelta atrás.
+a Sentarme|Es una vida preciosa. Afuera, alguien le quita el polvo a la silla los jueves.|c
+b Quedarme aquí|Afuera llueve y perdiste el bus. Te mojas de verdad.|l
+c Si lo que importa es cómo se siente vivir, esa vida gana.
+d Hay personas que cuentan contigo aquí. La silla no las borra.
+u Querer a alguien que no existe, ¿es querer?
+l Una vida que no puedes dejar no es del todo tuya.
+@ sueno2|sueno|silla,puerta|visita.alza,merma.quieto
+t La silla, al revés
+x Una mujer de bata te despierta. Dice que tu vida, toda, ocurrió en una silla como esa. Puedes volver y olvidar esta conversación, o salir a un mundo que no conoces, con otro nombre.
+a Volver a la silla|Despiertas en tu cama. Tienes la sensación de haber olvidado algo pequeño. Haces café.|cu
+b Salir|El aire huele distinto. Alguien te pasa unos zapatos. Extrañas a personas que nunca existieron, y las extrañas de verdad.|l
+c Allá te espera una vida buena. Afuera no sabes qué hay.
+d Si allá prometiste algo, ¿la promesa valía?
+u A quienes quieres les diste años. Eso no fue falso para ti.
+l Ahora que sabes, quedarte también es escoger.
+@ copia|-|puerta,reloj|visita.quieto,lumbre.habla
+t El viaje instantáneo
+x Una cabina te lee átomo por átomo, te desarma aquí y te arma idéntico en otra ciudad en un segundo. Quien llega recuerda haber entrado. Millones la usan a diario. Tienes una cita importante al otro lado del mundo.
+a Entrar|Llegas a tiempo. Revisas tus manos. Son tus manos. ¿No?|c
+b Tomar el avión|Doce horas, una película mala y un bebé llorando. Llegas tarde, sin ninguna duda sobre quién llegó.|d
+c Lo que valoras de ti llega completo. Nada se perdió.
+d Nadie debería desarmar a una persona, ni con su permiso.
+u Quienes te esperan no notarían la diferencia. ¿Eso tranquiliza o asusta?
+l Es tu cuerpo y tu riesgo.
+@ copia2|copia|puerta,espejo|visita.piensa,visita.piensa
+t La cabina falló
+x La cabina te armó en la otra ciudad, pero no te desarmó aquí. Hay dos personas con tu memoria. La empresa pide permiso para «terminar el proceso» contigo, sin dolor, y que siga la otra.
+a Aceptar|La otra persona sale a la calle, llama a tu casa y dice que llegó bien. Es verdad.|c
+b Negarme|Son dos. Se reparten los cumpleaños. Discuten por quién se queda con el nombre.|dl
+c Queda una vida igual a la tuya. ¿Se pierde algo?
+d Tú estás aquí, con miedo. Eso basta para que no te toquen.
+u De pronto hay alguien en el mundo que te entiende por completo.
+l El permiso que diste era para viajar, no para esto.
+@ remedio|-|caja,puerta|visita.piensa,dalia.triste
+t La farmacia cerrada
+x Tu hermano necesita esta noche un remedio que cuesta más de lo que tienes. La farmacia cerró, el dueño no contesta y tú sabes que la ventana de atrás no cierra bien.
+a Entrar y llevármelo|Dejas una nota con tu nombre y lo que alcanzas a pagar. Tu hermano mejora. El dueño encuentra la nota a las siete.|uc
+b Seguir buscando de otra forma|Golpeas en catorce puertas. En la quince te ayudan. Pudo no haber quince.|d
+c Una vida pesa más que un vidrio y una caja.
+d Si cada quien decide cuándo vale robar, la ventana ya no cuida a nadie.
+u Frente a quien amas, la ley se oye lejos.
+l El remedio es de otra persona. Tu urgencia no lo vuelve tuyo.
+@ remedio2|remedio|caja,lampara|visita.piensa,teo.triste
+t La farmacia, otra noche
+x Es la misma farmacia y la misma ventana. El remedio, esta vez, es para un desconocido que encontraste en la calle. Nadie más lo ha visto. Nadie sabría que seguiste de largo.
+a Entrar y llevármelo|Nunca sabes su nombre. Pagas la ventana en tres cuotas.|cu
+b Seguir buscando de otra forma|Llamas, corres, preguntas. Lo que pase después no depende solo de ti, y aun así te lo preguntas.|d
+c Una vida es una vida, tenga o no tu apellido.
+d Lo correcto no debería cambiar según a quién quieras.
+u El cuidado empieza cerca, pero no tiene por qué terminar ahí.
+l Ayudar con lo propio es generosidad. Con lo ajeno, es otra cosa.
+@ celular|-|celular,cama|visita.piensa
+t El celular prendido
+x Tu pareja se está bañando. Su celular se enciende sobre la cama: «¿Ya le dijiste?». No tiene clave. Llevan una semana rara.
+a Leer|Era una fiesta sorpresa. Ahora tienes que fingir sorpresa y algo más.|c
+b Voltearlo y preguntar después|Preguntas. Se demora en contestar. Lo que dice, sea lo que sea, te lo dijo a ti.|dl
+c Saber evita sufrir a ciegas. A veces es así de simple.
+d Mirar a escondidas ya es una respuesta sobre la confianza.
+u ¿Qué te da miedo encontrar? Tal vez esa sea la conversación.
+l Ese espacio es suyo, aunque la cama sea de los dos.
+@ celular2|celular|celular,puerta|visita.piensa,teo.triste
+t El celular del cuarto de al lado
+x Ahora es el celular de tu hijo de catorce años. Lleva días sin comer bien y no quiere hablar. Se enciende: «Si le cuentas a alguien, ya sabes».
+a Leer|Alguien lo estaba amenazando. Lo ayudas a tiempo. Tarda meses en volver a dejar el celular sobre la mesa.|uc
+b Voltearlo y preguntar primero|Te sientas en el piso de su cuarto hasta que habla. Son tres horas. Pudo no hablar.|dl
+c Si hay peligro, cada hora cuenta.
+d Su confianza también lo protege. Romperla tiene un costo.
+u Cuidar a alguien incluye soportar que se enoje contigo.
+l A los catorce ya hay cosas propias. ¿Todas?
+@ examen|-|libro,silla|visita.piensa,teo.habla
+t Las respuestas
+x La noche antes del examen que decide una beca, te llega un archivo con las respuestas. Nadie sabe que lo tienes. Estudiaste mucho, pero no estás seguro de que alcance.
+a Usarlas|Ganas la beca. Durante cuatro años, cada vez que te felicitan, cuentas hasta tres antes de dar las gracias.|c
+b Borrarlas|Quedas de segundo. La beca era una. Duermes bien, y con rabia.|d
+c La beca te cambia la vida y nadie se entera. ¿A quién le duele?
+d Le duele a quien queda de segundo sin saber por qué.
+u ¿Qué le dirías a tu mejor amigo si te lo contara?
+l Compites con otros que aceptaron las mismas reglas que tú.
+@ examen2|examen|libro,celular|visita.piensa,dalia.habla,teo.quieto
+t Las respuestas de todos
+x Es el mismo examen. Pero ahora sabes que el archivo le llegó a casi todo el salón y que casi todos lo van a usar. Si tú no lo usas, quedas de último.
+a Usarlas|Quedas en el montón. El profesor felicita al grupo, extrañado. Nadie se mira.|c
+b Borrarlas|Quedas de último. El único resultado verdadero del salón es el peor. Lo guardas.|dl
+c Si todos lo hacen, no usarlo solo te castiga a ti.
+d Que muchos hagan algo no lo vuelve correcto. Lo vuelve cómodo.
+u Quizá hay alguien más que tampoco quiere. Si se buscaran, serían dos.
+l Puedes decidir por ti. Con eso ya es bastante.
+@ juez|-|balanza,archivador|visita.piensa,lumbre.habla
+t El juez sin sueño
+x Una máquina decide pleitos con menos errores y menos prejuicios que cualquier persona. Es gratis y tarda un minuto. Tiene un defecto: no puede explicar por qué decide lo que decide.
+a Que decida la máquina|En un año se resuelven pleitos de toda una vida. La gente gana o pierde sin saber por qué, y se acostumbra.|c
+b Que decidan personas|Tardan. Se equivocan. Una jueza te explica la sentencia dos veces, hasta que la entiendes, y la entiendes.|dl
+c Menos errores son menos vidas dañadas. Lo demás es costumbre.
+d Una decisión sin razones no es justicia: es clima.
+u A veces lo que se necesita es que alguien te haya escuchado.
+l ¿Cómo se discute con algo que no da razones?
+@ juez2|juez|balanza,silla|visita.triste,lumbre.quieto
+t El juez se equivocó contigo
+x La máquina acaba de fallar en tu contra y sabes que se equivocó. Las estadísticas dicen que pasa una vez en diez mil. Te preguntan si el sistema debe seguir.
+a Que siga decidiendo la máquina|Pagas lo que no debías. Firmas a favor. Alguien te llama valiente y alguien te llama tonto, el mismo día.|c
+b Que decidan personas|Tu caso se revisa. Otros nueve mil novecientos noventa y nueve ahora hacen fila.|dl
+c Tu caso duele, pero sigue siendo uno.
+d Quien no puede reconocer un error no debería tener la última palabra.
+u Alguien tendría que pedirte perdón. ¿Quién?
+l Que te toque la mala suerte no te obliga a aplaudirla.
+@ bosque|-|arbol,edificio|visita.piensa,merma.senala
+t El bosque y el pueblo
+x Un pueblo sin trabajo puede vivir bien veinte años talando un bosque que tardó mil en crecer. Tienes el voto que desempata.
+a Talar|Hay escuela, hay médico, hay fiesta. En la foto de grupo, detrás, se ve un pedazo de cielo que antes no se veía.|cu
+b Conservar|Varias familias se van. Las que se quedan aprenden a vivir del bosque en pie. Tarda, y no a todas les alcanza.|d
+c Hay personas con hambre hoy. El futuro no come.
+d No es nuestro: lo recibimos y lo debemos.
+u ¿Alguien les preguntó a las que se tendrían que ir?
+l Quien vive ahí debería decidir, no un voto que viene de afuera.
+@ bosque2|bosque|arbol,cama|visita.piensa,teo.quieto
+t El bosque, cien años después
+x Es el mismo voto, con un dato nuevo: sin ese bosque, el río se secará. No ahora. En cien años. Afectará a personas que todavía no han nacido y que nunca sabrán tu nombre.
+a Talar|Votas y te vas a dormir. No hay a quién pedirle perdón. Ese es el problema.|c
+b Conservar|Nadie te da las gracias. Los que podrían hacerlo tardan un siglo en nacer.|du
+c Cien años dan tiempo para inventar una solución. O no.
+d Quien no puede reclamar es justo a quien más hay que oír.
+u Piensa en la nieta de alguien. De quien quieras.
+l No podemos vivir obedeciendo a personas que no existen.
+@ perdon|-|carta,silla|visita.sentado,dalia.triste
+t La carta de perdón
+x Alguien que te hizo mucho daño te escribe después de años. Pide perdón. No pone excusas y no pide nada más.
+a Perdonar|Contestas tres líneas. No vuelven a ser lo que eran, pero dejas de ensayar discusiones en la ducha.|uc
+b No contestar|Guardas la carta en un cajón. No la botas. Eso también es una respuesta, aunque nadie la oiga.|l
+c Cargar con la rabia también cansa a quien la carga.
+d El arrepentimiento sincero merece al menos una respuesta.
+u Perdonar no es volver. A veces es apenas soltar la cuerda.
+l Nadie te puede exigir el perdón. Si se exige, es otra cosa.
+@ perdon2|perdon|carta,celular|visita.sentado,merma.habla
+t La carta, con posdata
+x Es la misma carta. Pero alguien te cuenta que la terapeuta de esa persona se la pidió como tarea, y que lleva una lista: eres el nombre número siete.
+a Perdonar|Contestas igual. «Aunque sea tarea», escribes, «la hiciste».|u
+b No contestar|El número siete queda en blanco. Te preguntas qué hicieron los otros seis.|dl
+c Si a ti te sirve soltar, el motivo del otro importa poco.
+d Un perdón pedido para sentirse mejor no mira a quien sufrió.
+u Quizá necesitó una lista para atreverse. Hay gente así.
+l No tienes por qué ser parte del tratamiento de nadie.
+@ caja|-|caja,archivador|visita.piensa,dalia.quieto
+t La plata de la caja
+x Descubres que una compañera saca plata de la empresa, una multinacional que ni lo nota, para pagar la terapia de su hija. Es la mejor persona del equipo.
+a Callar|La niña camina en marzo. Tú sabes lo que costó y quién lo pagó.|uc
+b Contarlo|La despiden. La empresa recupera una cifra que cabe en su error de redondeo. Hiciste lo correcto y nadie se sienta contigo.|d
+c Una niña mejora y una empresa no lo siente. La cuenta es fácil.
+d Si la regla depende del tamaño de la víctima, ya no es una regla.
+u ¿Y si le hablas a ella primero?
+l No te pagan por vigilar. Tampoco por encubrir.
+@ caja2|caja|caja,mesa|visita.piensa,balatu.triste
+t La plata de la panadería
+x Es la misma compañera, la misma hija y la misma cantidad. Pero la empresa es una panadería de dos hermanos que este mes no alcanzaron a pagarse el sueldo.
+a Callar|La niña camina en marzo. La panadería cierra en abril. Nadie más une las dos fechas.|u
+b Contarlo|Los hermanos se quedan callados. Uno de ellos pregunta cuánto cuesta la terapia.|dc
+c Ahora la plata sale de alguien que también la necesita.
+d Robarle al grande o al pequeño lleva el mismo verbo.
+u Hay tres familias aquí, no una.
+l Los hermanos tienen derecho a saber en qué se va lo suyo.
+@ pan|-|mesa,fogata|visita.alza,balatu.quieto,teo.sentado
+t Tres panes
+x Hay tres panes para tres personas. Una trabajó todo el día, otra tiene hambre de varios días y la otra llegó primero. Te toca repartir.
+a Uno para cada persona|Nadie queda contento, nadie queda ofendido. La que llevaba días sin comer mira las migas.|d
+b Más para quien tiene más hambre|Come despacio, con vergüenza. La que trabajó no dice nada, y ese silencio también está en la mesa.|uc
+c El mismo pan vale más en un estómago vacío.
+d Igual para todos es lo único que no hay que explicar.
+u Nadie reparte bien sin mirar las caras.
+l La que trabajó podría decir que ese pan es suyo.
+@ pan2|pan|mesa,balanza|visita.sentado,dalia.habla,teo.triste
+t Tres panes, los tuyos
+x Son los mismos tres panes y las mismas personas. La diferencia: tú los horneaste, y eres quien trabajó todo el día.
+a Uno para cada persona|Te comes el tuyo. Está bueno. Los otros dos te miran distinto, y no sabes si te gusta.|d
+b Más para quien tiene más hambre|Partes el tuyo. Nadie te lo pidió. Sabe mejor de lo que esperabas, y es más pequeño.|uc
+c Tu cansancio cuenta. Su hambre también. Suma tú.
+d ¿Repartirías igual si no supieras cuál de los tres eres?
+u Dar lo propio es distinto de repartir lo ajeno.
+l Es tuyo. Por eso, si lo das, es un regalo.
+== casos
+llegada Llegó en el último tranvía, envuelto en papel periódico.|Lo dejaron en la puerta y tocaron el timbre dos veces.|Venía en una caja de zapatos amarrada con cabuya.|Lo entregó en persona, sin quitarse el abrigo.|Apareció en la bandeja de entradas con una nota de tres renglones.|Lo trajo alguien que no quiso sentarse.
+con su hermana menor|su mejor amigo|su abuela|un vecino al que casi no conocía|su papá, los domingos|una compañera de la escuela|alguien que conoció en un viaje|su esposo
+detalle Dalia dice que huele a café.|Lumbre encontró polvo de tres épocas distintas.|Hay una esquina gastada, siempre del mismo lado.|Alguien escribió un número en el respaldo y luego lo tachó.|Tiene un remiendo muy bien hecho.|Balatu dice que ha visto uno igual, pero triste.|Merma lo miró un segundo de más.
+nombres.0 Ninsun|Ahu|Tabni|Iltani|Sin-iddin
+nombres.1 Leonor|Yusuf|Shirin|Beltrán|Zaynab
+nombres.2 Eulalia|Aurelio|Blanche|Casimiro|Nettie
+nombres.3 Doris|Alan|Winifred|Hugo|Edith
+nombres.4 Marlene|Kenji|Ofelia|Walt|Iris
+nombres.5 Wilson|Tatiana|Beto|Sandra|Mireya
+nombres.6 Claudia|Édgar|Naoko|Rubén|Pilar
+nombres.7 Gloria|Dmitri|Mauricio|Ingrid|Stella
+nombres.8 Valentina|Samuel|Priya|Nico|Amara
+nombres.9 Alguien|Una persona|Quien firma con una equis
+lugares.0 Ur|Uruk|la orilla del Éufrates
+lugares.1 Córdoba|Isfahán|Salamanca
+lugares.2 Honda|París|Chicago
+lugares.3 Londres|Mánchester|Cambridge
+lugares.4 Long Island|Osaka|Cali
+lugares.5 Medellín|Bogotá|Barranquilla
+lugares.6 Kioto|Pereira|Sevilla
+lugares.7 Leningrado|Manizales|Ottawa
+lugares.8 Lagos|Pasto|Bombay
+lugares.9 ninguna parte|un lugar que no quiso decir
+objetos.0 una ficha de lapislázuli|un puñado de semillas secas
+objetos.1 una pieza tallada a cuchillo|un tablero doblado en ocho
+objetos.2 una moneda con hueco|un rollo de papel perforado
+objetos.3 una lámpara fundida|una tarjeta perforada
+objetos.4 una perilla de baquelita|un cable con cinta azul
+objetos.5 una ficha de salón|una botonera quemada
+objetos.6 un cartucho sin etiqueta|un control con el cable mordido
+objetos.7 un disquete rotulado a mano|una bolita de ratón
+objetos.8 una pantalla rota|un cargador que ya no sirve para nada
+objetos.9 un espejo de bolsillo|un papel en blanco
+@ h
+t {nombre} y la partida pendiente
+x {nombre}, de {lugar}, jugaba «{juego}» con {con}. Dejaron una partida a medias y nunca la retomaron. Con el juego viene {obj}.
+p Pide que alguien termine esa partida.
+a Anotar el resultado y guardarlo|El resultado queda en el libro. Al margen, Balatu escribe: «Terminada por otra persona, con permiso».
+b Escribirle para que la terminen juntos|La carta sale en el tranvía de las seis. Dos semanas después, el juego pide salir en préstamo.
+@ h
+t La trampa de {nombre}
+x {nombre} ganó una vez en «{juego}» haciendo trampa, en {lugar}. Nadie se dio cuenta. Lleva años sin poder jugarlo. Mandó {obj} como prueba.
+p Pide que alguien gane limpio, por una vez.
+a Guardar la confesión con el juego|La confesión queda en el sobre. Quien lo abra sabrá que se puede perder ganando.
+b Devolverle la confesión|Le devuelves el sobre sin abrirlo. Dalia dice que hay cosas que solo pesan mientras están cerradas.
+@ h
+t Lo que {nombre} no dijo
+x {nombre} aprendió «{juego}» solo para pasar tiempo con {con}. En realidad no le gustaba. Ahora lo extraña y no entiende por qué. Adentro encontraste {obj}.
+p Pide que alguien le explique qué tiene de bueno.
+a Explicárselo por carta|Escribes una página entera sobre las reglas y una línea sobre la compañía. Subraya la línea.
+b Mandarle una invitación en blanco|«Vale para una partida», dice la tarjeta. No tiene fecha. Vuelve firmada.
+@ h
+t El récord de {lugar}
+x En {lugar}, {nombre} tuvo durante un verano la mejor marca de «{juego}». La máquina se desconectó y el número se perdió. Solo queda {obj}.
+p Pide que alguien demuestre que era posible.
+a Escribir su nombre en la tabla|Queda en la tabla con un asterisco: «Según su palabra». Es la fila que más gente lee.
+b Dejar la tabla como está|La fila queda en blanco, con espacio. Ese espacio también dice algo.
+@ h
+t {nombre} contra el silencio
+x Durante una temporada muy mala, {nombre} jugó «{juego}» todas las noches en {lugar}. Dice que eso le salvó la vida. No quiere que suene exagerado. Mandó {obj} para dar las gracias.
+p No pide nada. Solo quiere que se juegue.
+a Contar la historia al lado del juego|Pones una tarjeta corta. Alguien la lee, se sienta y juega dos horas sin levantar la cabeza.
+b Guardar la historia y mostrar solo el juego|La historia queda en el cajón de Merma. El juego, en la sala. Quien lo necesite lo va a encontrar igual.
+@ h
+t Las reglas de la casa de {nombre}
+x En la casa de {nombre} se jugaba «{juego}» con una regla inventada que nadie más conoce. Venía con {obj}. Quien la inventó fue {con}.
+p Pide que la regla no se pierda.
+a Agregarla al libro de reglas|Balatu la escribe en barro y le pone un nombre propio: la regla de {nombre}.
+b Guardarla como secreto de familia|La anotas en un sobre sellado: «Preguntar en la casa». La regla sigue donde nació.
+@ h
+t La mudanza
+x {nombre} se va de {lugar} y solo puede llevar una maleta. «{juego}» no cabe. Lo jugaba con {con}. Lo entrega con {obj} adentro.
+p Pide que lo cuiden hasta que vuelva.
+a Guardarlo con fecha de regreso|Merma le hace un espacio. En la etiqueta, donde va la fecha, escribe «cuando sea».
+b Mandárselo a su nueva casa|Llega antes que la maleta. Es lo primero que hay en la sala vacía.
+@ h
+t Dos versiones
+x {nombre} y su compañía de juego recuerdan distinto quién ganó la última partida de «{juego}». Fue en {lugar}. La única prueba es {obj}, y no prueba nada.
+p Piden que alguien decida.
+a Registrar las dos versiones|En el libro hay dos finales, uno al lado del otro. Lumbre lo aprueba: «Contradicción admitida».
+b Proponer la revancha|Aceptan de inmediato. Era lo que querían desde el principio.
+@ h
+t La máquina que se despide
+x El último «{juego}» que funcionaba en {lugar} hace un ruido nuevo. {nombre} sabe lo que significa: le queda poco. Trajo {obj} por si sirve de repuesto.
+p Pide una última partida bien jugada.
+a Desarmarla y conservar las piezas|Dalia numera cada tornillo. Tres máquinas más vuelven a encender con lo que quedó.
+b Dejarla prendida hasta que se apague|Dura nueve días más de lo previsto. El último día hay fila.
+@ h
+t Para quien venga
+x {nombre} no quiso explicar nada. Dejó «{juego}» en {lugar}, con {obj} y una nota: «Para quien venga».
+p Llegaste tú.
+a Firmar la nota y guardarla|Pones tu nombre debajo. Hay espacio para muchos más.
+b Dejarlo para la próxima persona|Lo dejas donde estaba, con una nota nueva. Dice lo mismo. Tiene otra letra.

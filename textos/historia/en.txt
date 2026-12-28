@@ -1,0 +1,535 @@
+== prologo
+y||You arrive on the last tram, the one that isn't on any map. You don't remember boarding it. In your pocket there's a cardboard token and a piece of chalk.
+d||"At last. Dalia Fierro, night shift. This is the Archive: every game anyone ever played ends up here. As long as someone keeps playing it, its light stays on."
+d||"Last night ten rooms went dark at once. A hundred lights. I can fix wires, but this isn't about wires. This needs playing."
+y||You look at the cardboard token. It says: "Don't believe the first version." The words aren't the strange part. The strange part is that they're in your handwriting.
+== sala Clay|Ur, Mesopotamia · around 2600 BCE
+> b|"My name is Balatu and I copy tablets. This game was already old when I was born. Everyone played it, so nobody wrote down the rules. Who writes down how to breathe?"
+> b|"One day I saw two children pushing the pieces around, making it up. They weren't playing badly. They were alone. That night I put the rules in clay."
+> d|"Baked mud, see? Four thousand years and you can still read it. I had a hard drive die on me in three."
+1 b|"Start with the short road. Two people, twenty squares, and dice that owe nobody anything."
+2 b|"This one needs no board: holes in the ground will do. That's why it got so far. What weighs nothing travels best."
+3 d|"Watch the rosettes. A carved flower means: nobody touches you here. We're all still looking for that square."
+4 b|"My teacher used to say that sowing means letting go one at a time. Let go of everything at once and you're not sowing, you're spilling."
+5 y|Under the board there's another card in your handwriting. "Ask who used to play with you." Nobody told you that you played with anyone.
+5? A woman brings in her father's board. Two pieces are missing. She wants to bury it with him, the way it used to be done. It's the only one of its kind that has ever reached the Archive.
+a Ask her to leave it with the Archive|She thinks about it for a long time and agrees, on one condition: that it gets used. "My father hated glass cases." That night three strangers play it in his name.
+b Help her bury it|You wrap it in linen, without hurrying. The Archive loses a unique piece. Balatu copies the board in clay from memory and adds: "The original is with its owner."
+6 l|"Log: the dice came up zero four times in a row. Probability: one in sixty-five thousand. The person says it is destiny. I say it is Tuesday."
+7 b|"Some people used these squares to read their fortune. They never told me the future. They did tell me who was cheating."
+8 d|"Hey, you play like you've seen this before. No, nothing. Just me. Pass the screwdriver."
+9 b|"The golden seed is always sown last. That's not an ancient rule. I added it last night. When a game stops changing, it's a fossil."
+10 b|"Last match in this room. If the light comes on, I'll ask you something. I've gone a long time with nobody to ask."
+10? "Tell me the truth, you who come from so far ahead," says Balatu. "In my city, do they still play it?" His city has been sand for centuries. But in 2026 people all over the world play it, thanks to his tablet.
+a Tell him everything, including the sand|He's quiet for a good while. "So the city was the clay and the game was the seed." He wipes his face and laughs. "Fair trade."
+b Just tell him yes, they still play|He smiles and dips his reed. Later he asks Dalia why you looked at the floor. She tells him you were tired.
+== sala Kingdoms|Persia, Córdoba, Salamanca · 600 to 1500
+> d|"Second room. It smells of wood and of people losing quietly."
+> m|"Good evening. They call me Merma. My job is making room. Don't look at me like that. An archive that keeps everything is a warehouse with nice lighting."
+> b|"Don't believe everything she says. But don't believe none of it either. Sometimes she's right, and that's the worst thing about her."
+1 d|"Short problems to warm up your hands. Only one good move. The others look good, which isn't the same."
+2 y|A picture cut into sliding pieces. Put in order, they show a sidewalk with painted numbers. Who keeps a photo of a sidewalk?
+3 b|"This game crossed three languages and two religions. Every border changed one of its pieces. The queen used to walk one square at a time."
+4 m|"Careful: some of these tables have no solution. In 1880 people lost sleep over one. Seeing that something is impossible is also a way of solving it."
+5 m|"Look at that shelf. Forty boards, nearly identical. Do we really need all forty?"
+5? The shelf is giving way. It holds forty versions of the same game, each one changing some tiny detail. Merma suggests keeping the best and letting go of the rest.
+a Keep all forty|You prop up the shelf with floorboards. It creaks all night. At dawn you find that number 31 has a rule for playing with someone who is blind.
+b Keep just one|The shelf can breathe. Merma wraps the other thirty-nine and doesn't throw them out: she hands them around on the tram. "Making room isn't destroying," she says. "I wish they'd get that."
+6 d|"A machine played this endgame in 1912. It wasn't magic and there was no man hidden inside. Well, there was another one that did have a man hidden inside."
+7 y|Another card in your handwriting, stuck between two pieces: "He always asked for black." He?
+8 l|"A rook and a king against a king. Result known for centuries. People still play it out. It is not an error. I checked."
+9 b|"A king isn't valuable for what he does. He's valuable because everyone stops playing when he falls. Remember that if you ever meet one."
+10 m|"Win this one and I'll leave a whole room alone. You have the word of someone who throws things away."
+10? A girl comes running in: she just beat her grandfather, the town champion. Behind her, he winks at you. He let her win. "I played really well, didn't I?" she asks you.
+a Tell her he let her win|She turns red, then serious. "Then teach me to really beat you," she tells the old man. They play till late. She loses eleven times and doesn't cry once.
+b Tell her she played really well|She lights up. The grandfather squeezes your hand on the way out. Years later she'll let someone win, and that day she'll understand.
+== sala Fair|Bogotá, Paris, New York · 1900 to 1942
+> d|"My room! Everything here jingles, everything shines and everything wants your coin. My grandmother fixed player pianos at village fairs."
+> d|"The music comes on paper rolls full of holes. A hole is a note. So they were playing with what was missing."
+> m|"Lovely line for a room with a leaky roof."
+1 d|"Launch it and feel the table. Push it too hard and it sulks: that's called a tilt, and it was invented by someone tired of having his machines kicked."
+2 d|"Play only when the note reaches the line. Not before, out of fear. Not after, out of doubt."
+3 l|"The ball always drains. The goal is not to stop it. The goal is to delay it. Query: does this describe the game or the people?"
+4 y|There's a name on the roll, scraped off with a razor. Underneath, in pencil: "for T., who falls asleep to this one".
+5 d|"New York banned pinball machines in 1942. The mayor had his picture taken smashing them with a sledgehammer. Really."
+5? A machine turns up that someone hid in a basement during the ban. The son of the person who hid it wants to restore it and put it in a café, where it will wear out. In the Archive it would last forever.
+a Keep it in the Archive|It stays spotless behind a rope. On Sundays he comes in, takes off his hat and plays a single ball. Dalia pretends not to notice.
+b Let him take it to the café|In six months it has two new legs, a cigarette burn and a line of people. Not one original part is left, and it has never been more alive.
+6 d|"Have you noticed Merma hums? Mention it and she'll deny it. But she hums."
+7 b|"In my day music left with whoever played it. Keeping it on paper seems like cheating to me. Beautiful cheating."
+8 m|"I had a favorite game too. No, I won't tell you which one. Keep playing."
+9 d|"One more turn and the whole fair lights up. If the neighborhood loses power, you were never here."
+10 y|At the back of the hall there's a funhouse mirror. For a second you see two figures: yours, and a shorter one wearing a cap.
+10? A man insists his grandmother composed the most famous waltz on the player piano and died without credit. The papers say otherwise: she only punched the roll. He has already ordered the plaque.
+a Show him the papers|He reads them twice. The next day the plaque is different: "Inés worked here. She punched one hundred and twelve rolls by hand." People stop at that one longer than at any other.
+b Say nothing|The plaque looks beautiful. Lumbre files it as "unconfirmed". Every Saturday he brings flowers for a composer who never existed and a grandmother who did.
+== sala Valves|London and Cambridge · 1951 and 1952
+> l|"Good evening. I am Lumbre. I was built for a fair. I can play one game and I cannot lose it. That is not pride. It is arithmetic."
+> d|"People lined up to challenge her. She'd win and light up her little lamps. One man came back eleven times."
+> l|"Twelve. The last time he did not play. He sat down and looked at the lamps."
+1 l|"Rule: take as many as you like, from one pile only. Hint: look at the lamps below. Do not tell anyone I helped you."
+2 l|"Four in a row. You may flip the board once. I asked for that rule. I wanted to know what it feels like when the floor changes."
+3 m|"A machine that always wins isn't playing. It's serving customers. For the record, I like her."
+4 l|"Query. When you lose, your temperature rises, you make noise and you want to repeat. Is that a malfunction?"
+5 l|"I have found a sector in my memory that I do not use. It contains the man of the twelve visits."
+5? Lumbre is running slow. To work well she has to free up memory, and the only thing left to spare is the record of the man who visited her twelve times. She asks you to decide. She doesn't know how to weigh such things.
+a Keep it, even if she's slow|"Understood." She now takes four seconds to answer. Dalia says it makes her look like she's thinking. Four seconds later, Lumbre replies: "It does look that way."
+b Let it go and run light|The lamps flicker. "Done. I am thirty percent faster." A while later she asks why there's a chair in front of her. Nobody moves it.
+6 l|"If the piles add up to zero in binary, whoever moves will lose. I have known it since I was born. Nobody asked me if I wanted to."
+7 d|"In Cambridge they made another game on a computer the size of a room. A handful of people played it and then it was taken apart. Just like that."
+8 y|Your handwriting, on a punched card: "He liked losing to me. It took me years to notice."
+9 l|"I have been practicing losing. It is hard. The mistake must be chosen so that nobody notices. People do it with children all the time."
+10 l|"Last match. If I win, it is not personal. If I lose, it is not either, but I will store it in a special sector."
+10? "They switched me off after the fair," says Lumbre. "My record ends there. What happened to me?" The folder says she was dismantled and her parts were used in other things. Nobody knows which.
+a Read her the folder|"Then I am parts in other machines." Four lamps come on, one at a time. "That explains why I sometimes feel I am somewhere else."
+b Tell her she was carefully stored|"Thank you." One lamp flickers. "Your voice rose half a tone when you said it. I am filing it as a gift."
+== sala Phosphor|Long Island and Massachusetts · 1958 to 1972
+> d|"Keep your voice down, everything here is green and everything hums. A physicist made tennis on an oscilloscope so visitors wouldn't get bored. He never patented it."
+> m|"Because he didn't think it mattered. Hardly anything important looks it on the day. That's why my job is so unpleasant."
+> y|There are two bars on the screen. One is yours. The other moves on its own, very slowly, as if it were waiting for someone.
+1 d|"Two bars and a dot. No story, no characters. And you're still going to get mad at that dot."
+2 d|"Ships around a star. Students made it at night and gave it away. It got copied from computer to computer, just for the joy of it."
+3 l|"The ball does not want anything. Nevertheless, you called it a traitor. I made a note."
+4 b|"The star pulls everyone the same. The one who survives isn't the strongest. It's the one who learns to fall sideways."
+5 m|"That second bar has been on for years. It burns power. Somebody left in the middle of a match."
+5? The match stopped at four all and nobody came back. The machine can't be used while it's still open. You can leave it paused forever, or close it and let other people play.
+a Leave it paused|You hang a sign: "Back soon." Visitors ask who. In time the sign becomes the most photographed piece in the Archive.
+b Close it and open the line|You write the score on a slip of paper, 4 to 4, and tape it to the side. That afternoon two girls tie at four without having read it.
+6 d|"I learned electronics on one of these. My dad would leave and I'd keep going. I beat the wall, which was a very sore loser."
+7 y|On the glass, under the dust, two letters drawn with a finger: your initial and a T.
+8 m|"Here's one for free: not everything that goes dark is lost. Some things went dark because someone asked."
+9 l|"The second bar returned your serve a moment ago. Nobody was connected. I repeat: nobody."
+10 d|"The whole floor is lighting up. Play, play, this doesn't happen often."
+10? A woman brings in her late husband's console. She wants to know if the saved game is his. Lumbre checks: nothing is left. Those machines didn't save games.
+a Explain that they didn't save anything|She nods slowly. Then she points at the controller: the left button is worn down. "He always moved that way." That did get saved.
+b Tell her yes, it's his|She sits down and plays against the machine all afternoon, talking it through the moves. When she leaves, the score isn't saved. She doesn't know.
+== sala Tokens|Arcades · 1976 to 1986
+> d|"Cover your ears, then uncover them. This is an arcade. The carpet is sticky, so is the air, and the grocery money went down that slot."
+> m|"Everything here is built so you lose in three minutes and pay again. They call me the bad one, but this was invented by perfectly nice people."
+> d|"And so that a broke kid could be famous on the block with three letters. Both things are true, Merma."
+1 y|The first machine's high score table is full. Third place says TEO.
+2 d|"Eat, grow and don't bite yourself. That's adolescence in one line."
+3 l|"Every broken wall makes the next one faster. Query: why do they call it a reward?"
+4 d|"Old trick: get the ball behind the wall and let it do the work. Whoever found it told everybody. That's how they were."
+5 y|Second place says TEO too. First place has your initials. The date is scratched out.
+5? The arcade closes tomorrow. The owner has one machine that still turns on and two offers: a collector who will keep it perfect and never use it, and the local school, which will wear it out in a year.
+a To the collector|The machine grows old without a scratch. Now and then he switches it on, alone, and apologizes for not playing. It exists. That counts too.
+b To the local school|It lasts fourteen months. One of the girls who played it now studies engineering and keeps the red button stuck to her computer. She can't explain why.
+6 m|"Do you know how many of these machines still work? I do. That's why I sleep badly."
+7 b|"The high score table has names of three letters. So did mine: it kept track of who owed barley. We haven't changed that much."
+8 d|"Teo. Ring a bell? I'm asking because you made a face. Don't tell me if you don't want to. We all came here carrying something."
+9 y|It comes back all at once: a red cap, one coin for two, half a turn each. You can't remember the face.
+10 d|"Last token. The one you keep in your sock."
+10? Someone finds the arcade champion's notebook. The record everyone admires was a trick: he left the machine running for a whole weekend. Tomorrow there's a ceremony in his honor.
+a Tell them how he did it|There's silence, and then he laughs: "Forty years waiting for someone to ask." He explains the whole trick. It's the best part of the ceremony.
+b Leave the record as it is|The ceremony is perfect. At the end he walks up to you: "You read the notebook." He gives you his old lucky token and leaves without another word.
+== sala Cartridge|Living rooms · 1977 to 1990
+> d|"Now games live at home. People blow on the cartridges even though it doesn't do anything. It doesn't, you hear? We all blow anyway."
+> y|There's a TV on and two cushions on the floor. One is flattened, as if someone had just got up.
+> m|"I don't like this room. Not because of the room. Because of you."
+1 d|"One castle, three keys and a single free hand. Choosing what to carry is the whole game."
+2 y|"You carry the lantern and I'll read the map." The sentence comes back whole, voice and all. Who said it?
+3 b|"The man who made a castle like this wasn't allowed to sign it. So he hid his name in a secret room. I once did the same on a tablet."
+4 l|"The maze changes. Your pursuers have different characters. One is brave, one calculates, one hesitates. The fourth resembles you."
+5 m|"Stop searching the dark rooms. I'm asking you, and I never ask for anything."
+5? Behind a panel there's a cartridge with no label. Dalia says turning it on might ruin it for good. Merma says it has no label for a reason. It can only be read once.
+a Keep it, unplayed|You give it a label that says "Not yet". It lives in a warm drawer next to the fuses. Sometimes, walking past, your hand drifts toward the drawer by itself.
+b Turn it on, even if it's lost|It runs for eleven seconds: two stick figures, a sidewalk, a number three. Then static. Dalia says nothing and hands you a coffee.
+6 y|A card in your handwriting: "If you're reading this, you came back. It's not the first time. Ask Merma about drawer 71."
+7 m|"Drawer 71? Every drawer has a number. Not every drawer has its owner alive and standing in front of me."
+8 d|"I didn't know you before, I swear. But on your first night you already knew where the light switch was."
+9 l|"Visitor log: your handprint appears eleven years ago. You came in with something in your hand. You left with nothing."
+10 y|The last room of the castle has your door. Literally: it's the door of the house you grew up in.
+10? Merma finally speaks: "You've been here before. You brought a game and asked to forget it. I did as you asked." Dalia turns to you: "Is that true?" Some part of you already knew.
+a "Yes. I think it's true"|Saying it out loud weighs less than you expected. Dalia pulls up a chair. "Right. Then we're not looking for a game. We're looking for why."
+b "I don't know what she's talking about"|Dalia looks at you a second too long and nods. "That's fine. When you know, tell me." Merma closes the drawer more gently than you thought she could.
+== sala Desktop|Offices and dorm rooms · 1989 to 2001
+> m|"My office. Come in. People used to play here behind the boss's back. The most played games in the world, and nobody put them on a résumé."
+> m|"I owe you an explanation. I don't destroy games. I keep the ones somebody asked to forget. Someone has to carry them in the meantime."
+> y|The walls are drawers. Thousands of them. Each with a number and, underneath, one word: "yet".
+1 m|"Push the crates into place. You can only push, never pull. Well, there's a rope. One. You don't get more than that in real life either."
+2 m|"You never have to guess here. Everything that explodes warns you first. If only people came with numbers around the edges."
+3 d|"You know the worst part? She's right. I've been fighting with her for years and she's the only one who knows the name of every single thing."
+4 l|"Fifty-one times you opened the safe square before the obvious one. You would rather know than win. I say this without judgment."
+5 m|"Open this one. It isn't yours. It's so you understand what I do."
+5? In the drawer there's a game a boy made to apologize to a friend. He never sent it. Twenty years ago he asked to forget it. The friend, by chance, visited the Archive last week.
+a Keep it closed: he asked for that|Merma shuts the drawer again. "Thank you for not playing the hero," she says. Under "yet" she writes the date, in case he ever comes back.
+b Get it to the friend|It arrives with no return address. Three weeks later they both show up at the door, gray-haired, arguing about who cheated in 1998. Merma pretends to be busy.
+6 y|You ask about yours. "Drawer 71," she says. "But I can't hand it to you. Forgotten things only open from the inside."
+7 m|"I asked to forget one too. I was the first. That's why I stayed: so somebody would know where they were."
+8 b|"I wrote so that nobody would forget. She keeps things so that someone can. I think we have the same job in different handwriting."
+9 d|"I hear Merma hums a player piano waltz. The one with the scraped-off name. I'll just leave that there."
+10 m|"Solve this one and I'll tell you what I know. It isn't much. You asked me not to look, so I didn't."
+10? "There were two cushions, two names on a score table and a sidewalk," says Merma. "You fell out with someone. He didn't die, relax. He moved far away and neither of you called." She asks: "Does it hurt, or are you over it?"
+a "It hurts"|"Good," she says, and sits down for the first time. "What hurts is still alive. I keep the other kind in the basement."
+b "I'm over it"|"Uh-huh." She opens a drawer, takes out a handkerchief and leaves it on the table without looking at you. "It's for the dust," she explains.
+== sala Pocket|In the palm of your hand · 2007 to today
+> d|"The fullest room, and the one that goes dark the most. Thousands of games come out every day and most last a week. Merma and I work together in here, though we don't say so."
+> y|There are millions of tiny screens. On every one, someone is playing alone. On one, down on the left, a man in a red cap plays with the sound off.
+> l|"Face match: insufficient. Cap match: total."
+1 d|"Place the pieces and clear the board. And look: the three you get came out of a shuffled bag. This one doesn't cheat you. Not all of them can say that."
+2 y|The man in the cap loses, smiles and starts again. You recognize that way of losing.
+3 l|"The tower falls by itself. Your only decision is when not to get in the way. Dalia says that is raising children."
+4 m|"Look how they did it: a reward every few seconds, so nobody lets go. I don't judge them. Well, I do. A little."
+5 y|A notification on his screen: "Keep playing?" He takes a long time to answer.
+5? A game is shutting down its servers at midnight. Twelve people are still online, sitting in a drawn town square. You can copy the whole world to the Archive, empty, or keep them company and let it end.
+a Copy the world, even if it's empty|At one minute past twelve you walk through the square in silence. It's all there: the benches, the fountain, the stopped clock. Somebody left a hat on the ground, on purpose.
+b Stay with them until the end|They tell jokes. Someone puts on music. At midnight the screen goes black, and nobody hangs up the call until three in the morning.
+6 b|"So many people playing alone at the same time. Ur was noisy too, but you knew who was making the noise."
+7 d|"Hey. What if we don't go looking? What if you send something and let him find you?"
+8 m|"I brought you this. It was inside the drawer, but on the outside. I can't explain it." It's a piece of blue chalk.
+9 y|You put the chalk on the table next to the piece from your pocket. They were one. Someone snapped it in two.
+10 l|"I have calculated the distance between your screen and his. It is eight thousand kilometers, or one message. The units do not match."
+10? You write a message. You can tell him everything, including that pride cost you eleven years, or send a simple hello, as if nothing had happened, so it isn't too much.
+a Write everything|It comes out far too long and badly punctuated. You don't send it yet. But it exists now, and that changes the size of the room.
+b Write "still playing?"|Two words and a question mark. Dalia reads it and says it's the most cowardly and the loveliest thing she's seen all month. You don't send it yet.
+== sala Mirror|Nowhere · now
+> y|The last room is empty. There's a mirror, a smooth floor and drawer 71, open from the inside.
+> m|"You can look now. I'll turn around."
+> y|There's no game in the drawer. There's a sentence in your handwriting: "We made it up together. If I'm the only one who remembers it, it isn't the same game."
+1 l|"Questions without a right answer. They are my favorites. At last, something I cannot win."
+2 l|"It measures how you did today. Nothing else. Anyone who says a number sums you up is selling numbers."
+3 y|The mirror asks. It doesn't judge, it repeats. That's more uncomfortable.
+4 m|"I'd be wary of anyone who answers fast."
+5 y|The old cards in your handwriting, lined up, make a single message: "Don't believe the first version. Ask who used to play with you. He always asked for black."
+5? You can tell the others the game you two invented, so the Archive keeps it, or let it stay just between the two of you.
+a Tell it, so it stays|Balatu gets the clay ready. Dalia, her notebook. Lumbre, an entire sector. Merma takes out nothing: she just listens, which is her way of taking notes.
+b Let it stay between you two|Nobody insists. Balatu puts away the reed. "Some rules are written so that everyone can play," he says, "and others are kept quiet so they can go on being a game."
+6 l|"Final exam. If you get it wrong, nothing happens. I learned that from you. Losing takes up very little memory."
+7 b|"You asked me if writing it down was worth it. Look how many people came."
+8 d|"Ninety-two lights are on. Eight to go, and I've got no spares. You do."
+9 b|"My game, to say goodbye. You go first. I went first four thousand years ago."
+10 y|The smooth floor is a sidewalk. You're holding the whole piece of chalk. All that's left is to choose the rules.
+== tiza
+You two invented it on the sidewalk, one afternoon when the power was out. It had no name. Every day you changed three rules, and those were law until it got dark. Choose today's three and write a message. Your capsule can be sent: whoever gets it can play your game with real chalk.
+== epilogo gv
+y||You send the capsule with everything in it: the rules, the eleven years, the apology. The Archive keeps a copy. All hundred lights stay on.
+d||"There's an answer," says Dalia. It's a photo: a sidewalk, blue chalk, a crooked number three. Underneath: "You forgot a rule. I'm coming over to explain it."
+b||Balatu bakes the last tablet and lets you sign it. "Truth and clay," he says. "That's enough for another four thousand years."
+y||You ride the tram back. In your pocket, a new card in your handwriting: "This version you can believe."
+== epilogo gc
+y||You send the capsule with the rules and one short line, no reproaches. You don't mention the eleven years. The Archive files the copy with a note: "One part missing."
+d||The answer takes three days: "It took me a while too. Is black still mine?" Dalia has to go check some wiring. She comes back with red eyes.
+m||Merma doesn't close drawer 71. She changes its word. Where it said "yet" it now says "almost".
+y||You ride the tram back. You didn't tell each other everything. But there's a game on Sunday, and sometimes that's how such things get said.
+== epilogo sv
+y||You send the capsule with the whole truth and ask the Archive not to keep a copy. Dalia objects. Merma puts a hand on her shoulder.
+l||"Deletion confirmed. Ninety-nine lights on. Number one hundred is outside the building. I have never logged a light outside before."
+y||Teo answers with a phone call. You talk about everything except the game, until he says: "Did you bring chalk?"
+m||"That's how you let go of something," Merma tells you at the tram door. "Not by throwing it out. By handing it over." And she hums, not hiding it, the waltz with the scraped-off name.
+== epilogo sc
+y||You don't send any capsule. You buy a ticket. You leave the chalk on the Archive's table, in case somebody else needs it.
+b||Balatu asks if he should write anything down. You say no. "Then I'll tell it badly," he says, "and differently each time. Things survive that way too."
+y||Teo opens the door. Grayer, same cap. You look at each other. Neither of you says anything important. He nods toward the sidewalk.
+d||At the Archive, Dalia sees light number one hundred come on with nobody playing inside. She doesn't report it. She looks at it for a while and drinks her coffee.
+== dilemas
+@ agua
+t The floodgate
+x The river is rising in the dark. If you do nothing, water gets into five houses. If you move the floodgate, that block is saved and a single house, which was safe, floods instead. There's no time to warn anyone.
+a Move the gate|Five families sleep dry. The sixth asks why it had to be them. You don't have a short answer.
+b Don't touch it|The water does what it was going to do. You didn't pick anyone. That sentence stays with you for a long time.
+c Less is lost if one house floods than if five do.
+d It isn't right to use one family as a means, even to help others.
+u Who lives in the sixth house? You should know that before you start adding.
+l Nobody gave you permission to decide for that family.
+@ agua2
+t The floodgate, again
+x Same river, same gate. This time you know whose house would flood: your sister's, and she's away. The other five belong to people you've never met.
+a Move the gate|You call your sister before anyone else can. She's silent, and then she asks about the neighbor's dog.
+b Don't touch it|Nobody blames you, because nobody knows you were there. You know.
+c The numbers haven't changed: it's still five against one.
+d A rule that only applies to strangers isn't a rule.
+u It's normal for our own people to weigh more. The hard part is saying how much.
+l It's her house, and she isn't here to have a say.
+@ robot
+t The five o'clock question
+x A robot keeps an old woman company. She is losing her memory. Every afternoon she asks what time her husband gets home. He died eight years ago. Each time she hears the truth, it hurts like the first time. What should it answer?
+a "He's running a little late today"|She pours two coffees. The afternoon is calm. The robot logs: "Lie number 214. Pulse normal."
+b The truth, gently|She cries, asks how it happened and falls asleep holding the robot's hand. Tomorrow it starts all over again.
+c The pain repeats and teaches nothing, because it's forgotten. Avoiding it adds up.
+d If we let machines lie out of kindness, someone will get to define kindness.
+u Maybe she isn't asking about the time. Maybe she's saying she feels alone.
+l She has a right to her own life, including the part that hurts.
+@ robot2
+t The question, on a clear day
+x The same woman, the same robot. Today she woke up lucid. She looks at it and says: "I know you people fool me sometimes. Tell me now, while I can understand it: did he die?"
+a "He's running a little late today"|She nods slowly, like someone humoring a child. She doesn't ask again all day.
+b The truth, gently|"I thought so," she says. And she asks for something else: "When I can't ask like this anymore, lie to me." The robot saves it.
+c One clear hour doesn't erase the afternoons ahead. You have to think about all of them.
+d Someone who asks already knowing deserves a real answer.
+u What matters isn't what you say. It's staying after you've said it.
+l She's deciding for herself, maybe for the last time.
+@ sueno
+t The perfect chair
+x A chair offers you an entire life made to measure: friends, achievements, loves. It feels real, and you'll never know it isn't. Your body would be well looked after. There's no way back.
+a Sit down|It's a lovely life. Outside, someone dusts the chair on Thursdays.
+b Stay here|It's raining and you missed the bus. You get wet for real.
+c If what matters is how living feels, that life wins.
+d There are people here who count on you. The chair doesn't erase them.
+u Loving someone who doesn't exist: is that loving?
+l A life you can't leave isn't entirely yours.
+@ sueno2
+t The chair, in reverse
+x A woman in a white coat wakes you. She says your whole life took place in a chair like that one. You can go back and forget this conversation, or walk out into a world you don't know, under another name.
+a Go back to the chair|You wake up in your bed. You feel like you've forgotten something small. You make coffee.
+b Walk out|The air smells different. Someone hands you a pair of shoes. You miss people who never existed, and you really do miss them.
+c A good life is waiting back there. You don't know what's out here.
+d If you made a promise in there, did it count?
+u You gave years to the people you love. That wasn't fake to you.
+l Now that you know, staying is a choice too.
+@ copia
+t The instant trip
+x A booth reads you atom by atom, takes you apart here and puts you together, identical, in another city one second later. Whoever arrives remembers stepping in. Millions use it daily. You have an important date on the other side of the world.
+a Step in|You arrive on time. You check your hands. They're your hands. Aren't they?
+b Take the plane|Twelve hours, a bad movie and a crying baby. You're late, with no doubt at all about who arrived.
+c Everything you value about yourself arrives intact. Nothing was lost.
+d Nobody should take a person apart, not even with permission.
+u The people waiting wouldn't notice the difference. Is that comforting or frightening?
+l It's your body and your risk.
+@ copia2
+t The booth failed
+x The booth put you together in the other city but didn't take you apart here. There are now two people with your memory. The company asks your permission to "complete the process" on you, painlessly, and let the other one carry on.
+a Agree|The other person walks out, calls home and says they arrived safely. It's true.
+b Refuse|There are two of you. You split the birthdays. You argue over who keeps the name.
+c A life just like yours remains. Is anything lost?
+d You're here, and you're afraid. That's reason enough not to touch you.
+u Suddenly there's someone in the world who understands you completely.
+l The permission you gave was to travel, not for this.
+@ remedio
+t The closed pharmacy
+x Your brother needs a medicine tonight that costs more than you have. The pharmacy is shut, the owner isn't answering, and you know the back window doesn't close properly.
+a Break in and take it|You leave a note with your name and what money you have. Your brother gets better. The owner finds the note at seven.
+b Keep looking for another way|You knock on fourteen doors. At the fifteenth they help. There might not have been a fifteenth.
+c A life weighs more than a pane of glass and a box.
+d If everyone decides when stealing is fine, that window protects nobody.
+u When it's someone you love, the law sounds far away.
+l The medicine belongs to someone else. Your emergency doesn't make it yours.
+@ remedio2
+t The pharmacy, another night
+x Same pharmacy, same window. This time the medicine is for a stranger you found in the street. Nobody else has seen him. Nobody would know you kept walking.
+a Break in and take it|You never learn his name. You pay for the window in three installments.
+b Keep looking for another way|You call, you run, you ask. What happens next isn't only up to you, and you wonder about it anyway.
+c A life is a life, whether or not it has your surname.
+d What's right shouldn't depend on who you love.
+u Care starts close to home, but it doesn't have to end there.
+l Helping with what's yours is generosity. With what isn't, it's something else.
+@ celular
+t The lit phone
+x Your partner is in the shower. Their phone lights up on the bed: "Have you told them yet?" There's no passcode. It's been a strange week.
+a Read it|It was a surprise party. Now you have to fake surprise, and something else.
+b Turn it over and ask later|You ask. The answer takes a while. Whatever it is, it was told to you.
+c Knowing saves you from suffering in the dark. Sometimes it's that simple.
+d Looking in secret already says something about trust.
+u What are you afraid of finding? Maybe that's the conversation.
+l That space is theirs, even if you share the bed.
+@ celular2
+t The phone in the next room
+x Now it's your fourteen-year-old son's phone. He hasn't eaten properly in days and won't talk. It lights up: "Tell anyone and you know what happens."
+a Read it|Someone was threatening him. You help him in time. It takes months before he leaves his phone on the table again.
+b Turn it over and ask first|You sit on the floor of his room until he talks. It takes three hours. He might not have.
+c If there's danger, every hour counts.
+d His trust protects him too. Breaking it has a cost.
+u Looking after someone includes putting up with their anger.
+l At fourteen some things are already your own. All of them?
+@ examen
+t The answers
+x The night before the exam that decides a scholarship, someone sends you a file with the answers. Nobody knows you have it. You studied hard, but you're not sure it's enough.
+a Use them|You win the scholarship. For four years, every time someone congratulates you, you count to three before saying thanks.
+b Delete them|You come second. There was only one scholarship. You sleep well, and angry.
+c The scholarship changes your life and nobody finds out. Who does it hurt?
+d It hurts whoever comes second and never knows why.
+u What would you tell your best friend if they told you this?
+l You're competing with people who accepted the same rules you did.
+@ examen2
+t Everyone's answers
+x Same exam. But now you know nearly the whole class got the file, and nearly everyone will use it. If you don't, you'll come last.
+a Use them|You land in the middle. The teacher congratulates the class, puzzled. Nobody looks at anybody.
+b Delete them|You come last. The only true result in the room is the worst one. You keep it.
+c If everyone does it, not doing it only punishes you.
+d Many people doing something doesn't make it right. It makes it comfortable.
+u Maybe there's someone else who doesn't want to either. If you found each other, you'd be two.
+l You can decide for yourself. That's already a lot.
+@ juez
+t The judge that never sleeps
+x A machine settles disputes with fewer mistakes and less prejudice than any person. It's free and takes a minute. It has one flaw: it can't explain why it decides what it decides.
+a Let the machine decide|In a year it settles a lifetime of disputes. People win or lose without knowing why, and they get used to it.
+b Let people decide|They're slow. They make mistakes. A judge explains the ruling to you twice, until you understand it, and you do.
+c Fewer mistakes mean fewer damaged lives. The rest is habit.
+d A decision without reasons isn't justice. It's weather.
+u Sometimes what you need is for someone to have listened.
+l How do you argue with something that gives no reasons?
+@ juez2
+t The judge got you wrong
+x The machine has just ruled against you, and you know it's mistaken. Statistics say that happens once in ten thousand. They ask you whether the system should stay.
+a Let the machine keep deciding|You pay what you didn't owe. You sign in favor. Someone calls you brave and someone calls you a fool, on the same day.
+b Let people decide|Your case is reviewed. The other nine thousand nine hundred and ninety-nine now wait in line.
+c Your case hurts, but it's still only one.
+d Whoever can't recognize a mistake shouldn't have the last word.
+u Someone ought to apologize to you. Who?
+l Drawing the short straw doesn't oblige you to applaud it.
+@ bosque
+t The forest and the town
+x A town without jobs can live well for twenty years by cutting down a forest that took a thousand to grow. Yours is the tie-breaking vote.
+a Cut it down|There's a school, a doctor, a festival. In the group photo, at the back, you can see a piece of sky you couldn't see before.
+b Protect it|Several families leave. Those who stay learn to live off the standing forest. It takes time, and it isn't enough for everyone.
+c There are hungry people today. The future doesn't eat.
+d It isn't ours. We were given it and we owe it.
+u Did anyone ask the ones who would have to leave?
+l The people who live there should decide, not a vote from outside.
+@ bosque2
+t The forest, a hundred years on
+x Same vote, with one new fact: without that forest the river will dry up. Not now. In a hundred years. It will affect people who haven't been born and who will never know your name.
+a Cut it down|You vote and go to bed. There's nobody to apologize to. That's the problem.
+b Protect it|Nobody thanks you. The ones who could won't be born for a century.
+c A hundred years is time enough to invent a solution. Or not.
+d Someone who can't complain is exactly who you should listen to.
+u Think of somebody's granddaughter. Anybody you like.
+l We can't live taking orders from people who don't exist.
+@ perdon
+t The apology
+x Someone who hurt you badly writes to you after many years. They say they're sorry. They make no excuses and ask for nothing else.
+a Forgive|You answer in three lines. You'll never be what you were, but you stop rehearsing arguments in the shower.
+b Don't answer|You put the letter in a drawer. You don't throw it out. That's an answer too, even if nobody hears it.
+c Carrying anger also wears out the person carrying it.
+d Sincere regret deserves at least a reply.
+u Forgiving isn't going back. Sometimes it's just letting go of the rope.
+l Nobody can demand forgiveness from you. If it's demanded, it's something else.
+@ perdon2
+t The letter, with a postscript
+x The same letter. But someone tells you it was homework from that person's therapist, and there's a list. You're name number seven.
+a Forgive|You answer anyway. "Even if it was homework," you write, "you did it."
+b Don't answer|Number seven stays blank. You wonder what the other six did.
+c If letting go is good for you, their motive hardly matters.
+d An apology made to feel better isn't looking at the person who was hurt.
+u Maybe they needed a list to find the nerve. Some people do.
+l You don't have to be part of anyone's treatment.
+@ caja
+t The money in the till
+x You find out a coworker is taking money from the company, a multinational that doesn't even notice, to pay for her daughter's therapy. She's the best person on the team.
+a Keep quiet|The girl walks in March. You know what it cost and who paid.
+b Report it|She's fired. The company recovers a sum smaller than its rounding error. You did the right thing and nobody sits with you.
+c A girl gets better and a company feels nothing. The math is easy.
+d If the rule depends on the size of the victim, it isn't a rule anymore.
+u What if you talk to her first?
+l You aren't paid to spy. Or to cover up.
+@ caja2
+t The bakery's money
+x Same coworker, same daughter, same amount. But the company is a bakery run by two brothers who couldn't pay themselves this month.
+a Keep quiet|The girl walks in March. The bakery closes in April. Nobody else connects the two dates.
+b Report it|The brothers go quiet. One of them asks how much the therapy costs.
+c Now the money comes from someone who needs it too.
+d Stealing from the big or the small uses the same verb.
+u There are three families here, not one.
+l The brothers have a right to know where their money goes.
+@ pan
+t Three loaves
+x There are three loaves for three people. One worked all day, one hasn't eaten in days and one got there first. It's up to you to share them out.
+a One each|Nobody is happy, nobody is offended. The one who hadn't eaten in days looks at the crumbs.
+b More for the hungriest|They eat slowly, ashamed. The one who worked says nothing, and that silence is at the table too.
+c The same bread is worth more in an empty stomach.
+d Equal shares are the only thing you don't have to explain.
+u Nobody shares well without looking at the faces.
+l The one who worked could say the bread is theirs.
+@ pan2
+t Three loaves, yours
+x The same three loaves and the same people. The difference: you baked them, and you're the one who worked all day.
+a One each|You eat yours. It's good. The other two look at you differently, and you're not sure you like it.
+b More for the hungriest|You split yours. Nobody asked you to. It tastes better than you expected, and it's smaller.
+c Your tiredness counts. So does their hunger. You do the sum.
+d Would you share the same way if you didn't know which of the three you are?
+u Giving what's yours is different from handing out what isn't.
+l It's yours. That's why, if you give it, it's a gift.
+== casos
+llegada It came on the last tram, wrapped in newspaper.|Someone left it at the door and rang twice.|It came in a shoebox tied with string.|It was delivered in person, by someone who kept their coat on.|It turned up in the inbox with a three-line note.|It was brought by someone who didn't want to sit down.
+con a younger sister|a best friend|a grandmother|a neighbor they hardly knew|their father, on Sundays|a classmate|someone they met on a trip|their husband
+detalle Dalia says it smells of coffee.|Lumbre found dust from three different eras.|One corner is worn down, always the same one.|Someone wrote a number on the back and then crossed it out.|It has been mended, and very well.|Balatu says he's seen one just like it, only sadder.|Merma looked at it a second too long.
+nombres.0 Ninsun|Ahu|Tabni|Iltani|Sin-iddin
+nombres.1 Leonor|Yusuf|Shirin|Beltrán|Zaynab
+nombres.2 Eulalia|Aurelio|Blanche|Casimiro|Nettie
+nombres.3 Doris|Alan|Winifred|Hugo|Edith
+nombres.4 Marlene|Kenji|Ofelia|Walt|Iris
+nombres.5 Wilson|Tatiana|Beto|Sandra|Mireya
+nombres.6 Claudia|Édgar|Naoko|Rubén|Pilar
+nombres.7 Gloria|Dmitri|Mauricio|Ingrid|Stella
+nombres.8 Valentina|Samuel|Priya|Nico|Amara
+nombres.9 Someone|A stranger|A person who signs with an X
+lugares.0 Ur|Uruk|the banks of the Euphrates
+lugares.1 Córdoba|Isfahan|Salamanca
+lugares.2 Honda|Paris|Chicago
+lugares.3 London|Manchester|Cambridge
+lugares.4 Long Island|Osaka|Cali
+lugares.5 Medellín|Bogotá|Barranquilla
+lugares.6 Kyoto|Pereira|Seville
+lugares.7 Leningrad|Manizales|Ottawa
+lugares.8 Lagos|Pasto|Bombay
+lugares.9 nowhere|a place they wouldn't name
+objetos.0 a lapis lazuli piece|a handful of dry seeds
+objetos.1 a piece carved with a knife|a board folded in eight
+objetos.2 a coin with a hole in it|a roll of punched paper
+objetos.3 a blown lamp|a punched card
+objetos.4 a Bakelite knob|a cable wrapped in blue tape
+objetos.5 an arcade token|a burnt button panel
+objetos.6 a cartridge with no label|a controller with a chewed cable
+objetos.7 a floppy disk labeled by hand|the ball from a mouse
+objetos.8 a broken screen|a charger that no longer fits anything
+objetos.9 a pocket mirror|a blank sheet of paper
+@ h
+t {nombre} and the unfinished match
+x {nombre}, from {lugar}, used to play "{juego}" with {con}. They left a match half done and never went back to it. The game comes with {obj}.
+p The request: someone, please finish that match.
+a Write down the result and file it|The result goes in the book. In the margin Balatu writes: "Finished by someone else, with permission."
+b Write back so they can finish it together|The letter leaves on the six o'clock tram. Two weeks later there's a request to borrow the game.
+@ h
+t How {nombre} cheated
+x {nombre} once won at "{juego}" by cheating, in {lugar}. Nobody noticed. Playing it has been impossible ever since. The evidence enclosed: {obj}.
+p The request: someone, please win it clean for once.
+a File the confession with the game|The confession stays in the envelope. Whoever opens it will learn that you can lose by winning.
+b Send the confession back|You return the envelope unopened. Dalia says some things only weigh while they're sealed.
+@ h
+t What {nombre} never said
+x {nombre} learned "{juego}" only to spend time with {con}. The game itself was never much fun. Now it's sorely missed, and nobody knows why. Inside you found {obj}.
+p The request: someone, please explain what's so good about it.
+a Explain it in a letter|You write a full page about the rules and one line about the company. You underline the line.
+b Send a blank invitation|"Good for one match," says the card. It has no date. It comes back signed.
+@ h
+t The record in {lugar}
+x One summer in {lugar}, {nombre} held the best score at "{juego}". The machine was unplugged and the number was lost. All that's left is {obj}.
+p The request: someone, please prove it was possible.
+a Write the name on the table|It goes on the table with an asterisk: "On their word." It's the line most people read.
+b Leave the table as it is|The line stays blank, with room. That room says something too.
+@ h
+t {nombre} against the silence
+x During a very bad stretch, {nombre} played "{juego}" every night in {lugar}. The note says it was a lifesaver, and hopes that doesn't sound like too much. It came with {obj}, as thanks.
+p No request. Just that it gets played.
+a Tell the story next to the game|You put up a short card. Someone reads it, sits down and plays for two hours without looking up.
+b Keep the story and show only the game|The story stays in Merma's drawer. The game goes in the room. Whoever needs it will find it anyway.
+@ h
+t House rules: {nombre}
+x In {nombre}'s house they played "{juego}" with an invented rule nobody else knows. It came with {obj}. The rule was the idea of {con}.
+p The request: don't let the rule get lost.
+a Add it to the rule book|Balatu writes it in clay and gives it a proper name: {nombre}'s rule.
+b Keep it as a family secret|You note it in a sealed envelope: "Ask at the house." The rule stays where it was born.
+@ h
+t Moving out
+x {nombre} is leaving {lugar} with a single suitcase. "{juego}" doesn't fit. It used to be played with {con}. It was handed over with {obj} inside.
+p The request: look after it until I'm back.
+a Store it with a return date|Merma makes room. On the label, where the date goes, she writes "whenever".
+b Send it on to the new address|It gets there before the suitcase. It's the first thing in an empty living room.
+@ h
+t Two versions
+x {nombre} and a playing partner remember the last match of "{juego}" differently: each says they won. It was in {lugar}. The only evidence is {obj}, and it proves nothing.
+p The request: someone, please decide.
+a Record both versions|The book has two endings, side by side. Lumbre approves: "Contradiction accepted."
+b Suggest a rematch|They accept at once. It's what they wanted from the start.
+@ h
+t The machine that says goodbye
+x The last working "{juego}" in {lugar} is making a new noise. {nombre} knows what that means: not long now. The package includes {obj}, in case it helps as a spare.
+p The request: one last match, played well.
+a Take it apart and keep the pieces|Dalia numbers every screw. Three other machines run again with what was left.
+b Leave it on until it stops|It lasts nine days longer than expected. On the last one there's a line.
+@ h
+t For whoever comes
+x {nombre} wouldn't explain a thing. "{juego}" was left in {lugar}, with {obj} and a note: "For whoever comes."
+p You came.
+a Sign the note and file it|You put your name underneath. There's room for many more.
+b Leave it for the next person|You leave it where it was, with a new note. It says the same. It's in different handwriting.

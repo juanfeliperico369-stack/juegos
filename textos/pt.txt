@@ -1,0 +1,552 @@
+titulo|Arquivo de Jogos
+cerrar|Fechar
+pausa|Pausa
+seguir|Continuar
+saltar|Pular
+volver|Voltar
+listo|Pronto
+salir|Sair
+jugar|Jogar
+otra_vez|De novo
+empezar_otra|Recomeçar
+copiar|Copiar
+copiado|Copiado
+no_copio|Não deu para copiar sozinho. Selecione o texto e copie.
+empezar|Entrar no Arquivo
+seguir_historia|Continuar a história
+historia|Ir para a história
+nivel|Nível {n}
+luces|{n} de 100 luzes acesas
+corredor|Corredor do Arquivo: deslize para percorrer as dez salas
+salas|Salas
+general|Tudo
+vitrina|Vitrine
+ajustes|Ajustes
+fichas_tienes|Você tem {n} fichas
+fichas_mas|+{n} fichas
+dificultad|Dificuldade
+meta_puntos|Meta: {n}
+mejor|Melhor: {n}
+marca_nueva|Novo recorde
+como|Como você quer jogar
+solo|Sozinho
+contra|Contra a máquina
+juntos|Nesta tela
+relevo|Em rodízio
+relevo_x|Todos jogam o mesmo desafio, um depois do outro. Vence quem fizer mais pontos.
+n_personas|{n} pessoas
+n_maquinas|Máquinas: {n}
+rollo|Rolo
+todos_saben|O que quase todo mundo sabe
+casi_nadie|O que quase ninguém sabe
+cerrado|Abre quando você chegar ao nível {n} da história.
+comprar|Abrir tudo · {x}
+comprado|Está tudo aberto. Obrigado.
+donar|Doar
+jugador|Jogador {n}
+rival|Rival
+tu|Você
+tu_nombre|Seu nome ou apelido
+maquina|Máquina
+turno_de|Vez de: {x}
+mismo_reto|O desafio é o mesmo para todos. Não vale espiar.
+gana_x|{x} venceu
+ganaste|Você venceu!
+perdiste|Desta vez não
+se_acabo|Acabou
+empate|Empate
+espera_rival|Falta a outra pessoa terminar.
+listos|Prontos?
+casi|Quase
+sin_castigo|Aqui perder não custa nada. Tente de novo.
+mas_facil|A próxima vai ser um pouco mais fácil. Você também pode seguir a história sem vencer.
+dejarlo|Seguir a história
+luz|Luz {n} acesa
+estrellas|{n} de 3 estrelas
+decide|Você decide
+pista|Dica
+historia_en|A interface e os jogos estão neste idioma. A história, os dilemas e as curiosidades aparecem em inglês.
+privado|O jogo não tem contas, não pede dados e não usa internet. Sua partida fica neste aparelho e é sua.
+marcas_x|Os nomes de jogos e empresas citados nos dados históricos pertencem aos seus donos. Este jogo não tem relação com eles.
+creditos|Feito por One Zero · Infinite Tree\nMedellín, Colômbia
+quien.b|Balatu
+quien.d|Dalia
+quien.l|Lumbre
+quien.m|Merma
+quien.t|Teo
+fin.t|Final
+acc.izq|Esquerda
+acc.der|Direita
+acc.arr|Cima
+acc.aba|Baixo
+acc.a|Ação
+acc.b|Segunda ação
+mod.rapido|rápido
+mod.lento|lento
+mod.espejo|ao contrário
+noche.t|Turno da noite
+noche.exp|Processo nº {n}
+noche.decide|A partida foi jogada. Falta decidir o que fazer com isto.
+noche.cerrado|Processo {n} encerrado
+noche.otro|Próximo processo
+noche.pasa|Passar para o próximo
+dia.t|O desafio de hoje
+dia.x|É o mesmo para todo mundo. Dias seguidos: {n}.
+dia.hecho|Feito. Dias seguidos: {n}. Amanhã tem outro.
+dia.jugar|Jogar o desafio de hoje
+red.t|Dois aparelhos
+red.que|Jogue com outra pessoa, cada um no seu aparelho. Os dois precisam estar na mesma rede Wi-Fi ou no ponto de acesso de um celular.
+red.nota|A conexão é direta. Não passa por nenhum servidor e não precisa de internet.
+red.abrir|Abrir sala
+red.unirme|Entrar
+red.paso1|Mostre este código para a outra pessoa
+red.paso2|Leia o código que aparece na tela dela
+red.paso1b|Leia o código da sala
+red.paso2b|Mostre este código para quem abriu a sala
+red.leer|Ler com a câmera
+red.pega|Ou cole o código aqui
+red.usar|Usar este código
+red.codigo|Código para compartilhar
+red.con|Conectado com {x}
+red.escoge_otro|{x} está escolhendo o jogo. Espere um momento.
+red.cortar|Desconectar
+red.nohay|Este navegador não permite a conexão direta entre aparelhos. Vocês podem jogar na mesma tela ou em rodízio.
+red.sincamara|Não foi possível usar a câmera. Copie o código e cole.
+red.malcodigo|Esse código não serve. Veja se está completo.
+red.perdida|A conexão caiu.
+red.salio|{x} saiu do jogo.
+red.espera|Já avisamos. Está quase começando.
+a.idioma|Idioma
+a.oir|Som
+a.vol|Efeitos
+a.mus|Música
+a.vib|Vibração
+a.vib_x|Nos celulares que têm
+a.ver|Tela
+a.tema|Tema
+a.t_auto|Igual ao aparelho
+a.t_claro|Claro
+a.t_oscuro|Escuro
+a.tam|Tamanho do texto
+a.contraste|Alto contraste
+a.contraste_x|Tira a trama e reforça as bordas
+a.formas|Cores para daltonismo
+a.formas_x|Cada jogador também tem a sua forma
+a.aire|Texto mais espaçado
+a.aire_x|Mais espaço entre letras e linhas
+a.quieto|Menos movimento
+a.quieto_x|Para as animações de enfeite
+a.jugar|Jogo
+a.ayuda|Ajuda
+a.ayuda_x|Mais vidas e mais tempo, com os mesmos prêmios
+a.vel|Velocidade dos jogos
+a.botones|Botões na tela
+a.b_auto|Automático
+a.b_si|Sempre
+a.b_no|Nunca
+a.zurdo|Botões para canhotos
+a.zurdo_x|Troca os botões de lado
+a.teclas|Teclas
+mando_si|Controle conectado
+mando_no|Controle desconectado
+mando_x|Um controle funciona assim que você o conecta. O direcional ou o analógico movem, o botão de baixo escolhe, o da direita volta e Start pausa.
+a.teclas_ini|Voltar às teclas iniciais
+a.partida|Sua partida
+a.partida_x|Leve para outro aparelho ou guarde onde quiser. O arquivo é seu.
+a.guardar|Salvar em arquivo
+a.copiar|Copiar como texto
+a.traer|Trazer uma partida
+a.traer_x|Substitui a partida deste aparelho. Escolha o arquivo ou cole o texto.
+a.pega|Cole a partida aqui
+a.usar|Usar esta partida
+a.mala|Isso não é uma partida do Arquivo.
+a.lista|Partida carregada
+a.borrar|Apagar tudo
+a.borrar_x|Apaga o progresso, as fichas e os recordes deste aparelho. Não dá para desfazer. Os ajustes ficam.
+a.borrar_si|Sim, apagar
+a.sobre|Sobre
+a.lic|Licenças
+vitrina_x|As fichas se ganham jogando. Nada aqui dá vantagem.
+v.sombrero|Chapéus
+v.abrigo|Casacos
+v.compania|Companhia
+v.tinta|Tintas da interface
+puesto|Em uso
+en_nivel|Nível {n}
+en_logro|Com um segredo
+faltan|Faltam {n} fichas.
+logros|Conquistas
+c.s.gorra|Boné
+c.s.corona|Coroa
+c.s.hongo|Chapéu-coco
+c.s.antena|Antenas
+c.s.audifonos|Fones
+c.s.flor|Flor
+c.s.casco|Capacete espacial
+c.s.barco|Barco de papel
+c.s.lampara|Lâmpada
+c.s.tiza|Gizes
+c.a.bermellon|Vermelhão
+c.a.cobalto|Cobalto
+c.a.mostaza|Mostarda
+c.a.pino|Pinheiro
+c.a.uva|Uva
+c.a.hueso|Osso
+c.a.rosa|Rosa
+c.a.noche|Noite
+c.a.cielo|Céu
+c.c.perro|Cachorro
+c.c.robot|Robô
+c.c.bote|Barco
+c.c.arbolito|Arvorezinha
+c.c.gata|Gata
+c.c.pelota|Bola
+c.c.marciano|Marciano
+c.c.sombra|Sombra de boné
+c.t.riso|Riso
+c.t.lima|Lima
+c.t.tango|Tango
+c.t.violeta|Violeta
+c.t.ceniza|Cinza
+c.t.marea|Maré
+l.primera|Primeira luz: vença um nível
+l.sala|Sala aberta: termine a sala de argila
+l.mitad|Meio prédio: chegue ao nível 50
+l.tiza|Giz completo: termine a história
+l.luces|Cem luzes: acenda todas
+l.limpio|Mão firme: 25 níveis com 3 estrelas
+l.perfecto|Sem uma falha: 100 níveis com 3 estrelas
+l.curiosa|Curiosidade: jogue 10 jogos diferentes
+l.todas|O Arquivo inteiro: jogue os 21
+l.lector|Quem lê, sabe: abra a página dos 21 jogos
+l.noche|Primeiro turno: encerre um processo
+l.turno|Turno longo: encerre 25 processos
+l.jefa|Chefia da noite: encerre 100 processos
+l.racha|Uma semana: 7 desafios diários seguidos
+l.dudas|Meia dúvida: responda 12 dilemas
+l.todas_dudas|Dúvida inteira: responda os 24 dilemas
+l.bola|Mesa quente: 20 000 pontos em Bola de Prata
+l.baldosas|Piso limpo: 1500 pontos em Ladrilhos
+l.caida|Até o fundo: 3000 pontos em Queda
+l.moda|Com estilo: use chapéu, casaco e companhia
+l.capsula|Mensagem enviada: compartilhe sua cápsula
+l.secreto|O ponto cinza: um segredo de 1980
+l.clave|O velho código: cima, cima, baixo, baixo…
+l.lumbre|Cócegas: incomode a Lumbre
+sec.punto.t|One Zero esteve aqui
+sec.punto.x|Em 1980 uma empresa não deixava os autores assinarem os jogos. Um deles escondeu o nome numa sala secreta, aonde se chegava carregando um ponto cinza. Esta sala é para ele e para todos os que nunca puderam assinar. Na parede, a giz, alguém deixou outros nomes: Doc Element, Turno Cero, Run City, Like Book, Hilvana, Like Music. Dizem que são vizinhos.
+sec.clave.t|O código ainda funciona
+sec.clave.x|Dalia levanta os olhos. «Quem te ensinou isso? Não, não me conte. Tome: quarenta fichas, e nem uma palavra para o Merma.»
+sec.lumbre.t|«Isso não é um botão»
+sec.lumbre.x|Lumbre registra sete toques. «Consulta: é carinho ou teste de estresse?» Ela pensa um pouco. «Vou arquivar nas duas pastas.»
+tz.t|Giz
+tz.listo|Acender a última luz
+tz.mensaje|Escreva uma mensagem (se quiser)
+tz.1|Quem pisar na linha conta uma piada.
+tz.2|O 7 se pula de olhos fechados.
+tz.3|Joga-se em silêncio até o 5.
+tz.4|A pedra é lançada pela outra pessoa.
+tz.5|Se passar um cachorro, todos voltam ao 1.
+tz.6|O céu vale por dois.
+tz.7|Ninguém ganha até que todos ganhem.
+tz.8|A cada volta, pula-se com o outro pé.
+tz.9|Pode-se pedir desculpa uma vez e repetir.
+tz.10|Quem está perdendo inventa a próxima regra.
+tz.11|No 3 é preciso dizer algo verdadeiro.
+tz.12|Joga-se até acenderem as luzes da rua.
+tz.capsula|Sua cápsula
+tz.enviar|Enviar a cápsula
+tz.cambiar|Mudar as regras
+tz.privado|O link leva as regras, sua mensagem e seu apelido. Só quem o receber pode ver.
+tz.invita|Deixei um jogo para você no Arquivo. Joga-se com giz.
+tz.llego|Alguém deixou um jogo para você
+tz.de|Quem manda é {x}. Inventou para jogar com você.
+tz.como|Desenhe a amarelinha no chão, jogue uma pedra e siga estas regras até escurecer.
+tz.entrar|Entrar no Arquivo
+g.ur.n|Ur
+g.ur.l|O jogo de tabuleiro mais antigo cujas regras ainda temos
+g.ur.r|Leve todas as suas peças até o fim. Lance os dados, mova uma peça e, se cair sobre uma rival no caminho do meio, ela recomeça. Nas flores ninguém toca em você e você lança de novo. Uma vez por partida você pode usar o Presságio, que vira os quatro dados.
+g.ur.f|Por volta de 2600 a.C. · Mesopotâmia
+ur.tirar|Lançar
+ur.mueve|Mover da casa {a} para a {b}
+ur.fuera|{a} por entrar, {b} na chegada
+ur.presagio|Presságio
+ur.nada|Saiu {n}: nenhum movimento possível.
+ur.solo_presagio|Nenhum movimento possível, a não ser com o Presságio.
+ur.pie|Lance os dados.
+ur.presagio_pie|Os dados viraram.
+ur.come|Uma peça recomeça.
+ur.roseta|Flor: lance de novo.
+g.siembra.n|Semeadura
+g.siembra.l|Pegue um monte e solte de uma em uma
+g.siembra.r|Escolha uma cova do seu lado: as sementes são distribuídas de uma em uma para a direita. Se a última cair no seu celeiro, você joga de novo. Se cair numa cova sua que estava vazia, você leva as da frente. A semente dourada vale 3 e é sempre semeada por último.
+g.siembra.f|Mais de mil anos · África e Ásia
+si.granero|Celeiro
+si.hoyo|Cova {n}
+si.oro|semente dourada
+si.pie|Escolha uma cova do seu lado.
+si.captura|Captura de {n} sementes.
+si.otra|Caiu no celeiro: mais uma vez.
+g.ajedrez.n|Xadrez
+g.ajedrez.l|Mil e quinhentos anos da mesma briga
+g.ajedrez.r|Toque numa peça e depois na casa. Vence quem der xeque-mate. Você pode enfrentar dez níveis de máquina, resolver problemas sempre novos, tentar a saída sorteada ou repetir o final da máquina de 1912.
+g.ajedrez.f|Por volta do ano 600 · Índia e Pérsia
+aj.jugadas|Lances
+aj.atras|Desfazer
+aj.girar|Girar
+aj.copiar|Copiar partida
+aj.p1|peão
+aj.p2|cavalo
+aj.p3|bispo
+aj.p4|torre
+aj.p5|dama
+aj.p6|rei
+aj.blanca|das brancas
+aj.negra|das pretas
+aj.blancas|brancas
+aj.negras|pretas
+aj.puede|pode jogar aqui
+aj.juegan_b|Brancas jogam e dão mate em {n}
+aj.juegan_n|Pretas jogam e dão mate em {n}
+aj.jaque|xeque
+aj.corona|O peão vira…
+aj.enroque|Para rocar, toque no rei e depois na torre dele.
+aj.mirando|Revendo a partida…
+aj.clave|O lance que mudou tudo foi o {n}: você jogou {a} e era melhor {b}.
+aj.limpia|Nenhum lance seu mudou o rumo da partida.
+aj.prueba|Tente {x}
+aj.buscando|Procurando um problema novo…
+aj.mate1|Há mate em um lance.
+aj.mate2|Há mate em dois lances. O primeiro é a chave.
+aj.nosale|Não é esse. Veja que casas sobram para o rei.
+aj.eran|Você resolveu {n}.
+aj.bien|Mate!
+aj.torre|Dê mate com torre e rei em menos de 50 lances.
+aj.960|A fila de trás foi sorteada. As regras não mudam.
+aj.pie|Toque numa peça.
+aj.m_partida|Partida
+aj.m_960|Saída sorteada
+aj.m_problema|Problemas
+aj.m_torre|Final de 1912
+aj.f_mate|Xeque-mate
+aj.f_ahogado|Afogado: o rei não está em xeque, mas não pode se mover.
+aj.f_cincuenta|Cinquenta lances sem capturas nem peões.
+aj.f_repeticion|A mesma posição três vezes.
+aj.f_material|Não restam peças para dar mate.
+g.quince.n|Quinze
+g.quince.l|Ponha os números em ordem, se der
+g.quince.r|Toque numa peça da linha ou da coluna do espaço vazio para deslizá-la. Ordene os números do menor ao maior, com o vazio no fim. Atenção: algumas mesas não têm solução. Se achar que é uma dessas, diga.
+g.quince.f|1880 · Estados Unidos
+qu.imposible|É impossível
+qu.hueco|Vazio
+qu.mov|Movimentos: {n}
+qu.fin|Resolvido em {n} movimentos.
+qu.cierto|Você tem razão: esta mesa não tem solução. Perceber isso também é vencer.
+qu.falso|Esta tem solução. São 20 movimentos a mais.
+g.bola.n|Bola de Prata
+g.bola.l|A bola sempre cai. O que importa é quanto ela demora
+g.bola.r|Segure e solte para lançar. Toque na metade esquerda ou direita para mover as palhetas. Pode empurrar a mesa, mas não muito. Cumpra a missão de cada década para viajar à seguinte.
+g.bola.f|1931 até hoje · Chicago
+bo.lanza|Segure e solte para lançar
+bo.falta|Falta: você empurrou demais
+bo.decada|Anos {x}
+bo.devuelta|Bola grátis
+g.pianola.n|Pianola
+g.pianola.l|Toque o que falta no papel
+g.pianola.r|As notas descem por quatro pistas. Toque em cada pista quando a nota chegar à linha. Também dá para usar as teclas D, F, J e K. Com três rasgos, o rolo acaba.
+g.pianola.f|1895 a 1930 · Feiras e salões
+g.montones.n|Montes
+g.montones.l|Tire, tire e não fique com a ruim
+g.montones.r|Na sua vez, tire quantas fichas quiser de um só monte. No modo normal, vence quem tirar a última; ao contrário, perde. As lâmpadas mostram cada monte em binário: se a soma der zero, quem joga está em apuros.
+g.montones.f|1901 e 1951 · Harvard e Londres
+mo.lamparas|Lâmpadas
+mo.normal|vence quem tirar a última
+mo.reves|perde quem tirar a última
+mo.quitar|Tirar {n}
+mo.escoge|Escolha fichas
+mo.monton|Monte {i}: {n} fichas
+mo.suma|Soma:
+mo.pie|Quem tirar a última ficha vence.
+mo.pie_reves|Ao contrário: quem tirar a última ficha perde.
+g.cuatro.n|Quatro
+g.cuatro.l|Quatro em linha, até o chão mudar
+g.cuatro.r|Solte uma ficha numa coluna. Vence quem juntar quatro em linha, em qualquer direção. Uma vez por partida você pode virar o tabuleiro: tudo cai para o outro lado.
+g.cuatro.f|1974 · Mas é mais antigo
+cu4.voltear|Virar
+cu4.col|Coluna {x}, {n} fichas
+cu4.pie|Solte uma ficha ou vire o tabuleiro.
+g.rebote.n|Rebote
+g.rebote.l|Duas barras, um ponto e quatro cantos
+g.rebote.r|Defenda a sua borda. Mova a barra com o dedo, o mouse ou as teclas. Se a barra estiver em movimento ao tocar a bola, dá efeito. A cada dez toques entra outra bola. Vence quem ficar de pé por último.
+g.rebote.f|1958 e 1972 · Nova York e Califórnia
+g.orbitas.n|Órbitas
+g.orbitas.l|Um só botão e uma estrela que puxa
+g.orbitas.r|Sua nave gira sozinha. Segure o botão para avançar e solte para atirar. A estrela atrai tudo, inclusive os tiros. Vence quem chegar primeiro à meta.
+g.orbitas.f|1962 · Massachusetts
+g.muro.n|Muro
+g.muro.l|Quebre a parede antes que ela canse você
+g.muro.r|Mova a barra e não deixe a bola cair. Cada tijolo especial faz uma coisa diferente. Terminado um muro, começa outro. Truque antigo: mande a bola para trás da parede.
+g.muro.f|1976 · Califórnia
+mu.muro|Muro {n}
+g.culebra.n|Cobrinha
+g.culebra.l|Coma, cresça e não se morda
+g.culebra.r|Deslize ou use as setas para virar. Se você se morder, não morre: se corta, e o pedaço perdido fica como obstáculo. Contra outras cobras, vence a última de pé.
+g.culebra.f|1976 e 1997 · Fliperamas e celulares
+cu.corte|Corte!
+g.llaves.n|Três Chaves
+g.llaves.l|Um castelo, três portas e uma só mão livre
+g.llaves.r|Encontre o caderno perdido. Cada porta se abre com a chave da sua cor, mas você só pode carregar uma coisa por vez. A espada vence dragões, se estiver com você. Deslize para andar e toque para soltar o que carrega.
+g.llaves.f|1980 · Salas de estar
+ll.abre|A porta se abriu. A chave se gastou.
+ll.cerrada|Está trancada. Você precisa da chave dessa cor.
+ll.busca|Procure o caderno perdido.
+ll.fin|Você achou o caderno. As folhas estão em branco, menos uma.
+ll.llave|Você leva uma chave.
+ll.espada|Você leva a espada.
+ll.punto|Você leva… um ponto?
+ll.vence|Um dragão a menos.
+g.faroles.n|Lampiões
+g.faroles.l|O labirinto muda quando você o resolve
+g.faroles.r|Percorra o labirinto e acenda todos os lampiões. Quatro sombras perseguem você e cada uma pensa de um jeito. O lampião grande as assusta por um tempo. Ao terminar, o labirinto se refaz.
+g.faroles.f|1980 · Japão
+fa.listo|Labirinto {n}
+g.bodega.n|Depósito
+g.bodega.l|Só se empurra. Quase sempre
+g.bodega.r|Empurre as caixas até os xis. Não dá para puxar, exceto uma vez por depósito, com a corda. Pode desfazer quantas vezes quiser.
+g.bodega.f|1982 · Japão
+be.pie|Passos: {n} · Cordas: {c}
+be.fin|Arrumado em {n} passos.
+be.nojala|Para puxar, é preciso uma caixa atrás de você e espaço à frente.
+be.jala|Ande: a caixa atrás de você vem junto.
+be.atras|Desfazer
+be.cuerda|Corda
+g.minas.n|Minas
+g.minas.l|Aqui você nunca precisa adivinhar
+g.minas.r|Cada número diz quantas minas encostam nele. Descubra todo o resto. Segure o dedo ou use o botão para pôr bandeiras. Cada campo é verificado antes de chegar a você: sempre dá para resolver pensando.
+g.minas.f|1990 · Escritórios do mundo todo
+mi.bandera|Bandeira
+mi.tapada|coberta
+mi.mina|mina
+mi.empieza|Abra qualquer casa. A primeira é sempre segura.
+mi.fin|Campo limpo em {n} segundos.
+mi.fin_mal|Essa avisava. Olhe os números ao lado.
+mi.mal|Esta bandeira está no lugar errado.
+mi.uno|O número marcado já tem todas as suas minas: o resto é seguro.
+mi.dos|Compare os dois números marcados: a diferença diz o que é seguro.
+mi.cuenta|Conte as minas que faltam: o resto é seguro.
+g.baldosas.n|Ladrilhos
+g.baldosas.l|Três peças à vista e nenhuma armadilha
+g.baldosas.r|Arraste as peças para o tabuleiro. Ao encher uma linha, uma coluna ou um quadro de 3 × 3, ele se limpa. Toque numa peça para girá-la: cada giro gasta um, e você ganha giros limpando.
+g.baldosas.f|Anos 2010 · No bolso
+ba.pie|Giros: {n}
+ba.sin|Você não tem mais giros. Limpe três linhas para ganhar outro.
+ba.fin|Não cabe mais nenhuma peça.
+g.caida.n|Queda
+g.caida.l|Segure para quebrar. Solte para viver
+g.caida.r|Segure o dedo para cair e quebrar os pisos coloridos. Solte antes de tocar nos escuros. Se quebrar muitos seguidos, você pega fogo e por um momento nada o para.
+g.caida.f|Por volta de 2018 · Na fila do banco
+ca.torre|Torre {n}
+ca.sosten|Segure para cair. Solte para quicar.
+g.dilemo.n|Dilema
+g.dilemo.l|Perguntas sem resposta certa
+g.dilemo.r|Leia, decida e veja o que acontece. Não há pontos nem respostas boas. Alguns dilemas voltam com um detalhe diferente, para ver se você mantém a sua razão.
+g.dilemo.f|1967 · Oxford
+di.pie|Vá com calma.
+di.vuelve|Este você já conhece. Algo mudou.
+di.igual|Você manteve a sua decisão.
+di.cambio|Desta vez você decidiu diferente. Que detalhe mexeu com você?
+di.voces|Ouvir quatro vozes
+di.ver|Ver meu mapa
+di.mapa|De onde você decide
+di.c|Consequências
+di.d|Dever
+di.u|Cuidado
+di.l|Liberdade
+di.firme|Você manteve a decisão em {a} de {b} dilemas repetidos.
+di.nota|Com {n} respostas. Não é um diagnóstico: é um espelho pequeno, e muda com você.
+di.fin|As perguntas ficam abertas.
+g.ingenio.n|Engenho
+g.ingenio.l|Encontre a regra escondida
+g.ingenio.r|Há nove quadros e falta um. Descubra o que muda de uma coluna para outra e de uma linha para outra, e escolha o que falta. São dez perguntas novas a cada vez.
+g.ingenio.f|1936 · Inglaterra
+in.pie|Qual está faltando?
+in.si|Era isso.
+in.no|Mudava isto: {x}.
+in.r_n|a quantidade
+in.r_r|o giro
+in.r_k|o preenchimento
+in.r_t|o tamanho
+in.r_f|a figura
+in.fin|Você acertou {n} de {t}.
+in.aviso|Mostra como você foi hoje neste jogo. Não mede a sua inteligência.
+in.f0|círculo
+in.f1|quadrado
+in.f2|triângulo
+in.f3|seta
+in.f4|esquadro
+in.k0|vazio
+in.k1|cheio
+in.k2|colorido
+in.t0|pequeno
+in.t1|médio
+in.t2|grande
+g.espejo.n|Espelho
+g.espejo.l|Vinte frases e nenhuma nota
+g.espejo.r|Diga o quanto cada frase parece com você. No fim aparece um desenho de cinco traços. Nenhum extremo é melhor. Nada sai deste aparelho.
+g.espejo.f|1936 a 1990 · Um dicionário
+es.pregunta|O quanto isso parece com você?
+es.pie|Não pense demais.
+es.atras|← Frase anterior
+es.v0|Nada
+es.v1|Pouco
+es.v2|Mais ou menos
+es.v3|Bastante
+es.v4|Totalmente
+es.f1|Fico pensando em ideias estranhas, mesmo que não sirvam para nada.
+es.f2|Termino o que começo.
+es.f3|Fico com energia depois de um encontro com muita gente.
+es.f4|Percebo logo quando alguém não está bem.
+es.f5|Fico remoendo o que pode dar errado.
+es.f6|Prefiro o que já conheço.
+es.f7|Deixo minhas coisas em qualquer lugar.
+es.f8|Prefiro ouvir a falar.
+es.f9|Tenho dificuldade de me interessar pelos problemas dos outros.
+es.f10|Pouquíssimas coisas me tiram o sono.
+es.f11|Gosto de experimentar comidas, músicas ou caminhos novos.
+es.f12|Faço planos e cumpro.
+es.f13|Puxo conversa com desconhecidos.
+es.f14|Cedo, desde que os outros fiquem bem.
+es.f15|Meu humor muda com facilidade.
+es.f16|Arte e poesia me entediam.
+es.f17|Deixo tudo para a última hora.
+es.f18|Num grupo grande, fico de lado.
+es.f19|Digo o que penso, mesmo que doa.
+es.f20|Numa emergência, mantenho a calma.
+es.o|Abertura
+es.r|Ordem
+es.e|Extroversão
+es.a|Amabilidade
+es.n|Sensibilidade
+es.eres|{x}, {y}
+es.oA|Curiosidade em marcha
+es.oB|Pés no chão
+es.rA|mão firme
+es.rB|mão solta
+es.eA|voz alta
+es.eB|voz baixa
+es.aA|porta aberta
+es.aB|fio claro
+es.nA|pele fina
+es.nB|pulso calmo
+es.toA|Você se sente atraído pelo que ainda não entende. Numa sala fechada, procura a fresta.
+es.toB|Você confia no que já testou. Enquanto outros correm atrás de novidades, você sabe onde está a chave.
+es.trA|As coisas ao seu redor acabam no lugar, e as promessas também.
+es.trB|Você improvisa bem. O plano serve até aparecer algo melhor.
+es.teA|As pessoas acendem você. Um silêncio longo parece uma pergunta.
+es.teB|Você se recarrega a sós. Quando fala, costuma ser porque tem algo a dizer.
+es.taA|Você mede uma partida por como o outro ficou.
+es.taB|Você prefere uma verdade incômoda a um acordo falso.
+es.tnA|Você sente a mudança do tempo antes de todos. Cansa, e também avisa.
+es.tnB|Quando tudo treme, os outros olham para você.
+es.nota|É um jogo inspirado nos cinco traços que a psicologia estuda. Não é um diagnóstico.
+es.fin|O espelho fica aqui. Você segue.

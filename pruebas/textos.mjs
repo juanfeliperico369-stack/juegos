@@ -1,0 +1,10 @@
+// Comprueba que ninguna clave de texto falte y que las traducciones respeten los {huecos}.
+import { readFileSync as lee, readdirSync } from 'node:fs'; import { fileURLToPath } from 'node:url'; import { leeTextos, leeHistoria } from '../tools/textos.mjs';
+const R = fileURLToPath(new URL('..', import.meta.url)), t = leeTextos(R), h = leeHistoria(R), us = new Set(); let mal = 0; const di = (...x) => { mal++; console.log('✗', ...x); };
+for (const d of ['src/', 'src/juegos/']) for (const f of readdirSync(R + d)) if (f.endsWith('.js')) { const s = lee(R + d + f, 'utf8'); for (const m of s.matchAll(/\bT\(([^()]*(?:\([^()]*\)[^()]*)*)\)/g)) { const a = m[1].split(', {')[0]; if (/['`]\s*\+|\$\{/.test(a)) continue; for (const k of a.matchAll(/'([\w.]+)'/g)) { const p = a.slice(0, k.index).trimEnd(); if (/===$/.test(p)) continue; us.add(k[1]); } } }
+const js = 'ur siembra ajedrez quince bola pianola montones cuatro rebote orbitas muro culebra llaves faroles bodega minas baldosas caida dilemo ingenio espejo'.split(' '); for (const j of js) for (const c of 'nlrfsp') us.add(`g.${j}.${c}`);
+for (const k of us) if (!(k in t.es)) di('es: falta', k);
+const hu = (s) => (s.match(/\{\w+\}/g) || []).sort().join(), largo = /^g\.\w+\.[sp]$/;
+for (const l in t) { let n = 0; for (const k in t.es) { if (!(k in t[l])) { if (l === 'en' || !largo.test(k)) di(`${l}: falta ${k}`); continue; } n++; if (hu(t.es[k]) !== hu(t[l][k])) di(`${l}: huecos distintos en ${k}`); } for (const k in t[l]) if (!(k in t.es)) di(`${l}: sobra ${k}`); console.log(l, n, 'textos'); }
+for (const l in h) { const H = h[l]; if (H.salas.length !== 10 || H.salas.some((s, i) => s.niv.filter(Boolean).length !== 10 || s.intro.length !== 3 || !s.dec[5] || (i < 9 && !s.dec[10]))) di(l, 'historia incompleta'); if (H.dilemas.length !== 24 || H.dilemas.some(d => d.ops.length !== 2 || !d.ops[0].m || !d.obj || Object.keys(d.v).length !== 4)) di(l, 'dilemas incompletos'); if (Object.keys(H.epi).length !== 4 || H.casos.historias.length !== 10 || H.casos.nombres.length !== 10) di(l, 'expedientes incompletos'); }
+console.log(mal ? `${mal} problemas` : 'textos en orden'); process.exit(mal ? 1 : 0);

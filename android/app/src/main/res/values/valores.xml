@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bermellon">#E8432E</color><color name="fondo">#E6EAED</color><string name="compartir">Compartir</string>
+    <style name="Tema" parent="android:Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@color/fondo</item></style>
+</resources>

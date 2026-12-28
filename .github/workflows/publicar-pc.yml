@@ -1,0 +1,16 @@
+# Manual: Actions → «Descargas de PC» → Run workflow. Arma los ZIP de Windows, Mac y Linux y los deja en un lanzamiento en borrador.
+name: Descargas de PC
+on: { workflow_dispatch: { inputs: { canal: { type: choice, options: [pc, premium], default: pc } } } }
+permissions: { contents: write }
+jobs:
+  armar:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm run -s prueba && node tools/pc.mjs --canal "$CANAL"
+        env: { CANAL: "${{ inputs.canal }}" }
+      - run: gh release create "v$(node -p "require('./package.json').version")-$CANAL" dist/pc/*.zip --draft --title "Archivo de Juegos" --notes "Descargas de PC" --target "$GITHUB_SHA"
+        env: { GH_TOKEN: "${{ github.token }}", CANAL: "${{ inputs.canal }}" }

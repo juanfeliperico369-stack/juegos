@@ -1,0 +1,601 @@
+# interfaz
+titulo|Archivo de Juegos
+cerrar|Cerrar
+pausa|Pausa
+seguir|Seguir
+saltar|Saltar
+volver|Volver
+listo|Listo
+salir|Salir
+jugar|Jugar
+otra_vez|Otra vez
+empezar_otra|Empezar de nuevo
+copiar|Copiar
+copiado|Copiado
+no_copio|No se pudo copiar solo. Selecciona el texto y cópialo.
+empezar|Entrar al Archivo
+seguir_historia|Seguir la historia
+historia|Ir a la historia
+nivel|Nivel {n}
+luces|{n} de 100 luces encendidas
+corredor|Corredor del Archivo: desliza para recorrer las diez salas
+salas|Salas
+general|Todo
+vitrina|Vitrina
+ajustes|Ajustes
+fichas_tienes|Tienes {n} fichas
+fichas_mas|+{n} fichas
+dificultad|Dificultad
+meta_puntos|Meta: {n}
+mejor|Mejor: {n}
+marca_nueva|Marca nueva
+como|Cómo quieres jugar
+solo|A solas
+contra|Contra la máquina
+juntos|En esta pantalla
+relevo|Por relevos
+relevo_x|Todos juegan el mismo reto, uno tras otro. Gana quien haga más puntos.
+n_personas|{n} personas
+n_maquinas|Máquinas: {n}
+rollo|Rollo
+todos_saben|Lo que casi todos saben
+casi_nadie|Lo que casi nadie sabe
+cerrado|Se abre al llegar al nivel {n} de la historia.
+comprar|Abrir todo · {x}
+comprado|Todo está abierto. Gracias.
+donar|Donar
+jugador|Jugador {n}
+rival|Rival
+tu|Tú
+tu_nombre|Tu nombre o apodo
+maquina|Máquina
+turno_de|Turno: {x}
+mismo_reto|Es el mismo reto para todos. No mires la pantalla del otro.
+gana_x|Gana {x}
+ganaste|¡Ganaste!
+perdiste|Esta vez no
+se_acabo|Se acabó
+empate|Empate
+espera_rival|Falta que termine la otra persona.
+listos|¿Listos?
+casi|Casi
+sin_castigo|Aquí perder no cuesta nada. Prueba otra vez.
+mas_facil|La próxima será un poco más fácil. También puedes seguir la historia sin ganar.
+dejarlo|Seguir la historia
+luz|Luz {n} encendida
+estrellas|{n} de 3 estrellas
+decide|Tú decides
+pista|Pista
+historia_en|En este idioma están la interfaz y los juegos. La historia, los dilemas y los datos curiosos se leen en inglés.
+privado|El juego no tiene cuentas, no pide datos y no usa internet. Tu partida vive en este equipo y es tuya.
+marcas_x|Los nombres de juegos y empresas que aparecen en los datos históricos pertenecen a sus dueños. Este juego no tiene relación con ellos.
+creditos|Hecho por One Zero · Infinite Tree\nMedellín, Colombia
+quien.b|Balatu
+quien.d|Dalia
+quien.l|Lumbre
+quien.m|Merma
+quien.t|Teo
+fin.t|Final
+acc.izq|Izquierda
+acc.der|Derecha
+acc.arr|Arriba
+acc.aba|Abajo
+acc.a|Acción
+acc.b|Segunda acción
+mod.rapido|rápido
+mod.lento|lento
+mod.espejo|al revés
+# turno de noche
+noche.t|Turno de noche
+noche.exp|Expediente n.º {n}
+noche.decide|La partida quedó jugada. Falta decidir qué se hace con esto.
+noche.cerrado|Expediente {n} cerrado
+noche.otro|Siguiente expediente
+noche.pasa|Pasar al siguiente
+dia.t|El reto de hoy
+dia.x|Es el mismo para todo el mundo. Días seguidos: {n}.
+dia.hecho|Hecho. Días seguidos: {n}. Mañana hay otro.
+dia.jugar|Jugar el reto de hoy
+# red
+red.t|Dos equipos
+red.que|Juega con otra persona, cada quien en su equipo. Los dos deben estar en la misma red Wi-Fi o en el punto de acceso de un teléfono.
+red.nota|La conexión es directa. No pasa por ningún servidor y no necesita internet.
+red.abrir|Abrir sala
+red.unirme|Unirme
+red.paso1|Muéstrale este código a la otra persona
+red.paso2|Lee el código que aparece en su pantalla
+red.paso1b|Lee el código de la sala
+red.paso2b|Muéstrale este código a quien abrió la sala
+red.leer|Leer con la cámara
+red.pega|O pega aquí el código
+red.usar|Usar este código
+red.codigo|Código para compartir
+red.con|Conectado con {x}
+red.escoge_otro|{x} escoge el juego. Espera un momento.
+red.cortar|Desconectar
+red.nohay|Este navegador no permite la conexión directa entre equipos. Pueden jugar en la misma pantalla o por relevos.
+red.sincamara|No se pudo usar la cámara. Copia el código y pégalo.
+red.malcodigo|Ese código no sirve. Revisa que esté completo.
+red.perdida|Se perdió la conexión.
+red.salio|{x} salió del juego.
+red.espera|Le avisamos. Ya casi empieza.
+# ajustes
+a.idioma|Idioma
+a.oir|Sonido
+a.vol|Efectos
+a.mus|Música
+a.vib|Vibración
+a.vib_x|En los teléfonos que la tienen
+a.ver|Pantalla
+a.tema|Tema
+a.t_auto|Como el equipo
+a.t_claro|Claro
+a.t_oscuro|Oscuro
+a.tam|Tamaño del texto
+a.contraste|Contraste alto
+a.contraste_x|Quita la trama y refuerza los bordes
+a.formas|Colores para daltonismo
+a.formas_x|Cada jugador también tiene su propia forma
+a.aire|Texto más separado
+a.aire_x|Más espacio entre letras y renglones
+a.quieto|Menos movimiento
+a.quieto_x|Detiene las animaciones de adorno
+a.jugar|Juego
+a.ayuda|Ayuda
+a.ayuda_x|Más vidas y más tiempo, sin quitar premios
+a.vel|Velocidad de los juegos
+a.botones|Botones en pantalla
+a.b_auto|Automático
+a.b_si|Siempre
+a.b_no|Nunca
+a.zurdo|Botones para zurdos
+a.zurdo_x|Cambia los botones de lado
+a.teclas|Teclas
+mando_si|Mando conectado
+mando_no|Mando desconectado
+mando_x|Un mando de consola funciona apenas lo conectas. La cruceta o la palanca mueven, el botón de abajo escoge, el de la derecha devuelve y Start pausa.
+a.teclas_ini|Volver a las teclas iniciales
+a.partida|Tu partida
+a.partida_x|Llévala a otro equipo o guárdala donde quieras. Es un archivo tuyo.
+a.guardar|Guardar en archivo
+a.copiar|Copiar como texto
+a.traer|Traer una partida
+a.traer_x|Reemplaza la partida de este equipo. Escoge el archivo o pega el texto.
+a.pega|Pega aquí la partida
+a.usar|Usar esta partida
+a.mala|Eso no es una partida del Archivo.
+a.lista|Partida cargada
+a.borrar|Borrar todo
+a.borrar_x|Se borra el avance, las fichas y las marcas de este equipo. No se puede deshacer. Los ajustes se quedan.
+a.borrar_si|Sí, borrar
+a.sobre|Acerca de
+a.lic|Licencias
+# vitrina
+vitrina_x|Las fichas se ganan jugando. Nada de aquí da ventaja.
+v.sombrero|Sombreros
+v.abrigo|Abrigos
+v.compania|Compañía
+v.tinta|Tintas de la interfaz
+puesto|Puesto
+en_nivel|Nivel {n}
+en_logro|Con un secreto
+faltan|Te faltan {n} fichas.
+logros|Logros
+c.s.gorra|Gorra
+c.s.corona|Corona
+c.s.hongo|Bombín
+c.s.antena|Antenas
+c.s.audifonos|Audífonos
+c.s.flor|Flor
+c.s.casco|Casco espacial
+c.s.barco|Barco de papel
+c.s.lampara|Bombillo
+c.s.tiza|Tizas
+c.a.bermellon|Bermellón
+c.a.cobalto|Cobalto
+c.a.mostaza|Mostaza
+c.a.pino|Pino
+c.a.uva|Uva
+c.a.hueso|Hueso
+c.a.rosa|Rosa
+c.a.noche|Noche
+c.a.cielo|Cielo
+c.c.perro|Perro
+c.c.robot|Robot
+c.c.bote|Bote
+c.c.arbolito|Arbolito
+c.c.gata|Gata
+c.c.pelota|Pelota
+c.c.marciano|Marciano
+c.c.sombra|Sombra con gorra
+c.t.riso|Riso
+c.t.lima|Lima
+c.t.tango|Tango
+c.t.violeta|Violeta
+c.t.ceniza|Ceniza
+c.t.marea|Marea
+l.primera|Primera luz: supera un nivel
+l.sala|Sala abierta: termina la sala de arcilla
+l.mitad|Medio edificio: llega al nivel 50
+l.tiza|Tiza completa: termina la historia
+l.luces|Cien luces: enciéndelas todas
+l.limpio|Buen pulso: 25 niveles con 3 estrellas
+l.perfecto|Sin una falla: 100 niveles con 3 estrellas
+l.curiosa|Curiosidad: juega 10 juegos distintos
+l.todas|El Archivo entero: juega los 21
+l.lector|Quien lee, sabe: abre la página de los 21 juegos
+l.noche|Primer turno: cierra un expediente
+l.turno|Turno largo: cierra 25 expedientes
+l.jefa|Jefatura de noche: cierra 100 expedientes
+l.racha|Una semana: 7 retos diarios seguidos
+l.dudas|Media duda: contesta 12 dilemas
+l.todas_dudas|Duda entera: contesta los 24 dilemas
+l.bola|Mesa caliente: 20 000 puntos en Bola de Plata
+l.baldosas|Piso limpio: 1500 puntos en Baldosas
+l.caida|Hasta el fondo: 3000 puntos en Caída
+l.moda|Con estilo: ponte sombrero, abrigo y compañía
+l.capsula|Mensaje enviado: comparte tu cápsula
+l.secreto|El punto gris: un secreto de 1980
+l.clave|La vieja clave: arriba, arriba, abajo, abajo…
+l.lumbre|Cosquillas: molesta a Lumbre
+sec.punto.t|Aquí estuvo One Zero
+sec.punto.x|En 1980 una empresa no dejaba que sus autores firmaran los juegos. Uno de ellos escondió su nombre en un cuarto secreto, al que se llegaba cargando un punto gris. Este cuarto es para él y para todos los que nunca pudieron firmar. En la pared, con tiza, alguien dejó otros nombres: Doc Element, Turno Cero, Run City, Like Book, Hilvana, Like Music. Dicen que son vecinos.
+sec.clave.t|La clave todavía funciona
+sec.clave.x|Dalia levanta la vista. «¿Quién te enseñó eso? No, no me digas. Toma: cuarenta fichas y no se lo cuentes a Merma».
+sec.lumbre.t|«Eso no es un botón»
+sec.lumbre.x|Lumbre registra siete toques. «Consulta: ¿es cariño o prueba de estrés?». Se queda pensando. «Lo archivo en las dos carpetas».
+# tiza
+tz.t|Tiza
+tz.listo|Encender la última luz
+tz.mensaje|Escribe un mensaje (si quieres)
+tz.1|Quien pise la raya cuenta un chiste.
+tz.2|El 7 se salta con los ojos cerrados.
+tz.3|Se juega en silencio hasta el 5.
+tz.4|La piedra la lanza la otra persona.
+tz.5|Si pasa un perro, todos vuelven al 1.
+tz.6|El cielo vale por dos.
+tz.7|Nadie gana hasta que ganen todos.
+tz.8|Cada vuelta se salta con el otro pie.
+tz.9|Se puede pedir perdón una vez y repetir.
+tz.10|El que va perdiendo inventa la regla que sigue.
+tz.11|En el 3 hay que decir algo cierto.
+tz.12|Se juega hasta que prendan las luces de la calle.
+tz.capsula|Tu cápsula
+tz.enviar|Enviar la cápsula
+tz.cambiar|Cambiar las reglas
+tz.privado|El enlace lleva las reglas, tu mensaje y tu apodo. Solo lo ve quien lo reciba.
+tz.invita|Te dejé un juego en el Archivo. Se juega con tiza.
+tz.llego|Alguien te dejó un juego
+tz.de|Te lo manda {x}. Lo inventó para jugarlo contigo.
+tz.como|Pinta la rayuela en el piso, lanza una piedra y sigue estas reglas hasta que oscurezca.
+tz.entrar|Entrar al Archivo
+# ur
+g.ur.n|Ur
+g.ur.l|El juego de mesa más viejo del que conservamos las reglas
+g.ur.r|Lleva todas tus fichas hasta el final. Tira los dados, mueve una ficha y, si caes sobre una rival en el camino del medio, vuelve a empezar. En las flores nadie te toca y tiras otra vez. Una vez por partida puedes usar el Presagio, que voltea los cuatro dados.
+g.ur.f|Hacia 2600 a. C. · Mesopotamia
+g.ur.s|El arqueólogo Leonard Woolley encontró los tableros en los años veinte, en las tumbas reales de Ur, en lo que hoy es Irak. Es un juego de carreras, pariente lejano del parqués.
+g.ur.p|Sabemos jugarlo por una tablilla que un escriba, Itti-Marduk-balatu, copió hacia el año 177 a. C. y que Irving Finkel descifró en el Museo Británico. Además, alguien rayó un tablero en la base de un toro alado de un palacio asirio: seguramente un guardia aburrido.
+ur.tirar|Tirar
+ur.mueve|Mover de la casilla {a} a la {b}
+ur.fuera|{a} por salir, {b} en la meta
+ur.presagio|Presagio
+ur.nada|Salió {n}: no hay movimiento posible.
+ur.solo_presagio|Sin movimiento posible, salvo que uses el Presagio.
+ur.pie|Tira los dados.
+ur.presagio_pie|Los dados se voltearon.
+ur.come|Una ficha vuelve a empezar.
+ur.roseta|Flor: tira otra vez.
+g.siembra.n|Siembra
+g.siembra.l|Recoge un montón y suéltalo de a una
+g.siembra.r|Escoge un hoyo de tu lado: las semillas se reparten de a una hacia la derecha. Si la última cae en tu granero, juegas otra vez. Si cae en un hoyo tuyo que estaba vacío, te llevas las de enfrente. La semilla dorada vale 3 y siempre se siembra de última.
+g.siembra.f|Más de mil años · África y Asia
+g.siembra.s|Lo llaman mancala y se juega en buena parte de África, Asia y el Caribe, con tableros de madera o con huecos en la tierra.
+g.siembra.p|«Mancala» no es un juego: es una familia de cientos. El nombre viene de una palabra árabe que significa mover. La versión que venden en cajas en Estados Unidos es apenas de mediados del siglo XX.
+si.granero|Granero
+si.hoyo|Hoyo {n}
+si.oro|semilla dorada
+si.pie|Escoge un hoyo de tu lado.
+si.captura|Captura de {n} semillas.
+si.otra|Cayó en el granero: otro turno.
+g.ajedrez.n|Ajedrez
+g.ajedrez.l|Mil quinientos años de la misma pelea
+g.ajedrez.r|Toca una pieza y después la casilla. Gana quien dé jaque mate. Puedes jugar contra diez niveles de máquina, resolver problemas nuevos cada vez, probar la salida al azar o repetir el final de la máquina de 1912.
+g.ajedrez.f|Hacia el año 600 · India y Persia
+g.ajedrez.s|Nació en la India como chaturanga, pasó a Persia y llegó a Europa con los árabes. En 1997 una computadora le ganó un encuentro al campeón del mundo.
+g.ajedrez.p|La dama era de las piezas más débiles: caminaba de a una casilla en diagonal. Se volvió poderosa hacia 1475, en España. Y en 1912 el ingeniero Leonardo Torres Quevedo construyó una máquina que jugaba sola un final de torre y rey, sin nadie escondido adentro.
+aj.jugadas|Jugadas
+aj.atras|Deshacer
+aj.girar|Girar
+aj.copiar|Copiar partida
+aj.p1|peón
+aj.p2|caballo
+aj.p3|alfil
+aj.p4|torre
+aj.p5|dama
+aj.p6|rey
+aj.blanca|de blancas
+aj.negra|de negras
+aj.blancas|blancas
+aj.negras|negras
+aj.puede|se puede jugar aquí
+aj.juegan_b|Juegan blancas y dan mate en {n}
+aj.juegan_n|Juegan negras y dan mate en {n}
+aj.jaque|jaque
+aj.corona|El peón se convierte en…
+aj.enroque|Para enrocar, toca el rey y después su torre.
+aj.mirando|Mirando la partida…
+aj.clave|La jugada que cambió todo fue la {n}: jugaste {a} y era mejor {b}.
+aj.limpia|No hubo ninguna jugada tuya que cambiara la partida.
+aj.prueba|Prueba {x}
+aj.buscando|Buscando un problema nuevo…
+aj.mate1|Hay mate en una jugada.
+aj.mate2|Hay mate en dos jugadas. La primera es la clave.
+aj.nosale|Esa no es. Mira qué casillas le quedan al rey.
+aj.eran|Resolviste {n}.
+aj.bien|¡Mate!
+aj.torre|Da mate con torre y rey antes de 50 jugadas.
+aj.960|La fila de atrás salió sorteada. Las reglas no cambian.
+aj.pie|Toca una pieza.
+aj.m_partida|Partida
+aj.m_960|Salida al azar
+aj.m_problema|Problemas
+aj.m_torre|Final de 1912
+aj.f_mate|Jaque mate
+aj.f_ahogado|Ahogado: el rey no está en jaque, pero no puede moverse.
+aj.f_cincuenta|Cincuenta jugadas sin capturas ni peones.
+aj.f_repeticion|La misma posición tres veces.
+aj.f_material|No quedan piezas para dar mate.
+g.quince.n|Quince
+g.quince.l|Ordena los números, si se puede
+g.quince.r|Toca una pieza de la fila o la columna del hueco para correrla. Ordena los números de menor a mayor, con el hueco al final. Ojo: algunas mesas no tienen solución. Si crees que es una de esas, dilo.
+g.quince.f|1880 · Estados Unidos
+g.quince.s|Fue una fiebre mundial en 1880. El inventor de acertijos Sam Loyd dijo durante veinte años que era suyo y ofreció mil dólares a quien resolviera una versión.
+g.quince.p|No era suyo: parece que lo ideó Noyes Chapman, jefe de correos de un pueblo de Nueva York. Y el premio nunca corrió peligro: esa versión es imposible. Exactamente la mitad de las mesas no tiene solución, y ya se había demostrado en 1879.
+qu.imposible|Es imposible
+qu.hueco|Hueco
+qu.mov|Movimientos: {n}
+qu.fin|Resuelto en {n} movimientos.
+qu.cierto|Tienes razón: esta mesa no tiene solución. Verlo también es ganar.
+qu.falso|Esta sí se puede. Van 20 movimientos de más.
+g.bola.n|Bola de Plata
+g.bola.l|La bola siempre cae. Lo que importa es cuánto se demora
+g.bola.r|Mantén y suelta para lanzar. Toca la mitad izquierda o derecha para mover las paletas. Puedes empujar la mesa, pero no mucho. Completa la misión de cada década para viajar a la siguiente.
+g.bola.f|1931 a hoy · Chicago
+g.bola.s|Viene de la bagatela, un juego de salón francés. Las paletas eléctricas llegaron en 1947; antes solo se podía lanzar y empujar la mesa.
+g.bola.p|En Nueva York estuvo prohibido desde 1942 hasta 1976. Lo salvó Roger Sharpe, que jugó delante de los concejales y anunció por dónde iba a caer la bola para demostrar que era habilidad. Acertó. Él mismo lo llamó «habilidad o intervención divina».
+bo.lanza|Mantén y suelta para lanzar
+bo.falta|Falta: empujaste demasiado
+bo.decada|Años {x}
+bo.devuelta|Bola de regalo
+g.pianola.n|Pianola
+g.pianola.l|Toca lo que falta en el papel
+g.pianola.r|Las notas bajan por cuatro carriles. Toca cada carril cuando la nota llegue a la raya. También puedes usar las teclas D, F, J y K. Con tres rasgaduras se acaba el rollo.
+g.pianola.f|1895 a 1930 · Ferias y salones
+g.pianola.s|Era un piano que se tocaba solo leyendo un rollo de papel con huecos. En 1923, más de la mitad de los pianos vendidos en Estados Unidos eran pianolas.
+g.pianola.p|En 1908 la Corte Suprema de Estados Unidos dijo que un rollo no era una copia de la música, y por eso hubo que cambiar la ley. Más tarde Conlon Nancarrow perforó rollos a mano para escribir música que ninguna persona puede tocar.
+g.montones.n|Montones
+g.montones.l|Quita, quita y no te quedes con la mala
+g.montones.r|En tu turno quita las fichas que quieras de un solo montón. En el modo normal gana quien quite la última; al revés, pierde. Las lámparas muestran cada montón en binario: si la suma da cero, quien juega está en problemas.
+g.montones.f|1901 y 1951 · Harvard y Londres
+g.montones.s|Se llama Nim. En 1901 el matemático Charles Bouton encontró la manera de ganar siempre, y por eso se usa para enseñar binario.
+g.montones.p|En 1951 una máquina llamada Nimrod se dedicó solo a este juego en el Festival de Gran Bretaña. Luego la llevaron a Berlín, donde le ganó al ministro de Economía de Alemania. Le ganó tres veces seguidas.
+mo.lamparas|Lámparas
+mo.normal|gana quien quite la última
+mo.reves|pierde quien quite la última
+mo.quitar|Quitar {n}
+mo.escoge|Escoge fichas
+mo.monton|Montón {i}: {n} fichas
+mo.suma|Suma:
+mo.pie|Quien quite la última ficha gana.
+mo.pie_reves|Al revés: quien quite la última ficha pierde.
+g.cuatro.n|Cuatro
+g.cuatro.l|Cuatro en línea, hasta que el piso cambia
+g.cuatro.r|Suelta una ficha en una columna. Gana quien junte cuatro en línea, en cualquier dirección. Una vez por partida puedes voltear el tablero: todo cae hacia el otro lado.
+g.cuatro.f|1974 · Aunque es más viejo
+g.cuatro.s|Se hizo famoso en 1974 con el tablero azul de plástico y las fichas rojas y amarillas.
+g.cuatro.p|Está resuelto desde 1988: dos personas, James Allen y Victor Allis, demostraron por separado, con quince días de diferencia, que quien empieza por el centro gana siempre si no se equivoca. Por eso aquí se puede voltear el tablero.
+cu4.voltear|Voltear
+cu4.col|Columna {x}, {n} fichas
+cu4.pie|Suelta una ficha o voltea el tablero.
+g.rebote.n|Rebote
+g.rebote.l|Dos barras, un punto y cuatro esquinas
+g.rebote.r|Defiende tu borde. Mueve la barra con el dedo, el ratón o las teclas. Si la barra va en movimiento cuando toca la pelota, le da efecto. Cada diez toques entra otra pelota. Gana quien quede de último en pie.
+g.rebote.f|1958 y 1972 · Nueva York y California
+g.rebote.s|Pong, de Atari, salió en 1972 y puso los videojuegos en los bares. La primera máquina de prueba se dañó porque el recipiente de las monedas se llenó.
+g.rebote.p|Catorce años antes, el físico William Higinbotham hizo tenis en un osciloscopio para entretener a las visitas de un laboratorio. Nunca lo patentó. Y Pong nació como un ejercicio para que Allan Alcorn, recién contratado, aprendiera a hacer juegos.
+g.orbitas.n|Órbitas
+g.orbitas.l|Un solo botón y una estrella que jala
+g.orbitas.r|Tu nave gira sola. Mantén el botón para avanzar y suéltalo para disparar. La estrella atrae todo, también los disparos. Gana quien llegue primero a la meta.
+g.orbitas.f|1962 · Massachusetts
+g.orbitas.s|Viene de Spacewar!, que hicieron Steve Russell y otros estudiantes del MIT en 1962: dos naves que se disparan alrededor de una estrella.
+g.orbitas.p|El cielo del fondo era real: Peter Samson programó las estrellas con su brillo correcto y lo llamó Planetario Caro, porque la computadora costaba una fortuna. Como era gratis, terminó sirviendo para probar que las máquinas nuevas funcionaban.
+g.muro.n|Muro
+g.muro.l|Rompe la pared antes de que ella te canse
+g.muro.r|Mueve la barra y no dejes caer la bola. Cada ladrillo especial hace algo distinto. Al terminar un muro empieza otro. Truco viejo: manda la bola detrás de la pared.
+g.muro.f|1976 · California
+g.muro.s|Breakout, de 1976, fue Pong contra una pared. Steve Jobs aceptó el encargo y Steve Wozniak armó el prototipo en cuatro noches.
+g.muro.p|Wozniak contó que varias cosas del Apple II, como el color y el sonido, existen porque quería programar ese juego por software. Una pared de ladrillos ayudó a diseñar uno de los primeros computadores personales.
+mu.muro|Muro {n}
+g.culebra.n|Culebra
+g.culebra.l|Come, crece y no te muerdas
+g.culebra.r|Desliza o usa las flechas para girar. Si te muerdes, no mueres: te cortas, y el pedazo que pierdes se queda como obstáculo. Contra otras culebras gana la última en pie.
+g.culebra.f|1976 y 1997 · Salones y teléfonos
+g.culebra.s|Millones la conocieron en 1997 en los teléfonos Nokia, programada por Taneli Armanto.
+g.culebra.p|Es veinte años más vieja: en 1976 una máquina llamada Blockade ponía a dos personas a encerrarse con sus colas. En el Nokia, Armanto dejó un instante extra antes del choque para poder girar a última hora. Por eso se sentía justa.
+cu.corte|¡Corte!
+g.llaves.n|Tres Llaves
+g.llaves.l|Un castillo, tres puertas y una sola mano libre
+g.llaves.r|Encuentra el cuaderno perdido. Cada puerta se abre con la llave de su color, pero solo puedes cargar una cosa a la vez. La espada vence dragones, si la llevas. Desliza para caminar y toca para soltar lo que cargas.
+g.llaves.f|1980 · Salas de estar
+g.llaves.s|Adventure, de 1980, metió castillos, dragones y llaves en un cartucho diminuto. Warren Robinett escondió ahí su nombre y popularizó los «huevos de pascua».
+g.llaves.p|No fue el primero: en 2017 se descubrió que Starship 1, de 1977, tenía uno que nadie había visto en cuarenta años. Atari se enteró del cuarto secreto de Adventure por la carta de un muchacho, y quitarlo costaba más que dejarlo.
+ll.abre|La puerta se abrió. La llave se gastó.
+ll.cerrada|Está cerrada. Necesitas la llave de ese color.
+ll.busca|Busca el cuaderno perdido.
+ll.fin|Encontraste el cuaderno. Las hojas están en blanco, menos una.
+ll.llave|Llevas una llave.
+ll.espada|Llevas la espada.
+ll.punto|Llevas… ¿un punto?
+ll.vence|Un dragón menos.
+g.faroles.n|Faroles
+g.faroles.l|El laberinto cambia cuando lo resuelves
+g.faroles.r|Recorre el laberinto y prende todos los faroles. Te persiguen cuatro sombras y cada una piensa distinto. El farol grande las asusta por un rato. Al terminar, el laberinto se vuelve a armar.
+g.faroles.f|1980 · Japón
+g.faroles.s|Viene de Pac‑Man, que Toru Iwatani creó en 1980 pensando en gente que no iba a los salones de juego.
+g.faroles.p|Los cuatro fantasmas no persiguen igual: uno va directo, otro apunta más adelante de donde estás, otro combina dos posiciones y el último se acobarda cuando se acerca. Y el nivel 256 sale partido por un error de la memoria: no se puede terminar.
+fa.listo|Laberinto {n}
+g.bodega.n|Bodega
+g.bodega.l|Solo se empuja. Casi siempre
+g.bodega.r|Empuja las cajas hasta las equis. No se pueden jalar, salvo una vez por bodega, con la cuerda. Puedes deshacer cuantas veces quieras.
+g.bodega.f|1982 · Japón
+g.bodega.s|Es de la familia de Sokoban, que creó Hiroyuki Imabayashi: un bodeguero, unas cajas y ningún apuro.
+g.bodega.p|Parece un juego para niños, pero en 1997 se demostró que resolver cualquier bodega es de los problemas más difíciles que existen para un computador. Aquí cada bodega se arma al revés, desde la solución, y por eso siempre se puede.
+be.pie|Pasos: {n} · Cuerdas: {c}
+be.fin|Ordenada en {n} pasos.
+be.nojala|Para jalar necesitas una caja a la espalda y espacio adelante.
+be.jala|Camina: la caja que tienes detrás te sigue.
+be.atras|Atrás
+be.cuerda|Cuerda
+g.minas.n|Minas
+g.minas.l|Aquí nunca hay que adivinar
+g.minas.r|Cada número dice cuántas minas lo tocan. Destapa todo lo demás. Mantén el dedo o usa el botón para poner banderas. Cada campo se comprueba antes de dártelo: siempre se puede resolver pensando.
+g.minas.f|1990 · Oficinas de todo el mundo
+g.minas.s|Venía con Windows desde los años noventa y enseñó a muchísima gente a usar los dos botones del ratón.
+g.minas.p|La versión clásica a veces obliga a adivinar. En 2000, Richard Kaye demostró que saber si un tablero tiene sentido es un problema tan difícil como los más famosos de la computación. Antes hubo otros campos de minas, como Mined‑Out, de 1983.
+mi.bandera|Bandera
+mi.tapada|tapada
+mi.mina|mina
+mi.empieza|Destapa cualquier casilla. La primera siempre es segura.
+mi.fin|Campo limpio en {n} segundos.
+mi.fin_mal|Esa avisaba. Mira los números de al lado.
+mi.mal|Esta bandera está mal puesta.
+mi.uno|El número marcado ya tiene todas sus minas: lo demás es seguro.
+mi.dos|Compara los dos números marcados: la diferencia dice qué es seguro.
+mi.cuenta|Cuenta las minas que faltan: lo demás es seguro.
+g.baldosas.n|Baldosas
+g.baldosas.l|Tres piezas a la vista y ninguna trampa
+g.baldosas.r|Arrastra las piezas al tablero. Al llenar una fila, una columna o un cuadro de 3 × 3, se limpia. Toca una pieza para girarla: cada giro gasta uno, y se ganan limpiando.
+g.baldosas.f|Años 2010 · En el bolsillo
+g.baldosas.s|Es la familia de juegos de encajar bloques que hoy llena los teléfonos, sin prisa y sin que nada caiga.
+g.baldosas.p|Esas figuras se llaman poliominós. Las bautizó Solomon Golomb en 1953, en una charla de matemáticas. Aquí salen de una bolsa barajada: ninguna pieza se escoge para ayudarte ni para hacerte perder.
+ba.pie|Giros: {n}
+ba.sin|No te quedan giros. Limpia tres líneas para ganar otro.
+ba.fin|Ya no cabe ninguna pieza.
+g.caida.n|Caída
+g.caida.l|Mantén para romper. Suelta para vivir
+g.caida.r|Mantén el dedo para caer y romper los pisos de color. Suelta antes de tocar los oscuros. Si rompes muchos seguidos te enciendes y por un momento nada te detiene.
+g.caida.f|Hacia 2018 · En la fila del banco
+g.caida.s|Es de los juegos que se entienden en un segundo y se juegan con un dedo. Los hay por miles y suelen vivir de los anuncios.
+g.caida.p|El nombre «hipercasual» lo propuso hacia 2017 una persona de la industria de la publicidad, no una de los juegos. Es de los pocos géneros bautizados por la forma de ganar plata.
+ca.torre|Torre {n}
+ca.sosten|Mantén para caer. Suelta para rebotar.
+g.dilemo.n|Dilemo
+g.dilemo.l|Preguntas sin respuesta correcta
+g.dilemo.r|Lee, decide y mira qué pasa. No hay puntos ni respuestas buenas. Algunos dilemas vuelven con un detalle distinto, para ver si sostienes tu razón.
+g.dilemo.f|1967 · Oxford
+g.dilemo.s|El más conocido es el del tranvía: ¿desviarías un tranvía para salvar a cinco personas si muere una? Lo planteó la filósofa Philippa Foot en 1967.
+g.dilemo.p|Foot no quería un acertijo de tranvías: estaba discutiendo sobre medicina y sobre la diferencia entre causar algo y dejar que pase. En 1982 Carol Gilligan mostró que mucha gente no razona con reglas ni con sumas, sino desde el cuidado, y que eso no es pensar menos.
+di.pie|Tómate tu tiempo.
+di.vuelve|Este ya lo conoces. Algo cambió.
+di.igual|Sostuviste tu decisión.
+di.cambio|Esta vez decidiste distinto. ¿Qué detalle te movió?
+di.voces|Escuchar cuatro voces
+di.ver|Ver mi mapa
+di.mapa|Desde dónde decides
+di.c|Consecuencias
+di.d|Deber
+di.u|Cuidado
+di.l|Libertad
+di.firme|Sostuviste tu decisión en {a} de {b} dilemas repetidos.
+di.nota|Con {n} respuestas. No es un diagnóstico: es un espejo pequeño, y cambia contigo.
+di.fin|Las preguntas quedan abiertas.
+g.ingenio.n|Ingenio
+g.ingenio.l|Encuentra la regla escondida
+g.ingenio.r|Hay nueve cuadros y falta uno. Descubre qué cambia de una columna a otra y de una fila a otra, y escoge el que falta. Son diez preguntas nuevas cada vez.
+g.ingenio.f|1936 · Inglaterra
+g.ingenio.s|Las pruebas de completar figuras vienen de las matrices que publicó John Raven en los años treinta. Se usan porque no dependen del idioma.
+g.ingenio.p|Alfred Binet, que hizo la primera prueba práctica en 1905, protestó en 1909 contra quienes creían que la inteligencia es una cantidad fija. Y los resultados subieron generación tras generación durante el siglo XX: nadie se volvió otra especie, cambió la costumbre de pensar así.
+in.pie|¿Cuál falta?
+in.si|Eso era.
+in.no|Cambiaba esto: {x}.
+in.r_n|la cantidad
+in.r_r|el giro
+in.r_k|el relleno
+in.r_t|el tamaño
+in.r_f|la figura
+in.fin|Acertaste {n} de {t}.
+in.aviso|Dice cómo te fue hoy en este juego. No mide tu inteligencia.
+in.f0|círculo
+in.f1|cuadrado
+in.f2|triángulo
+in.f3|flecha
+in.f4|escuadra
+in.k0|vacío
+in.k1|lleno
+in.k2|de color
+in.t0|pequeño
+in.t1|mediano
+in.t2|grande
+g.espejo.n|Espejo
+g.espejo.l|Veinte frases y ninguna nota
+g.espejo.r|Contesta qué tanto se parece a ti cada frase. Al final ves un dibujo de cinco rasgos. Ningún extremo es mejor. Nada sale de este equipo.
+g.espejo.f|1936 a 1990 · Un diccionario
+g.espejo.s|La psicología suele describir la personalidad con cinco rasgos: apertura, orden, extraversión, amabilidad y sensibilidad. Hay miles de pruebas que los usan.
+g.espejo.p|Todo empezó con un diccionario: en 1936 Gordon Allport y Henry Odbert sacaron unas dieciocho mil palabras inglesas que sirven para describir a una persona, y otros fueron agrupándolas hasta que quedaron cinco familias.
+es.pregunta|¿Qué tanto se parece a ti?
+es.pie|No lo pienses mucho.
+es.atras|← Frase anterior
+es.v0|Nada
+es.v1|Poco
+es.v2|Más o menos
+es.v3|Bastante
+es.v4|Totalmente
+es.f1|Me quedo pensando en ideas raras aunque no sirvan para nada.
+es.f2|Termino lo que empiezo.
+es.f3|Me siento con energía después de una reunión con mucha gente.
+es.f4|Me doy cuenta rápido cuando alguien está mal.
+es.f5|Le doy muchas vueltas a lo que puede salir mal.
+es.f6|Prefiero lo que ya conozco.
+es.f7|Dejo mis cosas en cualquier parte.
+es.f8|Prefiero escuchar que hablar.
+es.f9|Me cuesta interesarme por los problemas ajenos.
+es.f10|Muy pocas cosas me quitan el sueño.
+es.f11|Me gusta probar comida, música o caminos nuevos.
+es.f12|Hago planes y los sigo.
+es.f13|Empiezo conversaciones con desconocidos.
+es.f14|Cedo con tal de que los demás estén bien.
+es.f15|Cambio de ánimo con facilidad.
+es.f16|El arte y la poesía me aburren.
+es.f17|Dejo todo para última hora.
+es.f18|En un grupo grande me quedo a un lado.
+es.f19|Digo lo que pienso aunque duela.
+es.f20|En una emergencia mantengo la calma.
+es.o|Apertura
+es.r|Orden
+es.e|Extraversión
+es.a|Amabilidad
+es.n|Sensibilidad
+es.eres|{x}, {y}
+es.oA|Curiosidad en marcha
+es.oB|Pies en la tierra
+es.rA|mano firme
+es.rB|mano suelta
+es.eA|voz alta
+es.eB|voz baja
+es.aA|puerta abierta
+es.aB|filo claro
+es.nA|piel fina
+es.nB|pulso quieto
+es.toA|Te atrae lo que todavía no entiendes. En una sala cerrada, buscas la rendija.
+es.toB|Confías en lo que ya probaste. Mientras otros persiguen novedades, tú sabes dónde está la llave.
+es.trA|Las cosas a tu alrededor terminan en su sitio, y las promesas también.
+es.trB|Improvisas bien. El plan te sirve hasta que aparece algo mejor.
+es.teA|La gente te enciende. Un silencio largo te parece una pregunta.
+es.teB|Te recargas a solas. Cuando hablas, suele ser porque tienes algo que decir.
+es.taA|Mides una partida por cómo quedó el otro.
+es.taB|Prefieres una verdad incómoda a un acuerdo falso.
+es.tnA|Sientes el cambio de clima antes que nadie. Cansa, y también avisa.
+es.tnB|Cuando todo tiembla, los demás te miran a ti.
+es.nota|Es un juego inspirado en los cinco rasgos que estudia la psicología. No es un diagnóstico.
+es.fin|El espejo se queda aquí. Tú sigues.
