@@ -1,0 +1,549 @@
+titulo|Les Archives du jeu
+cerrar|Fermer
+pausa|Pause
+seguir|Continuer
+saltar|Passer
+volver|Retour
+listo|Terminé
+salir|Quitter
+jugar|Jouer
+otra_vez|Rejouer
+empezar_otra|Recommencer
+copiar|Copier
+copiado|Copié
+no_copio|La copie automatique a échoué. Sélectionnez le texte et copiez-le.
+empezar|Entrer aux Archives
+seguir_historia|Continuer l'histoire
+historia|Aller à l'histoire
+nivel|Niveau {n}
+luces|{n} lumières allumées sur 100
+corredor|Couloir des Archives : faites glisser pour parcourir les dix salles
+salas|Salles
+general|Tout
+vitrina|Vitrine
+ajustes|Réglages
+fichas_tienes|Vous avez {n} jetons
+fichas_mas|+{n} jetons
+dificultad|Difficulté
+meta_puntos|Objectif : {n}
+mejor|Record : {n}
+marca_nueva|Nouveau record
+como|Comment voulez-vous jouer ?
+solo|En solo
+contra|Contre la machine
+juntos|Sur cet écran
+relevo|À tour de rôle
+relevo_x|Tout le monde joue le même défi, l'un après l'autre. Le meilleur score gagne.
+n_personas|{n} personnes
+n_maquinas|Machines : {n}
+rollo|Rouleau
+todos_saben|Ce que presque tout le monde sait
+casi_nadie|Ce que presque personne ne sait
+cerrado|S'ouvre quand vous atteignez le niveau {n} de l'histoire.
+comprar|Tout ouvrir · {x}
+comprado|Tout est ouvert. Merci.
+donar|Faire un don
+jugador|Joueur {n}
+rival|Adversaire
+tu|Vous
+tu_nombre|Votre nom ou surnom
+maquina|Machine
+turno_de|Au tour de : {x}
+mismo_reto|Le défi est le même pour tous. On ne regarde pas l'écran du voisin.
+gana_x|{x} gagne
+ganaste|Gagné !
+perdiste|Pas cette fois
+se_acabo|C'est fini
+empate|Égalité
+espera_rival|L'autre personne n'a pas encore fini.
+listos|Prêts ?
+casi|Presque
+sin_castigo|Ici, perdre ne coûte rien. Essayez encore.
+mas_facil|La prochaine sera un peu plus facile. Vous pouvez aussi continuer l'histoire sans gagner.
+dejarlo|Continuer l'histoire
+luz|Lumière {n} allumée
+estrellas|{n} étoiles sur 3
+decide|À vous de décider
+pista|Indice
+historia_en|L'interface et les jeux sont dans cette langue. L'histoire, les dilemmes et les anecdotes sont en anglais.
+privado|Le jeu n'a pas de compte, ne demande aucune donnée et n'utilise pas Internet. Votre partie reste sur cet appareil et vous appartient.
+marcas_x|Les noms de jeux et d'entreprises cités dans les notes historiques appartiennent à leurs propriétaires. Ce jeu n'a aucun lien avec eux.
+creditos|Créé par One Zero · Infinite Tree\nMedellín, Colombie
+quien.b|Balatu
+quien.d|Dalia
+quien.l|Lumbre
+quien.m|Merma
+quien.t|Teo
+fin.t|Fin
+acc.izq|Gauche
+acc.der|Droite
+acc.arr|Haut
+acc.aba|Bas
+acc.a|Action
+acc.b|Deuxième action
+mod.rapido|rapide
+mod.lento|lent
+mod.espejo|en miroir
+noche.t|Service de nuit
+noche.exp|Dossier n° {n}
+noche.decide|La partie est jouée. Reste à décider ce qu'on en fait.
+noche.cerrado|Dossier {n} classé
+noche.otro|Dossier suivant
+noche.pasa|Passer au suivant
+dia.t|Le défi du jour
+dia.x|Le même pour tout le monde. Jours d'affilée : {n}.
+dia.hecho|C'est fait. Jours d'affilée : {n}. Un autre arrive demain.
+dia.jugar|Jouer le défi du jour
+red.t|Deux appareils
+red.que|Jouez à deux, chacun sur son appareil. Les deux doivent être sur le même réseau Wi-Fi ou sur le partage de connexion d'un téléphone.
+red.nota|La connexion est directe. Elle ne passe par aucun serveur et n'a pas besoin d'Internet.
+red.abrir|Ouvrir une salle
+red.unirme|Rejoindre
+red.paso1|Montrez ce code à l'autre personne
+red.paso2|Scannez le code affiché sur son écran
+red.paso1b|Scannez le code de la salle
+red.paso2b|Montrez ce code à la personne qui a ouvert la salle
+red.leer|Scanner avec l'appareil photo
+red.pega|Ou collez le code ici
+red.usar|Utiliser ce code
+red.codigo|Code à partager
+red.con|Connexion établie avec {x}
+red.escoge_otro|{x} choisit le jeu. Un instant.
+red.cortar|Se déconnecter
+red.nohay|Ce navigateur ne permet pas la connexion directe entre appareils. Vous pouvez jouer sur le même écran ou à tour de rôle.
+red.sincamara|Impossible d'utiliser l'appareil photo. Copiez le code et collez-le.
+red.malcodigo|Ce code ne fonctionne pas. Vérifiez qu'il est complet.
+red.perdida|La connexion est perdue.
+red.salio|{x} a quitté le jeu.
+red.espera|Message envoyé. Ça va commencer.
+a.idioma|Langue
+a.oir|Son
+a.vol|Effets
+a.mus|Musique
+a.vib|Vibration
+a.vib_x|Sur les téléphones qui en ont une
+a.ver|Affichage
+a.tema|Thème
+a.t_auto|Comme l'appareil
+a.t_claro|Clair
+a.t_oscuro|Sombre
+a.tam|Taille du texte
+a.contraste|Contraste élevé
+a.contraste_x|Retire la trame et renforce les contours
+a.formas|Couleurs pour daltoniens
+a.formas_x|Chaque joueur a aussi sa propre forme
+a.aire|Texte plus aéré
+a.aire_x|Plus d'espace entre les lettres et les lignes
+a.quieto|Moins de mouvement
+a.quieto_x|Arrête les animations décoratives
+a.jugar|Jeu
+a.ayuda|Aide
+a.ayuda_x|Plus de vies et de temps, mêmes récompenses
+a.vel|Vitesse des jeux
+a.botones|Boutons à l'écran
+a.b_auto|Automatique
+a.b_si|Toujours
+a.b_no|Jamais
+a.zurdo|Boutons pour gauchers
+a.zurdo_x|Change les boutons de côté
+a.teclas|Touches
+a.teclas_ini|Rétablir les touches d'origine
+a.partida|Votre partie
+a.partida_x|Emportez-la sur un autre appareil ou gardez-la où vous voulez. Le fichier est à vous.
+a.guardar|Enregistrer dans un fichier
+a.copiar|Copier en texte
+a.traer|Importer une partie
+a.traer_x|Remplace la partie de cet appareil. Choisissez le fichier ou collez le texte.
+a.pega|Collez la partie ici
+a.usar|Utiliser cette partie
+a.mala|Ce n'est pas une partie des Archives.
+a.lista|Partie chargée
+a.borrar|Tout effacer
+a.borrar_x|Efface la progression, les jetons et les records de cet appareil. C'est irréversible. Les réglages restent.
+a.borrar_si|Oui, effacer
+a.sobre|À propos
+a.lic|Licences
+vitrina_x|Les jetons se gagnent en jouant. Rien ici ne donne d'avantage.
+v.sombrero|Chapeaux
+v.abrigo|Manteaux
+v.compania|Compagnie
+v.tinta|Encres de l'interface
+puesto|Porté
+en_nivel|Niveau {n}
+en_logro|Avec un secret
+faltan|Il vous manque {n} jetons.
+logros|Succès
+c.s.gorra|Casquette
+c.s.corona|Couronne
+c.s.hongo|Chapeau melon
+c.s.antena|Antennes
+c.s.audifonos|Casque audio
+c.s.flor|Fleur
+c.s.casco|Casque spatial
+c.s.barco|Bateau en papier
+c.s.lampara|Ampoule
+c.s.tiza|Craies
+c.a.bermellon|Vermillon
+c.a.cobalto|Cobalt
+c.a.mostaza|Moutarde
+c.a.pino|Sapin
+c.a.uva|Raisin
+c.a.hueso|Os
+c.a.rosa|Rose
+c.a.noche|Nuit
+c.a.cielo|Ciel
+c.c.perro|Chien
+c.c.robot|Robot
+c.c.bote|Bateau
+c.c.arbolito|Petit arbre
+c.c.gata|Chatte
+c.c.pelota|Balle
+c.c.marciano|Martien
+c.c.sombra|Ombre à casquette
+c.t.riso|Riso
+c.t.lima|Citron vert
+c.t.tango|Tango
+c.t.violeta|Violet
+c.t.ceniza|Cendre
+c.t.marea|Marée
+l.primera|Première lumière : réussissez un niveau
+l.sala|Salle ouverte : terminez la salle d'argile
+l.mitad|La moitié du bâtiment : atteignez le niveau 50
+l.tiza|Toute la craie : terminez l'histoire
+l.luces|Cent lumières : allumez-les toutes
+l.limpio|Main sûre : 25 niveaux avec 3 étoiles
+l.perfecto|Sans faute : 100 niveaux avec 3 étoiles
+l.curiosa|Curiosité : jouez à 10 jeux différents
+l.todas|Les Archives entières : jouez aux 21
+l.lector|Qui lit sait : ouvrez la page des 21 jeux
+l.noche|Première garde : classez un dossier
+l.turno|Longue garde : classez 25 dossiers
+l.jefa|Chef de nuit : classez 100 dossiers
+l.racha|Une semaine : 7 défis du jour d'affilée
+l.dudas|Demi-doute : répondez à 12 dilemmes
+l.todas_dudas|Doute entier : répondez aux 24 dilemmes
+l.bola|Table brûlante : 20 000 points à Bille d'argent
+l.baldosas|Sol propre : 1 500 points à Carreaux
+l.caida|Jusqu'au fond : 3 000 points à Chute
+l.moda|Avec style : portez chapeau, manteau et compagnie
+l.capsula|Message envoyé : partagez votre capsule
+l.secreto|Le point gris : un secret de 1980
+l.clave|Le vieux code : haut, haut, bas, bas…
+l.lumbre|Chatouilles : embêtez Lumbre
+sec.punto.t|One Zero est passé par ici
+sec.punto.x|En 1980, une entreprise interdisait à ses auteurs de signer leurs jeux. L'un d'eux a caché son nom dans une pièce secrète, où l'on entrait en portant un point gris. Cette pièce est pour lui et pour tous ceux qui n'ont jamais pu signer. Au mur, à la craie, quelqu'un a laissé d'autres noms : Doc Element, Turno Cero, Run City, Like Book, Hilvana, Like Music. On dit que ce sont des voisins.
+sec.clave.t|Le code marche encore
+sec.clave.x|Dalia lève les yeux. « Qui t'a appris ça ? Non, ne dis rien. Tiens : quarante jetons, et pas un mot à Merma. »
+sec.lumbre.t|« Ceci n'est pas un bouton »
+sec.lumbre.x|Lumbre enregistre sept pressions. « Question : affection ou test de résistance ? » Elle réfléchit. « Je classe dans les deux dossiers. »
+tz.t|Craie
+tz.listo|Allumer la dernière lumière
+tz.mensaje|Écrivez un message (si vous voulez)
+tz.1|Qui marche sur la ligne raconte une blague.
+tz.2|Le 7 se saute les yeux fermés.
+tz.3|On joue en silence jusqu'au 5.
+tz.4|C'est l'autre qui lance la pierre.
+tz.5|Si un chien passe, tout le monde revient au 1.
+tz.6|Le ciel compte double.
+tz.7|Personne ne gagne avant que tout le monde gagne.
+tz.8|À chaque tour, on change de pied.
+tz.9|On peut demander pardon une fois et recommencer.
+tz.10|Qui perd invente la règle suivante.
+tz.11|Au 3, il faut dire quelque chose de vrai.
+tz.12|On joue jusqu'à ce que les lampadaires s'allument.
+tz.capsula|Votre capsule
+tz.enviar|Envoyer la capsule
+tz.cambiar|Changer les règles
+tz.privado|Le lien contient les règles, votre message et votre surnom. Seule la personne qui le reçoit peut les voir.
+tz.invita|Je t'ai laissé un jeu aux Archives. Il se joue à la craie.
+tz.llego|Quelqu'un vous a laissé un jeu
+tz.de|De la part de {x}, qui l'a inventé pour y jouer avec vous.
+tz.como|Dessinez la marelle par terre, lancez une pierre et suivez ces règles jusqu'à la nuit.
+tz.entrar|Entrer aux Archives
+g.ur.n|Ur
+g.ur.l|Le plus vieux jeu de plateau dont on a gardé les règles
+g.ur.r|Amenez tous vos pions au bout. Lancez les dés et déplacez un pion : s'il tombe sur un rival dans l'allée du milieu, celui-ci recommence. Sur une fleur, personne ne peut vous toucher et vous relancez. Une fois par partie, le Présage retourne les quatre dés.
+g.ur.f|Vers 2600 av. J.-C. · Mésopotamie
+ur.tirar|Lancer
+ur.mueve|Aller de la case {a} à la case {b}
+ur.fuera|{a} à entrer, {b} arrivés
+ur.presagio|Présage
+ur.nada|Résultat {n} : aucun coup possible.
+ur.solo_presagio|Aucun coup possible, sauf avec le Présage.
+ur.pie|Lancez les dés.
+ur.presagio_pie|Les dés se sont retournés.
+ur.come|Un pion recommence.
+ur.roseta|Fleur : relancez.
+g.siembra.n|Semailles
+g.siembra.l|Prenez un tas et semez-le graine à graine
+g.siembra.r|Choisissez un trou de votre côté : ses graines sont semées une à une vers la droite. Si la dernière tombe dans votre grenier, vous rejouez. Si elle tombe dans un de vos trous vides, vous prenez celles d'en face. La graine dorée vaut 3 et se sème toujours en dernier.
+g.siembra.f|Plus de mille ans · Afrique et Asie
+si.granero|Grenier
+si.hoyo|Trou {n}
+si.oro|graine dorée
+si.pie|Choisissez un trou de votre côté.
+si.captura|{n} graines capturées.
+si.otra|Dans le grenier : vous rejouez.
+g.ajedrez.n|Échecs
+g.ajedrez.l|Quinze siècles de la même bataille
+g.ajedrez.r|Touchez une pièce, puis une case. Le mat gagne. Affrontez dix niveaux de machine, résolvez des problèmes toujours nouveaux, essayez le départ tiré au sort ou rejouez la finale de la machine de 1912.
+g.ajedrez.f|Vers l'an 600 · Inde et Perse
+aj.jugadas|Coups
+aj.atras|Annuler
+aj.girar|Tourner
+aj.copiar|Copier la partie
+aj.p1|pion
+aj.p2|cavalier
+aj.p3|fou
+aj.p4|tour
+aj.p5|dame
+aj.p6|roi
+aj.blanca|blanc
+aj.negra|noir
+aj.blancas|blancs
+aj.negras|noirs
+aj.puede|on peut jouer ici
+aj.juegan_b|Les blancs jouent et font mat en {n}
+aj.juegan_n|Les noirs jouent et font mat en {n}
+aj.jaque|échec
+aj.corona|Le pion devient…
+aj.enroque|Pour roquer, touchez le roi puis sa tour.
+aj.mirando|Relecture de la partie…
+aj.clave|Le coup qui a tout changé est le {n} : vous avez joué {a}, {b} était meilleur.
+aj.limpia|Aucun de vos coups n'a fait basculer la partie.
+aj.prueba|Essayez {x}
+aj.buscando|Recherche d'un nouveau problème…
+aj.mate1|Il y a mat en un coup.
+aj.mate2|Il y a mat en deux coups. Le premier est la clé.
+aj.nosale|Pas celui-là. Regardez les cases qui restent au roi.
+aj.eran|Problèmes résolus : {n}.
+aj.bien|Mat !
+aj.torre|Faites mat avec la tour et le roi en moins de 50 coups.
+aj.960|La rangée du fond est tirée au sort. Les règles ne changent pas.
+aj.pie|Touchez une pièce.
+aj.m_partida|Partie
+aj.m_960|Départ tiré au sort
+aj.m_problema|Problèmes
+aj.m_torre|Finale de 1912
+aj.f_mate|Échec et mat
+aj.f_ahogado|Pat : le roi n'est pas en échec, mais il ne peut pas bouger.
+aj.f_cincuenta|Cinquante coups sans prise ni coup de pion.
+aj.f_repeticion|Trois fois la même position.
+aj.f_material|Plus assez de pièces pour mater.
+g.quince.n|Quinze
+g.quince.l|Remettez les nombres en ordre, si c'est possible
+g.quince.r|Touchez une pièce sur la ligne ou la colonne du vide pour la faire glisser. Rangez les nombres du plus petit au plus grand, le vide à la fin. Attention : certaines tables n'ont pas de solution. Si vous pensez que c'en est une, dites-le.
+g.quince.f|1880 · États-Unis
+qu.imposible|C'est impossible
+qu.hueco|Vide
+qu.mov|Coups : {n}
+qu.fin|Résolu en {n} coups.
+qu.cierto|Vous avez raison : cette table n'a pas de solution. Le voir, c'est aussi gagner.
+qu.falso|Celle-ci est possible. Cela fait 20 coups de plus.
+g.bola.n|Bille d'argent
+g.bola.l|La bille finit toujours par tomber. Ce qui compte, c'est quand
+g.bola.r|Maintenez puis relâchez pour lancer. Touchez la moitié gauche ou droite pour actionner les batteurs. Vous pouvez secouer la table, mais pas trop. Remplissez la mission de chaque décennie pour passer à la suivante.
+g.bola.f|De 1931 à aujourd'hui · Chicago
+bo.lanza|Maintenez puis relâchez pour lancer
+bo.falta|Tilt : trop secoué
+bo.decada|Années {x}
+bo.devuelta|Bille offerte
+g.pianola.n|Piano mécanique
+g.pianola.l|Jouez ce qui manque sur le papier
+g.pianola.r|Les notes descendent sur quatre pistes. Touchez chaque piste quand la note atteint la ligne. Les touches D, F, J et K marchent aussi. Au troisième accroc, le rouleau s'arrête.
+g.pianola.f|1895 à 1930 · Foires et salons
+g.montones.n|Tas
+g.montones.l|Prenez, prenez, et ne gardez pas le mauvais
+g.montones.r|À votre tour, prenez autant de jetons que vous voulez dans un seul tas. En mode normal, qui prend le dernier gagne ; à l'envers, il perd. Les lampes montrent chaque tas en binaire : si la somme donne zéro, celui qui joue est mal parti.
+g.montones.f|1901 et 1951 · Harvard et Londres
+mo.lamparas|Lampes
+mo.normal|qui prend le dernier gagne
+mo.reves|qui prend le dernier perd
+mo.quitar|Prendre {n}
+mo.escoge|Choisissez des jetons
+mo.monton|Tas {i} : {n} jetons
+mo.suma|Somme :
+mo.pie|Qui prend le dernier jeton gagne.
+mo.pie_reves|À l'envers : qui prend le dernier jeton perd.
+g.cuatro.n|Quatre
+g.cuatro.l|Quatre à la suite, jusqu'à ce que le sol change
+g.cuatro.r|Lâchez un jeton dans une colonne. Quatre alignés gagnent, dans tous les sens. Une fois par partie, vous pouvez retourner le plateau : tout tombe de l'autre côté.
+g.cuatro.f|1974 · Mais il est plus vieux
+cu4.voltear|Retourner
+cu4.col|Colonne {x}, {n} jetons
+cu4.pie|Lâchez un jeton ou retournez le plateau.
+g.rebote.n|Rebond
+g.rebote.l|Deux barres, un point et quatre coins
+g.rebote.r|Défendez votre bord. Déplacez la barre avec le doigt, la souris ou le clavier. Une barre en mouvement donne de l'effet à la balle. Tous les dix échanges, une balle de plus arrive. Le dernier debout gagne.
+g.rebote.f|1958 et 1972 · New York et Californie
+g.orbitas.n|Orbites
+g.orbitas.l|Un seul bouton et une étoile qui attire
+g.orbitas.r|Votre vaisseau tourne tout seul. Maintenez le bouton pour avancer, relâchez pour tirer. L'étoile attire tout, même les tirs. Le premier à l'objectif gagne.
+g.orbitas.f|1962 · Massachusetts
+g.muro.n|Mur
+g.muro.l|Cassez le mur avant qu'il ne vous use
+g.muro.r|Déplacez la barre et ne laissez pas tomber la balle. Chaque brique spéciale a son effet. Un mur fini, un autre commence. Vieille astuce : envoyez la balle derrière le mur.
+g.muro.f|1976 · Californie
+mu.muro|Mur {n}
+g.culebra.n|Serpent
+g.culebra.l|Mangez, grandissez et ne vous mordez pas
+g.culebra.r|Faites glisser ou utilisez les flèches pour tourner. Se mordre ne tue pas : on se coupe, et le morceau perdu reste comme obstacle. Contre d'autres serpents, le dernier debout gagne.
+g.culebra.f|1976 et 1997 · Salles d'arcade et téléphones
+cu.corte|Coupé !
+g.llaves.n|Trois clés
+g.llaves.l|Un château, trois portes et une seule main libre
+g.llaves.r|Trouvez le carnet perdu. Chaque porte s'ouvre avec la clé de sa couleur, mais vous ne portez qu'un objet à la fois. L'épée vainc les dragons, si vous l'avez. Faites glisser pour marcher et touchez pour poser ce que vous portez.
+g.llaves.f|1980 · Dans les salons
+ll.abre|La porte s'est ouverte. La clé est usée.
+ll.cerrada|C'est fermé. Il faut la clé de cette couleur.
+ll.busca|Cherchez le carnet perdu.
+ll.fin|Vous avez trouvé le carnet. Toutes les pages sont blanches, sauf une.
+ll.llave|Vous portez une clé.
+ll.espada|Vous portez l'épée.
+ll.punto|Vous portez… un point ?
+ll.vence|Un dragon de moins.
+g.faroles.n|Lanternes
+g.faroles.l|Le labyrinthe change quand on le résout
+g.faroles.r|Parcourez le labyrinthe et allumez toutes les lanternes. Quatre ombres vous poursuivent, chacune à sa façon. La grande lanterne les effraie un moment. À la fin, le labyrinthe se reconstruit.
+g.faroles.f|1980 · Japon
+fa.listo|Labyrinthe {n}
+g.bodega.n|Entrepôt
+g.bodega.l|On ne fait que pousser. Presque toujours
+g.bodega.r|Poussez les caisses sur les croix. Impossible de tirer, sauf une fois par entrepôt, avec la corde. Annulez autant de fois que vous voulez.
+g.bodega.f|1982 · Japon
+be.pie|Pas : {n} · Cordes : {c}
+be.fin|Rangé en {n} pas.
+be.nojala|Pour tirer, il faut une caisse derrière vous et de la place devant.
+be.jala|Avancez : la caisse derrière vous suit.
+be.atras|Annuler
+be.cuerda|Corde
+g.minas.n|Mines
+g.minas.l|Ici, on n'a jamais à deviner
+g.minas.r|Chaque nombre dit combien de mines le touchent. Découvrez tout le reste. Maintenez le doigt ou utilisez le bouton pour poser des drapeaux. Chaque champ est vérifié avant de vous arriver : on peut toujours le résoudre en réfléchissant.
+g.minas.f|1990 · Les bureaux du monde entier
+mi.bandera|Drapeau
+mi.tapada|couverte
+mi.mina|mine
+mi.empieza|Découvrez une case. La première est toujours sûre.
+mi.fin|Champ dégagé en {n} secondes.
+mi.fin_mal|Celle-là prévenait. Regardez les nombres à côté.
+mi.mal|Ce drapeau est mal placé.
+mi.uno|Le nombre marqué a déjà toutes ses mines : le reste est sûr.
+mi.dos|Comparez les deux nombres marqués : la différence dit ce qui est sûr.
+mi.cuenta|Comptez les mines qui restent : le reste est sûr.
+g.baldosas.n|Carreaux
+g.baldosas.l|Trois pièces en vue et aucun piège
+g.baldosas.r|Faites glisser les pièces sur le plateau. Une ligne, une colonne ou un carré de 3 × 3 plein disparaît. Touchez une pièce pour la tourner : chaque rotation en coûte une, et on en gagne en nettoyant.
+g.baldosas.f|Années 2010 · Dans la poche
+ba.pie|Rotations : {n}
+ba.sin|Plus de rotations. Nettoyez trois lignes pour en gagner une.
+ba.fin|Plus aucune pièce ne rentre.
+g.caida.n|Chute
+g.caida.l|Maintenez pour casser. Relâchez pour vivre
+g.caida.r|Maintenez le doigt pour tomber et casser les étages colorés. Relâchez avant de toucher les sombres. Cassez-en beaucoup d'affilée et vous prenez feu : un instant, rien ne vous arrête.
+g.caida.f|Vers 2018 · Dans la file d'attente
+ca.torre|Tour {n}
+ca.sosten|Maintenez pour tomber. Relâchez pour rebondir.
+g.dilemo.n|Dilemme
+g.dilemo.l|Des questions sans bonne réponse
+g.dilemo.r|Lisez, décidez et voyez ce qui arrive. Pas de points, pas de bonnes réponses. Certains dilemmes reviennent avec un détail changé, pour voir si vous gardez votre raison.
+g.dilemo.f|1967 · Oxford
+di.pie|Prenez votre temps.
+di.vuelve|Celui-ci, vous le connaissez. Quelque chose a changé.
+di.igual|Vous avez maintenu votre décision.
+di.cambio|Cette fois, vous avez décidé autrement. Quel détail vous a fait changer ?
+di.voces|Écouter quatre voix
+di.ver|Voir ma carte
+di.mapa|D'où vous décidez
+di.c|Conséquences
+di.d|Devoir
+di.u|Soin
+di.l|Liberté
+di.firme|Décision maintenue dans {a} dilemmes répétés sur {b}.
+di.nota|D'après {n} réponses. Ce n'est pas un diagnostic : c'est un petit miroir, et il change avec vous.
+di.fin|Les questions restent ouvertes.
+g.ingenio.n|Logique
+g.ingenio.l|Trouvez la règle cachée
+g.ingenio.r|Il y a neuf cases et il en manque une. Trouvez ce qui change d'une colonne à l'autre et d'une ligne à l'autre, puis choisissez la case manquante. Dix nouvelles questions à chaque fois.
+g.ingenio.f|1936 · Angleterre
+in.pie|Laquelle manque ?
+in.si|C'était ça.
+in.no|Ceci changeait : {x}.
+in.r_n|le nombre
+in.r_r|la rotation
+in.r_k|le remplissage
+in.r_t|la taille
+in.r_f|la forme
+in.fin|Bonnes réponses : {n} sur {t}.
+in.aviso|Cela montre votre résultat d'aujourd'hui à ce jeu. Cela ne mesure pas votre intelligence.
+in.f0|cercle
+in.f1|carré
+in.f2|triangle
+in.f3|flèche
+in.f4|équerre
+in.k0|vide
+in.k1|plein
+in.k2|en couleur
+in.t0|petit
+in.t1|moyen
+in.t2|grand
+g.espejo.n|Miroir
+g.espejo.l|Vingt phrases et aucune note
+g.espejo.r|Dites à quel point chaque phrase vous ressemble. À la fin, vous verrez un dessin de cinq traits. Aucun extrême n'est meilleur. Rien ne sort de cet appareil.
+g.espejo.f|1936 à 1990 · Un dictionnaire
+es.pregunta|Est-ce que cela vous ressemble ?
+es.pie|N'y réfléchissez pas trop.
+es.atras|← Phrase précédente
+es.v0|Pas du tout
+es.v1|Un peu
+es.v2|Plus ou moins
+es.v3|Beaucoup
+es.v4|Totalement
+es.f1|Je me perds dans des idées bizarres, même inutiles.
+es.f2|Je termine ce que je commence.
+es.f3|J'ai de l'énergie après une soirée avec beaucoup de monde.
+es.f4|Je remarque vite quand quelqu'un ne va pas bien.
+es.f5|Je ressasse ce qui pourrait mal tourner.
+es.f6|Je préfère ce que je connais déjà.
+es.f7|Je laisse mes affaires n'importe où.
+es.f8|Je préfère écouter que parler.
+es.f9|J'ai du mal à m'intéresser aux problèmes des autres.
+es.f10|Très peu de choses m'empêchent de dormir.
+es.f11|J'aime essayer des plats, des musiques ou des chemins nouveaux.
+es.f12|Je fais des plans et je les suis.
+es.f13|J'engage la conversation avec des inconnus.
+es.f14|Je cède pourvu que les autres aillent bien.
+es.f15|Mon humeur change facilement.
+es.f16|L'art et la poésie m'ennuient.
+es.f17|Je fais tout à la dernière minute.
+es.f18|Dans un grand groupe, je reste à l'écart.
+es.f19|Je dis ce que je pense même si ça blesse.
+es.f20|En cas d'urgence, je garde mon calme.
+es.o|Ouverture
+es.r|Ordre
+es.e|Extraversion
+es.a|Amabilité
+es.n|Sensibilité
+es.eres|{x}, {y}
+es.oA|Curiosité en marche
+es.oB|Les pieds sur terre
+es.rA|main ferme
+es.rB|main souple
+es.eA|voix haute
+es.eB|voix basse
+es.aA|porte ouverte
+es.aB|trait net
+es.nA|peau fine
+es.nB|pouls calme
+es.toA|Ce que vous ne comprenez pas encore vous attire. Dans une pièce fermée, vous cherchez la fente.
+es.toB|Vous faites confiance à ce que vous avez déjà éprouvé. Pendant que d'autres courent après la nouveauté, vous savez où est la clé.
+es.trA|Autour de vous, les choses finissent à leur place, et les promesses aussi.
+es.trB|Vous improvisez bien. Le plan sert jusqu'à ce que mieux se présente.
+es.teA|Les gens vous allument. Un long silence vous semble une question.
+es.teB|Vous vous rechargez en solitaire. Quand vous parlez, c'est souvent que vous avez quelque chose à dire.
+es.taA|Vous jugez une partie à l'état où elle laisse l'autre.
+es.taB|Vous préférez une vérité gênante à un faux accord.
+es.tnA|Vous sentez le temps changer avant tout le monde. C'est fatigant, et c'est aussi un signal.
+es.tnB|Quand tout tremble, c'est vous qu'on regarde.
+es.nota|C'est un jeu inspiré des cinq traits qu'étudie la psychologie. Ce n'est pas un diagnostic.
+es.fin|Le miroir reste ici. Vous, vous continuez.

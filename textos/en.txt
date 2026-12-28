@@ -1,0 +1,591 @@
+titulo|The Game Archive
+cerrar|Close
+pausa|Pause
+seguir|Continue
+saltar|Skip
+volver|Back
+listo|Done
+salir|Leave
+jugar|Play
+otra_vez|Again
+empezar_otra|Start over
+copiar|Copy
+copiado|Copied
+no_copio|Couldn't copy it automatically. Select the text and copy it.
+empezar|Enter the Archive
+seguir_historia|Continue the story
+historia|Go to the story
+nivel|Level {n}
+luces|{n} of 100 lights on
+corredor|The Archive's corridor: swipe to walk through the ten rooms
+salas|Rooms
+general|All
+vitrina|Wardrobe
+ajustes|Settings
+fichas_tienes|You have {n} tokens
+fichas_mas|+{n} tokens
+dificultad|Difficulty
+meta_puntos|Goal: {n}
+mejor|Best: {n}
+marca_nueva|New record
+como|How do you want to play?
+solo|Solo
+contra|Against the machine
+juntos|On this screen
+relevo|Taking turns
+relevo_x|Everyone plays the same challenge, one after another. Highest score wins.
+n_personas|{n} people
+n_maquinas|Machines: {n}
+rollo|Roll
+todos_saben|What almost everyone knows
+casi_nadie|What almost nobody knows
+cerrado|Opens when you reach level {n} of the story.
+comprar|Unlock everything · {x}
+comprado|Everything is unlocked. Thank you.
+donar|Donate
+jugador|Player {n}
+rival|Rival
+tu|You
+tu_nombre|Your name or nickname
+maquina|Machine
+turno_de|Turn: {x}
+mismo_reto|Everyone gets the same challenge. No peeking.
+gana_x|{x} wins
+ganaste|You won!
+perdiste|Not this time
+se_acabo|That's it
+empate|Draw
+espera_rival|Waiting for the other person to finish.
+listos|Ready?
+casi|So close
+sin_castigo|Losing costs nothing here. Try again.
+mas_facil|The next try will be a little easier. You can also go on with the story without winning.
+dejarlo|Go on with the story
+luz|Light {n} is on
+estrellas|{n} of 3 stars
+decide|You decide
+pista|Hint
+historia_en|The interface and the games are in this language. The story, the dilemmas and the trivia are in English.
+privado|The game has no accounts, asks for no data and doesn't use the internet. Your save lives on this device and belongs to you.
+marcas_x|Game and company names mentioned in the historical notes belong to their owners. This game is not affiliated with them.
+creditos|Made by One Zero · Infinite Tree\nMedellín, Colombia
+quien.b|Balatu
+quien.d|Dalia
+quien.l|Lumbre
+quien.m|Merma
+quien.t|Teo
+fin.t|Ending
+acc.izq|Left
+acc.der|Right
+acc.arr|Up
+acc.aba|Down
+acc.a|Action
+acc.b|Second action
+mod.rapido|fast
+mod.lento|slow
+mod.espejo|mirrored
+noche.t|Night shift
+noche.exp|File no. {n}
+noche.decide|The match has been played. Now decide what happens to this.
+noche.cerrado|File {n} closed
+noche.otro|Next file
+noche.pasa|Skip to the next one
+dia.t|Today's challenge
+dia.x|It's the same for everyone in the world. Days in a row: {n}.
+dia.hecho|Done. Days in a row: {n}. There's another one tomorrow.
+dia.jugar|Play today's challenge
+red.t|Two devices
+red.que|Play with someone else, each on your own device. Both must be on the same Wi-Fi network or on a phone's hotspot.
+red.nota|The connection is direct. It goes through no server and needs no internet.
+red.abrir|Open a room
+red.unirme|Join
+red.paso1|Show this code to the other person
+red.paso2|Scan the code that appears on their screen
+red.paso1b|Scan the room's code
+red.paso2b|Show this code to whoever opened the room
+red.leer|Scan with the camera
+red.pega|Or paste the code here
+red.usar|Use this code
+red.codigo|Code to share
+red.con|Connected to {x}
+red.escoge_otro|{x} is choosing the game. Hold on a moment.
+red.cortar|Disconnect
+red.nohay|This browser doesn't allow direct connections between devices. You can play on the same screen or take turns.
+red.sincamara|Couldn't use the camera. Copy the code and paste it.
+red.malcodigo|That code doesn't work. Check that it's complete.
+red.perdida|The connection was lost.
+red.salio|{x} left the game.
+red.espera|We've let them know. Starting soon.
+a.idioma|Language
+a.oir|Sound
+a.vol|Effects
+a.mus|Music
+a.vib|Vibration
+a.vib_x|On phones that have it
+a.ver|Display
+a.tema|Theme
+a.t_auto|Same as device
+a.t_claro|Light
+a.t_oscuro|Dark
+a.tam|Text size
+a.contraste|High contrast
+a.contraste_x|Removes the dot pattern and strengthens edges
+a.formas|Color-blind friendly colors
+a.formas_x|Each player also has their own shape
+a.aire|Looser text
+a.aire_x|More space between letters and lines
+a.quieto|Less motion
+a.quieto_x|Stops decorative animations
+a.jugar|Play
+a.ayuda|Assistance
+a.ayuda_x|More lives and more time, same rewards
+a.vel|Game speed
+a.botones|On-screen buttons
+a.b_auto|Automatic
+a.b_si|Always
+a.b_no|Never
+a.zurdo|Left-handed buttons
+a.zurdo_x|Swaps the buttons to the other side
+a.teclas|Keys
+a.teclas_ini|Restore the original keys
+a.partida|Your save
+a.partida_x|Take it to another device or keep it wherever you like. The file is yours.
+a.guardar|Save to a file
+a.copiar|Copy as text
+a.traer|Bring in a save
+a.traer_x|This replaces the save on this device. Choose the file or paste the text.
+a.pega|Paste the save here
+a.usar|Use this save
+a.mala|That isn't a save from the Archive.
+a.lista|Save loaded
+a.borrar|Erase everything
+a.borrar_x|This erases the progress, tokens and records on this device. It can't be undone. Settings stay.
+a.borrar_si|Yes, erase
+a.sobre|About
+a.lic|Licenses
+vitrina_x|You earn tokens by playing. Nothing here gives an advantage.
+v.sombrero|Hats
+v.abrigo|Coats
+v.compania|Companions
+v.tinta|Interface inks
+puesto|Wearing
+en_nivel|Level {n}
+en_logro|Through a secret
+faltan|You need {n} more tokens.
+logros|Achievements
+c.s.gorra|Cap
+c.s.corona|Crown
+c.s.hongo|Bowler hat
+c.s.antena|Antennae
+c.s.audifonos|Headphones
+c.s.flor|Flower
+c.s.casco|Space helmet
+c.s.barco|Paper boat
+c.s.lampara|Light bulb
+c.s.tiza|Chalk
+c.a.bermellon|Vermilion
+c.a.cobalto|Cobalt
+c.a.mostaza|Mustard
+c.a.pino|Pine
+c.a.uva|Grape
+c.a.hueso|Bone
+c.a.rosa|Pink
+c.a.noche|Night
+c.a.cielo|Sky
+c.c.perro|Dog
+c.c.robot|Robot
+c.c.bote|Boat
+c.c.arbolito|Little tree
+c.c.gata|Cat
+c.c.pelota|Ball
+c.c.marciano|Martian
+c.c.sombra|Shadow in a cap
+c.t.riso|Riso
+c.t.lima|Lime
+c.t.tango|Tango
+c.t.violeta|Violet
+c.t.ceniza|Ash
+c.t.marea|Tide
+l.primera|First light: beat a level
+l.sala|Room open: finish the clay room
+l.mitad|Half the building: reach level 50
+l.tiza|The whole chalk: finish the story
+l.luces|A hundred lights: turn them all on
+l.limpio|Steady hand: 25 levels with 3 stars
+l.perfecto|Flawless: 100 levels with 3 stars
+l.curiosa|Curiosity: play 10 different games
+l.todas|The entire Archive: play all 21
+l.lector|Readers know: open the page of all 21 games
+l.noche|First shift: close a file
+l.turno|Long shift: close 25 files
+l.jefa|Head of nights: close 100 files
+l.racha|One week: 7 daily challenges in a row
+l.dudas|Half a doubt: answer 12 dilemmas
+l.todas_dudas|A whole doubt: answer all 24 dilemmas
+l.bola|Hot table: 20,000 points in Silver Ball
+l.baldosas|Clean floor: 1,500 points in Tiles
+l.caida|All the way down: 3,000 points in Drop
+l.moda|In style: wear a hat, a coat and a companion
+l.capsula|Message sent: share your capsule
+l.secreto|The gray dot: a secret from 1980
+l.clave|The old code: up, up, down, down…
+l.lumbre|Tickles: bother Lumbre
+sec.punto.t|One Zero was here
+sec.punto.x|In 1980 a company wouldn't let its authors sign their games. One of them hid his name in a secret room, reached by carrying a gray dot. This room is for him and for everyone who never got to sign. On the wall, in chalk, someone left other names: Doc Element, Turno Cero, Run City, Like Book, Hilvana, Like Music. They say they're neighbors.
+sec.clave.t|The code still works
+sec.clave.x|Dalia looks up. "Who taught you that? No, don't tell me. Here: forty tokens, and not a word to Merma."
+sec.lumbre.t|"That is not a button"
+sec.lumbre.x|Lumbre logs seven taps. "Query: is this affection or a stress test?" She thinks it over. "I am filing it under both."
+tz.t|Chalk
+tz.listo|Turn on the last light
+tz.mensaje|Write a message (if you like)
+tz.1|Step on a line, tell a joke.
+tz.2|Jump square 7 with your eyes closed.
+tz.3|Play in silence up to 5.
+tz.4|The other person throws your stone.
+tz.5|If a dog walks by, everyone goes back to 1.
+tz.6|Heaven counts double.
+tz.7|Nobody wins until everybody wins.
+tz.8|Switch feet every round.
+tz.9|You can say sorry once and try again.
+tz.10|Whoever is losing makes up the next rule.
+tz.11|On 3 you have to say something true.
+tz.12|Play until the street lights come on.
+tz.capsula|Your capsule
+tz.enviar|Send the capsule
+tz.cambiar|Change the rules
+tz.privado|The link carries the rules, your message and your nickname. Only the person who gets it can see them.
+tz.invita|I left you a game in the Archive. You play it with chalk.
+tz.llego|Someone left you a game
+tz.de|It's from {x}, who made it up to play with you.
+tz.como|Draw the hopscotch on the ground, throw a stone and follow these rules until it gets dark.
+tz.entrar|Enter the Archive
+g.ur.n|Ur
+g.ur.l|The oldest board game whose rules we still have
+g.ur.r|Take all your pieces to the end. Roll the dice and move one piece. Land on a rival on the middle road and it starts over. On a flower nobody can touch you, and you roll again. Once per match you can use the Omen, which flips all four dice.
+g.ur.f|Around 2600 BCE · Mesopotamia
+g.ur.s|Archaeologist Leonard Woolley found the boards in the 1920s in the royal tombs of Ur, in what is now Iraq. It's a race game, a distant relative of backgammon and ludo.
+g.ur.p|We know how to play it thanks to a tablet that a scribe, Itti-Marduk-balatu, copied around 177 BCE and that Irving Finkel deciphered at the British Museum. Also, someone scratched a board into the base of a winged bull at an Assyrian palace. Probably a bored guard.
+ur.tirar|Roll
+ur.mueve|Move from square {a} to {b}
+ur.fuera|{a} still to enter, {b} home
+ur.presagio|Omen
+ur.nada|You rolled {n}: no move possible.
+ur.solo_presagio|No move possible, unless you use the Omen.
+ur.pie|Roll the dice.
+ur.presagio_pie|The dice flipped over.
+ur.come|A piece starts over.
+ur.roseta|Flower: roll again.
+g.siembra.n|Sowing
+g.siembra.l|Pick up a pile and let it go one by one
+g.siembra.r|Choose a pit on your side: its seeds are sown one by one to the right. If the last one lands in your store, you play again. If it lands in an empty pit of yours, you take the ones opposite. The golden seed is worth 3 and is always sown last.
+g.siembra.f|Over a thousand years ago · Africa and Asia
+g.siembra.s|It's known as mancala and it's played in much of Africa, Asia and the Caribbean, on wooden boards or with holes in the ground.
+g.siembra.p|"Mancala" isn't one game: it's a family of hundreds. The name comes from an Arabic word meaning to move. The boxed version sold in the United States only dates from the mid-20th century.
+si.granero|Store
+si.hoyo|Pit {n}
+si.oro|golden seed
+si.pie|Choose a pit on your side.
+si.captura|Captured {n} seeds.
+si.otra|It landed in the store: another turn.
+g.ajedrez.n|Chess
+g.ajedrez.l|Fifteen hundred years of the same fight
+g.ajedrez.r|Tap a piece, then a square. Checkmate wins. You can play ten machine levels, solve problems that are new every time, try a shuffled starting row or replay the 1912 machine's endgame.
+g.ajedrez.f|Around 600 CE · India and Persia
+g.ajedrez.s|It was born in India as chaturanga, moved on to Persia and reached Europe with the Arabs. In 1997 a computer beat the world champion in a match.
+g.ajedrez.p|The queen used to be the weakest piece: it moved one square diagonally. It became powerful around 1475, in Spain. And in 1912 the engineer Leonardo Torres Quevedo built a machine that played a rook-and-king endgame on its own, with nobody hidden inside.
+aj.jugadas|Moves
+aj.atras|Undo
+aj.girar|Flip
+aj.copiar|Copy game
+aj.p1|pawn
+aj.p2|knight
+aj.p3|bishop
+aj.p4|rook
+aj.p5|queen
+aj.p6|king
+aj.blanca|(white)
+aj.negra|(black)
+aj.blancas|white
+aj.negras|black
+aj.puede|can move here
+aj.juegan_b|White to move, mate in {n}
+aj.juegan_n|Black to move, mate in {n}
+aj.jaque|check
+aj.corona|The pawn becomes a…
+aj.enroque|To castle, tap the king and then its rook.
+aj.mirando|Looking over the game…
+aj.clave|The move that changed everything was number {n}: you played {a}, and {b} was better.
+aj.limpia|No single move of yours turned the game.
+aj.prueba|Try {x}
+aj.buscando|Looking for a new problem…
+aj.mate1|There's a mate in one.
+aj.mate2|There's a mate in two. The first move is the key.
+aj.nosale|Not that one. Look at which squares the king has left.
+aj.eran|You solved {n}.
+aj.bien|Checkmate!
+aj.torre|Checkmate with rook and king in under 50 moves.
+aj.960|The back row was drawn at random. The rules are the same.
+aj.pie|Tap a piece.
+aj.m_partida|Full game
+aj.m_960|Shuffled start
+aj.m_problema|Problems
+aj.m_torre|1912 endgame
+aj.f_mate|Checkmate
+aj.f_ahogado|Stalemate: the king isn't in check, but it can't move.
+aj.f_cincuenta|Fifty moves with no captures or pawn moves.
+aj.f_repeticion|Same position three times.
+aj.f_material|Not enough pieces left for checkmate.
+g.quince.n|Fifteen
+g.quince.l|Put the numbers in order, if you can
+g.quince.r|Tap a tile in the same row or column as the gap to slide it. Order the numbers from lowest to highest, with the gap at the end. Careful: some tables have no solution. If you think this is one of them, say so.
+g.quince.f|1880 · United States
+g.quince.s|It was a worldwide craze in 1880. Puzzle maker Sam Loyd claimed all his life that he had invented it, and offered a thousand dollars to anyone who could solve one version.
+g.quince.p|He hadn't: it seems to have been the idea of Noyes Chapman, postmaster of a small town in New York. And the prize was never at risk: that version is impossible. Exactly half of all arrangements have no solution, as had already been proved in 1879.
+qu.imposible|It's impossible
+qu.hueco|Gap
+qu.mov|Moves: {n}
+qu.fin|Solved in {n} moves.
+qu.cierto|You're right: this one has no solution. Seeing that is also winning.
+qu.falso|This one can be solved. That's 20 extra moves.
+g.bola.n|Silver Ball
+g.bola.l|The ball always drains. What counts is how long it takes
+g.bola.r|Hold and release to launch. Tap the left or right half to move the flippers. You may nudge the table, but not too much. Complete each decade's mission to travel to the next.
+g.bola.f|1931 to today · Chicago
+g.bola.s|It comes from bagatelle, a French parlor game. Flippers arrived in 1947; before that you could only launch the ball and nudge the table.
+g.bola.p|It was banned in New York from 1942 to 1976. Roger Sharpe saved it: he played in front of the city council and called where the ball would go, to prove it was skill. He got it right. Years later he said luck had helped too.
+bo.lanza|Hold and release to launch
+bo.falta|Tilt: you pushed too hard
+bo.decada|The {x}s
+bo.devuelta|Free ball
+g.pianola.n|Player Piano
+g.pianola.l|Play what's missing from the paper
+g.pianola.r|Notes come down four lanes. Tap each lane when its note reaches the line. You can also use the D, F, J and K keys. Three tears and the roll is over.
+g.pianola.f|1895 to 1930 · Fairs and parlors
+g.pianola.s|It was a piano that played itself by reading a roll of paper with holes. In the 1920s more player pianos than ordinary ones were sold in the United States.
+g.pianola.p|In 1908 the US Supreme Court ruled that a roll wasn't a copy of the music, and the law had to be changed because of it. Later Conlon Nancarrow punched rolls by hand to write music no person can play.
+g.montones.n|Heaps
+g.montones.l|Take, take, and don't get stuck with the bad one
+g.montones.r|On your turn take as many counters as you like from a single heap. In normal mode, taking the last one wins; in reverse, it loses. The lamps show each heap in binary: if they add up to zero, whoever moves is in trouble.
+g.montones.f|1901 and 1951 · Harvard and London
+g.montones.s|It's called Nim. In 1901 mathematician Charles Bouton worked out how to always win, which is why it's used to teach binary.
+g.montones.p|In 1951 a machine called Nimrod played nothing but this at the Festival of Britain. It was then taken to Berlin, where it beat West Germany's economics minister. Hardly anyone asked about the computing: they just wanted to beat it.
+mo.lamparas|Lamps
+mo.normal|taking the last one wins
+mo.reves|taking the last one loses
+mo.quitar|Take {n}
+mo.escoge|Choose counters
+mo.monton|Heap {i}: {n} counters
+mo.suma|Sum:
+mo.pie|Whoever takes the last counter wins.
+mo.pie_reves|Reversed: whoever takes the last counter loses.
+g.cuatro.n|Four
+g.cuatro.l|Four in a row, until the floor changes
+g.cuatro.r|Drop a piece into a column. Four in a row wins, in any direction. Once per match you can flip the board: everything falls the other way.
+g.cuatro.f|1974 · Though it's older
+g.cuatro.s|It became famous in 1974 with the blue plastic board and the red and yellow discs.
+g.cuatro.p|It has been solved since 1988: two people, James Allen and Victor Allis, proved separately and days apart that whoever starts in the center always wins if they make no mistakes. That's why you can flip the board here.
+cu4.voltear|Flip
+cu4.col|Column {x}, {n} pieces
+cu4.pie|Drop a piece or flip the board.
+g.rebote.n|Bounce
+g.rebote.l|Two bars, a dot and four corners
+g.rebote.r|Defend your edge. Move the bar with your finger, the mouse or the keys. If the bar is moving when it hits the ball, it adds spin. Every ten hits another ball comes in. Last one standing wins.
+g.rebote.f|1958 and 1972 · New York and California
+g.rebote.s|Atari's Pong came out in 1972 and put video games in bars. The first test machine broke down because the coin box was full.
+g.rebote.p|Fourteen years earlier, physicist William Higinbotham made tennis on an oscilloscope to entertain a laboratory's visitors. He never patented it. And Pong began as an exercise so that new hire Allan Alcorn could learn to make games.
+g.orbitas.n|Orbits
+g.orbitas.l|One button and a star that pulls
+g.orbitas.r|Your ship turns by itself. Hold the button to thrust and release it to fire. The star attracts everything, shots included. First to the goal wins.
+g.orbitas.f|1962 · Massachusetts
+g.orbitas.s|It comes from Spacewar!, made by Steve Russell and other MIT students in 1962: two ships shooting at each other around a star.
+g.orbitas.p|The sky in the background was real: Peter Samson programmed the stars with their correct brightness and called it the Expensive Planetarium, because the computer cost a fortune. Since the game was free, it ended up being used to check that new machines worked.
+g.muro.n|Wall
+g.muro.l|Break the wall before it wears you out
+g.muro.r|Move the bar and don't let the ball drop. Each special brick does something different. Finish a wall and another begins. Old trick: get the ball behind the wall.
+g.muro.f|1976 · California
+g.muro.s|Breakout, from 1976, was Pong against a wall. Steve Jobs took the job and Steve Wozniak built the prototype in four nights.
+g.muro.p|Wozniak said several things in the Apple II, such as color and sound, exist because he wanted to program that game in software. A brick wall helped design one of the first personal computers.
+mu.muro|Wall {n}
+g.culebra.n|Snake
+g.culebra.l|Eat, grow and don't bite yourself
+g.culebra.r|Swipe or use the arrows to turn. Biting yourself doesn't kill you: it cuts you, and the piece you lose stays there as an obstacle. Against other snakes, the last one standing wins.
+g.culebra.f|1976 and 1997 · Arcades and phones
+g.culebra.s|Millions met it in 1997 on Nokia phones, programmed by Taneli Armanto.
+g.culebra.p|It's twenty years older: in 1976 a machine called Blockade had two people box each other in with their tails. On the Nokia, Armanto left one extra instant before a crash so you could turn at the last moment. That's why it felt fair.
+cu.corte|Snip!
+g.llaves.n|Three Keys
+g.llaves.l|One castle, three doors and a single free hand
+g.llaves.r|Find the lost notebook. Each door opens with the key of its color, but you can only carry one thing at a time. The sword beats dragons, if you have it with you. Swipe to walk and tap to drop what you're carrying.
+g.llaves.f|1980 · Living rooms
+g.llaves.s|Adventure, from 1980, squeezed castles, dragons and keys into a tiny cartridge. Warren Robinett hid his name in it and made Easter eggs popular.
+g.llaves.p|It wasn't the first: in 2017 it came out that Starship 1, from 1977, had one nobody had seen in forty years. Atari learned about Adventure's secret room from a boy's letter, and removing it cost more than leaving it in.
+ll.abre|The door opened. The key is spent.
+ll.cerrada|It's locked. You need the key of that color.
+ll.busca|Find the lost notebook.
+ll.fin|You found the notebook. Every page is blank except one.
+ll.llave|You're carrying a key.
+ll.espada|You're carrying the sword.
+ll.punto|You're carrying… a dot?
+ll.vence|One dragon fewer.
+g.faroles.n|Lanterns
+g.faroles.l|The maze changes when you solve it
+g.faroles.r|Run through the maze and light every lantern. Four shadows chase you, and each one thinks differently. The big lantern scares them for a while. When you finish, the maze rebuilds itself.
+g.faroles.f|1980 · Japan
+g.faroles.s|It comes from Pac‑Man, which Toru Iwatani created in 1980 with people who didn't go to arcades in mind.
+g.faroles.p|The four ghosts don't chase alike: one goes straight for you, one aims ahead of you, one combines two positions, and the last loses its nerve when it gets close. And level 256 comes out broken because of a memory error: nobody had tested that far.
+fa.listo|Maze {n}
+g.bodega.n|Warehouse
+g.bodega.l|Pushing only. Almost always
+g.bodega.r|Push the crates onto the crosses. You can't pull them, except once per warehouse, with the rope. Undo as many times as you like.
+g.bodega.f|1982 · Japan
+g.bodega.s|It belongs to the family of Sokoban, created by Hiroyuki Imabayashi: a warehouse worker, some crates and no hurry at all.
+g.bodega.p|It looks like a children's game, but in 1997 it was proved that solving warehouses in general is among the hardest kinds of problem for a computer. Here every warehouse is built backwards from its solution, so it can always be done.
+be.pie|Steps: {n} · Ropes: {c}
+be.fin|Tidied in {n} steps.
+be.nojala|To pull, you need a crate behind you and space ahead.
+be.jala|Walk: the crate behind you will follow.
+be.atras|Undo
+be.cuerda|Rope
+g.minas.n|Mines
+g.minas.l|You never have to guess here
+g.minas.r|Each number says how many mines touch it. Uncover everything else. Hold, or use the button, to place flags. Every field is checked before you get it: it can always be solved by thinking.
+g.minas.f|1990 · Offices everywhere
+g.minas.s|It came with Windows from the nineties on and taught a great many people to use both mouse buttons.
+g.minas.p|The classic version sometimes forces you to guess. In 2000 Richard Kaye proved that deciding whether a board makes sense is as hard as the most famous problems in computing. There were earlier minefields too, such as Mined‑Out, from 1983.
+mi.bandera|Flag
+mi.tapada|covered
+mi.mina|mine
+mi.empieza|Uncover any square. The first one is always safe.
+mi.fin|Field cleared in {n} seconds.
+mi.fin_mal|That one gave a warning. Look at the numbers beside it.
+mi.mal|This flag is in the wrong place.
+mi.uno|The marked number already has all its mines: the rest is safe.
+mi.dos|Compare the two marked numbers: the difference tells you what's safe.
+mi.cuenta|Count the mines left: everything else is safe.
+g.baldosas.n|Tiles
+g.baldosas.l|Three pieces in view and no tricks
+g.baldosas.r|Drag the pieces onto the board. Fill a row, a column or a 3 × 3 square and it clears. Tap a piece to rotate it: each turn uses one up, and you earn them by clearing.
+g.baldosas.f|2010s · In your pocket
+g.baldosas.s|It's from the family of block-fitting games that fill phones today, with no hurry and nothing falling.
+g.baldosas.p|Those shapes are called polyominoes. Solomon Golomb named them in 1953, in a math talk. Here they come out of a shuffled bag: no piece is chosen to help you or to make you lose.
+ba.pie|Turns: {n}
+ba.sin|You have no turns left. Clear three lines to earn another.
+ba.fin|No piece fits anymore.
+g.caida.n|Drop
+g.caida.l|Hold to break. Let go to live
+g.caida.r|Hold to fall and break the colored floors. Let go before you touch the dark ones. Break many in a row and you catch fire: for a moment nothing can stop you.
+g.caida.f|Around 2018 · In line at the bank
+g.caida.s|It's one of those games you understand in a second and play with one finger. There are thousands, and most live off ads.
+g.caida.p|The name "hyper-casual" was proposed around 2017 by someone from the advertising industry, not from games. It's one of the few genres named after how it makes money.
+ca.torre|Tower {n}
+ca.sosten|Hold to fall. Let go to bounce.
+g.dilemo.n|Dilemma
+g.dilemo.l|Questions without a right answer
+g.dilemo.r|Read, decide and see what happens. There are no points and no good answers. Some dilemmas come back with one detail changed, to see whether you stand by your reason.
+g.dilemo.f|1967 · Oxford
+g.dilemo.s|The best known is the trolley problem: would you divert a trolley to save five people if one dies? Philosopher Philippa Foot posed it in 1967.
+g.dilemo.p|Foot wasn't after a trolley riddle: she was discussing medicine, and the difference between causing something and letting it happen. In 1982 Carol Gilligan showed that many people reason neither from rules nor from sums but from care, and that this isn't thinking any less.
+di.pie|Take your time.
+di.vuelve|You know this one. Something changed.
+di.igual|You stood by your decision.
+di.cambio|You decided differently this time. Which detail moved you?
+di.voces|Hear four voices
+di.ver|See my map
+di.mapa|Where you decide from
+di.c|Consequences
+di.d|Duty
+di.u|Care
+di.l|Freedom
+di.firme|You stood by your decision in {a} of {b} repeated dilemmas.
+di.nota|Based on {n} answers. It isn't a diagnosis: it's a small mirror, and it changes with you.
+di.fin|The questions stay open.
+g.ingenio.n|Wits
+g.ingenio.l|Find the hidden rule
+g.ingenio.r|There are nine squares and one is missing. Work out what changes from column to column and from row to row, and choose the missing one. Ten new questions every time.
+g.ingenio.f|1936 · England
+g.ingenio.s|Pattern-completion tests come from the matrices John Raven published in the 1930s. They're used because they don't depend on language.
+g.ingenio.p|Alfred Binet, who made the first practical test in 1905, warned that it was no good for giving anyone a fixed number. And scores rose generation after generation during the 20th century: nobody became another species, people just got used to thinking this way.
+in.pie|Which one is missing?
+in.si|That was it.
+in.no|This was changing: {x}.
+in.r_n|the number
+in.r_r|the rotation
+in.r_k|the fill
+in.r_t|the size
+in.r_f|the shape
+in.fin|You got {n} out of {t}.
+in.aviso|It shows how you did at this game today. It doesn't measure your intelligence.
+in.f0|circle
+in.f1|square
+in.f2|triangle
+in.f3|arrow
+in.f4|corner
+in.k0|empty
+in.k1|filled
+in.k2|colored
+in.t0|small
+in.t1|medium
+in.t2|large
+g.espejo.n|Mirror
+g.espejo.l|Twenty sentences and no grade
+g.espejo.r|Say how much each sentence sounds like you. At the end you'll see a drawing of five traits. Neither end is better. Nothing leaves this device.
+g.espejo.f|1936 to 1990 · A dictionary
+g.espejo.s|Psychology often describes personality with five traits: openness, order, extraversion, kindness and sensitivity. Thousands of tests use them.
+g.espejo.p|It all began with a dictionary: in 1936 Gordon Allport and Henry Odbert pulled out some eighteen thousand English words that can describe a person, and others kept grouping them until five families were left.
+es.pregunta|How much does this sound like you?
+es.pie|Don't overthink it.
+es.atras|← Previous sentence
+es.v0|Not at all
+es.v1|A little
+es.v2|Somewhat
+es.v3|Quite a lot
+es.v4|Completely
+es.f1|I get caught up in odd ideas even if they're useless.
+es.f2|I finish what I start.
+es.f3|I feel energized after a gathering with lots of people.
+es.f4|I notice quickly when someone is not OK.
+es.f5|I go over and over what might go wrong.
+es.f6|I prefer what I already know.
+es.f7|I leave my things all over the place.
+es.f8|I'd rather listen than talk.
+es.f9|I find it hard to care about other people's problems.
+es.f10|Very few things keep me up at night.
+es.f11|I like trying new food, music or routes.
+es.f12|I make plans and stick to them.
+es.f13|I start conversations with strangers.
+es.f14|I give in as long as everyone else is fine.
+es.f15|My mood changes easily.
+es.f16|Art and poetry bore me.
+es.f17|I leave everything to the last minute.
+es.f18|In a big group I stay on the edge.
+es.f19|I say what I think even if it hurts.
+es.f20|I stay calm in an emergency.
+es.o|Openness
+es.r|Order
+es.e|Extraversion
+es.a|Kindness
+es.n|Sensitivity
+es.eres|{x}, {y}
+es.oA|Curiosity in motion
+es.oB|Feet on the ground
+es.rA|firm hand
+es.rB|loose hand
+es.eA|loud voice
+es.eB|quiet voice
+es.aA|open door
+es.aB|clean edge
+es.nA|thin skin
+es.nB|steady pulse
+es.toA|You're drawn to what you don't understand yet. In a locked room, you look for the crack.
+es.toB|You trust what you've already tested. While others chase novelty, you know where the key is.
+es.trA|Things around you end up where they belong, and so do promises.
+es.trB|You improvise well. A plan is fine until something better shows up.
+es.teA|People light you up. A long silence sounds like a question to you.
+es.teB|You recharge alone. When you speak, it's usually because you have something to say.
+es.taA|You judge a match by how the other person feels afterwards.
+es.taB|You prefer an uncomfortable truth to a false agreement.
+es.tnA|You feel the weather change before anyone else. It's tiring, and it's also a warning.
+es.tnB|When everything shakes, people look at you.
+es.nota|This is a game inspired by the five traits psychology studies. It isn't a diagnosis.
+es.fin|The mirror stays here. You carry on.
