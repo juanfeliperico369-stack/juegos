@@ -27,14 +27,14 @@
 
 **Lo que se sabe.** Nació en la India como chaturanga, pasó a Persia y llegó a Europa con los árabes. En 1997 una computadora le ganó un encuentro al campeón del mundo.
 
-**Lo que casi nadie sabe.** La dama era la pieza más débil: caminaba de a una casilla en diagonal. Se volvió poderosa hacia 1475, en España. Y en 1912 el ingeniero Leonardo Torres Quevedo construyó una máquina que jugaba sola un final de torre y rey, sin nadie escondido adentro.
+**Lo que casi nadie sabe.** La dama era de las piezas más débiles: caminaba de a una casilla en diagonal. Se volvió poderosa hacia 1475, en España. Y en 1912 el ingeniero Leonardo Torres Quevedo construyó una máquina que jugaba sola un final de torre y rey, sin nadie escondido adentro.
 
 ## Quince
 *Ordena los números, si se puede* · 1880 · Estados Unidos
 
 **Cómo se juega.** Toca una pieza de la fila o la columna del hueco para correrla. Ordena los números de menor a mayor, con el hueco al final. Ojo: algunas mesas no tienen solución. Si crees que es una de esas, dilo.
 
-**Lo que se sabe.** Fue una fiebre mundial en 1880. El inventor de acertijos Sam Loyd dijo toda la vida que era suyo y ofreció mil dólares a quien resolviera una versión.
+**Lo que se sabe.** Fue una fiebre mundial en 1880. El inventor de acertijos Sam Loyd dijo durante veinte años que era suyo y ofreció mil dólares a quien resolviera una versión.
 
 **Lo que casi nadie sabe.** No era suyo: parece que lo ideó Noyes Chapman, jefe de correos de un pueblo de Nueva York. Y el premio nunca corrió peligro: esa versión es imposible. Exactamente la mitad de las mesas no tiene solución, y ya se había demostrado en 1879.
 
@@ -43,16 +43,16 @@
 
 **Cómo se juega.** Mantén y suelta para lanzar. Toca la mitad izquierda o derecha para mover las paletas. Puedes empujar la mesa, pero no mucho. Completa la misión de cada década para viajar a la siguiente.
 
-**Lo que se sabe.** Viene de la bagatela, un juego de salón francés. Las paletas llegaron en 1947; antes solo se podía lanzar y empujar la mesa.
+**Lo que se sabe.** Viene de la bagatela, un juego de salón francés. Las paletas eléctricas llegaron en 1947; antes solo se podía lanzar y empujar la mesa.
 
-**Lo que casi nadie sabe.** En Nueva York estuvo prohibido desde 1942 hasta 1976. Lo salvó Roger Sharpe, que jugó delante de los concejales y anunció por dónde iba a caer la bola para demostrar que era habilidad. Acertó. Años después dijo que también tuvo suerte.
+**Lo que casi nadie sabe.** En Nueva York estuvo prohibido desde 1942 hasta 1976. Lo salvó Roger Sharpe, que jugó delante de los concejales y anunció por dónde iba a caer la bola para demostrar que era habilidad. Acertó. Él mismo lo llamó «habilidad o intervención divina».
 
 ## Pianola
 *Toca lo que falta en el papel* · 1895 a 1930 · Ferias y salones
 
 **Cómo se juega.** Las notas bajan por cuatro carriles. Toca cada carril cuando la nota llegue a la raya. También puedes usar las teclas D, F, J y K. Con tres rasgaduras se acaba el rollo.
 
-**Lo que se sabe.** Era un piano que se tocaba solo leyendo un rollo de papel con huecos. En los años veinte se vendieron más pianolas que pianos comunes en Estados Unidos.
+**Lo que se sabe.** Era un piano que se tocaba solo leyendo un rollo de papel con huecos. En 1923, más de la mitad de los pianos vendidos en Estados Unidos eran pianolas.
 
 **Lo que casi nadie sabe.** En 1908 la Corte Suprema de Estados Unidos dijo que un rollo no era una copia de la música, y por eso hubo que cambiar la ley. Más tarde Conlon Nancarrow perforó rollos a mano para escribir música que ninguna persona puede tocar.
 
@@ -63,7 +63,7 @@
 
 **Lo que se sabe.** Se llama Nim. En 1901 el matemático Charles Bouton encontró la manera de ganar siempre, y por eso se usa para enseñar binario.
 
-**Lo que casi nadie sabe.** En 1951 una máquina llamada Nimrod se dedicó solo a este juego en el Festival de Gran Bretaña. Luego la llevaron a Berlín, donde le ganó al ministro de Economía de Alemania. Casi nadie le preguntó por la computación: solo querían ganarle.
+**Lo que casi nadie sabe.** En 1951 una máquina llamada Nimrod se dedicó solo a este juego en el Festival de Gran Bretaña. Luego la llevaron a Berlín, donde le ganó al ministro de Economía de Alemania. Le ganó tres veces seguidas.
 
 ## Cuatro
 *Cuatro en línea, hasta que el piso cambia* · 1974 · Aunque es más viejo
@@ -72,7 +72,7 @@
 
 **Lo que se sabe.** Se hizo famoso en 1974 con el tablero azul de plástico y las fichas rojas y amarillas.
 
-**Lo que casi nadie sabe.** Está resuelto desde 1988: dos personas, James Allen y Victor Allis, demostraron por separado, con días de diferencia, que quien empieza por el centro gana siempre si no se equivoca. Por eso aquí se puede voltear el tablero.
+**Lo que casi nadie sabe.** Está resuelto desde 1988: dos personas, James Allen y Victor Allis, demostraron por separado, con quince días de diferencia, que quien empieza por el centro gana siempre si no se equivoca. Por eso aquí se puede voltear el tablero.
 
 ## Rebote
 *Dos barras, un punto y cuatro esquinas* · 1958 y 1972 · Nueva York y California
@@ -126,7 +126,7 @@
 
 **Lo que se sabe.** Viene de Pac‑Man, que Toru Iwatani creó en 1980 pensando en gente que no iba a los salones de juego.
 
-**Lo que casi nadie sabe.** Los cuatro fantasmas no persiguen igual: uno va directo, otro apunta más adelante de donde estás, otro combina dos posiciones y el último se acobarda cuando se acerca. Y el nivel 256 sale partido por un error de la memoria: nunca lo probaron.
+**Lo que casi nadie sabe.** Los cuatro fantasmas no persiguen igual: uno va directo, otro apunta más adelante de donde estás, otro combina dos posiciones y el último se acobarda cuando se acerca. Y el nivel 256 sale partido por un error de la memoria: no se puede terminar.
 
 ## Bodega
 *Solo se empuja. Casi siempre* · 1982 · Japón
@@ -180,7 +180,7 @@
 
 **Lo que se sabe.** Las pruebas de completar figuras vienen de las matrices que publicó John Raven en los años treinta. Se usan porque no dependen del idioma.
 
-**Lo que casi nadie sabe.** Alfred Binet, que hizo la primera prueba práctica en 1905, advirtió que no servía para ponerle a nadie un número fijo. Y los resultados subieron generación tras generación durante el siglo XX: nadie se volvió otra especie, cambió la costumbre de pensar así.
+**Lo que casi nadie sabe.** Alfred Binet, que hizo la primera prueba práctica en 1905, protestó en 1909 contra quienes creían que la inteligencia es una cantidad fija. Y los resultados subieron generación tras generación durante el siglo XX: nadie se volvió otra especie, cambió la costumbre de pensar así.
 
 ## Espejo
 *Veinte frases y ninguna nota* · 1936 a 1990 · Un diccionario

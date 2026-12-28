@@ -147,6 +147,9 @@ a.b_no|Nunca
 a.zurdo|Botões para canhotos
 a.zurdo_x|Troca os botões de lado
 a.teclas|Teclas
+mando_si|Controle conectado
+mando_no|Controle desconectado
+mando_x|Um controle funciona assim que você o conecta. O direcional ou o analógico movem, o botão de baixo escolhe, o da direita volta e Start pausa.
 a.teclas_ini|Voltar às teclas iniciais
 a.partida|Sua partida
 a.partida_x|Leve para outro aparelho ou guarde onde quiser. O arquivo é seu.

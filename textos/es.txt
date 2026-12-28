@@ -151,6 +151,9 @@ a.b_no|Nunca
 a.zurdo|Botones para zurdos
 a.zurdo_x|Cambia los botones de lado
 a.teclas|Teclas
+mando_si|Mando conectado
+mando_no|Mando desconectado
+mando_x|Un mando de consola funciona apenas lo conectas. La cruceta o la palanca mueven, el botón de abajo escoge, el de la derecha devuelve y Start pausa.
 a.teclas_ini|Volver a las teclas iniciales
 a.partida|Tu partida
 a.partida_x|Llévala a otro equipo o guárdala donde quieras. Es un archivo tuyo.
@@ -300,7 +303,7 @@ g.ajedrez.l|Mil quinientos años de la misma pelea
 g.ajedrez.r|Toca una pieza y después la casilla. Gana quien dé jaque mate. Puedes jugar contra diez niveles de máquina, resolver problemas nuevos cada vez, probar la salida al azar o repetir el final de la máquina de 1912.
 g.ajedrez.f|Hacia el año 600 · India y Persia
 g.ajedrez.s|Nació en la India como chaturanga, pasó a Persia y llegó a Europa con los árabes. En 1997 una computadora le ganó un encuentro al campeón del mundo.
-g.ajedrez.p|La dama era la pieza más débil: caminaba de a una casilla en diagonal. Se volvió poderosa hacia 1475, en España. Y en 1912 el ingeniero Leonardo Torres Quevedo construyó una máquina que jugaba sola un final de torre y rey, sin nadie escondido adentro.
+g.ajedrez.p|La dama era de las piezas más débiles: caminaba de a una casilla en diagonal. Se volvió poderosa hacia 1475, en España. Y en 1912 el ingeniero Leonardo Torres Quevedo construyó una máquina que jugaba sola un final de torre y rey, sin nadie escondido adentro.
 aj.jugadas|Jugadas
 aj.atras|Deshacer
 aj.girar|Girar
@@ -347,7 +350,7 @@ g.quince.n|Quince
 g.quince.l|Ordena los números, si se puede
 g.quince.r|Toca una pieza de la fila o la columna del hueco para correrla. Ordena los números de menor a mayor, con el hueco al final. Ojo: algunas mesas no tienen solución. Si crees que es una de esas, dilo.
 g.quince.f|1880 · Estados Unidos
-g.quince.s|Fue una fiebre mundial en 1880. El inventor de acertijos Sam Loyd dijo toda la vida que era suyo y ofreció mil dólares a quien resolviera una versión.
+g.quince.s|Fue una fiebre mundial en 1880. El inventor de acertijos Sam Loyd dijo durante veinte años que era suyo y ofreció mil dólares a quien resolviera una versión.
 g.quince.p|No era suyo: parece que lo ideó Noyes Chapman, jefe de correos de un pueblo de Nueva York. Y el premio nunca corrió peligro: esa versión es imposible. Exactamente la mitad de las mesas no tiene solución, y ya se había demostrado en 1879.
 qu.imposible|Es imposible
 qu.hueco|Hueco
@@ -359,8 +362,8 @@ g.bola.n|Bola de Plata
 g.bola.l|La bola siempre cae. Lo que importa es cuánto se demora
 g.bola.r|Mantén y suelta para lanzar. Toca la mitad izquierda o derecha para mover las paletas. Puedes empujar la mesa, pero no mucho. Completa la misión de cada década para viajar a la siguiente.
 g.bola.f|1931 a hoy · Chicago
-g.bola.s|Viene de la bagatela, un juego de salón francés. Las paletas llegaron en 1947; antes solo se podía lanzar y empujar la mesa.
-g.bola.p|En Nueva York estuvo prohibido desde 1942 hasta 1976. Lo salvó Roger Sharpe, que jugó delante de los concejales y anunció por dónde iba a caer la bola para demostrar que era habilidad. Acertó. Años después dijo que también tuvo suerte.
+g.bola.s|Viene de la bagatela, un juego de salón francés. Las paletas eléctricas llegaron en 1947; antes solo se podía lanzar y empujar la mesa.
+g.bola.p|En Nueva York estuvo prohibido desde 1942 hasta 1976. Lo salvó Roger Sharpe, que jugó delante de los concejales y anunció por dónde iba a caer la bola para demostrar que era habilidad. Acertó. Él mismo lo llamó «habilidad o intervención divina».
 bo.lanza|Mantén y suelta para lanzar
 bo.falta|Falta: empujaste demasiado
 bo.decada|Años {x}
@@ -369,14 +372,14 @@ g.pianola.n|Pianola
 g.pianola.l|Toca lo que falta en el papel
 g.pianola.r|Las notas bajan por cuatro carriles. Toca cada carril cuando la nota llegue a la raya. También puedes usar las teclas D, F, J y K. Con tres rasgaduras se acaba el rollo.
 g.pianola.f|1895 a 1930 · Ferias y salones
-g.pianola.s|Era un piano que se tocaba solo leyendo un rollo de papel con huecos. En los años veinte se vendieron más pianolas que pianos comunes en Estados Unidos.
+g.pianola.s|Era un piano que se tocaba solo leyendo un rollo de papel con huecos. En 1923, más de la mitad de los pianos vendidos en Estados Unidos eran pianolas.
 g.pianola.p|En 1908 la Corte Suprema de Estados Unidos dijo que un rollo no era una copia de la música, y por eso hubo que cambiar la ley. Más tarde Conlon Nancarrow perforó rollos a mano para escribir música que ninguna persona puede tocar.
 g.montones.n|Montones
 g.montones.l|Quita, quita y no te quedes con la mala
 g.montones.r|En tu turno quita las fichas que quieras de un solo montón. En el modo normal gana quien quite la última; al revés, pierde. Las lámparas muestran cada montón en binario: si la suma da cero, quien juega está en problemas.
 g.montones.f|1901 y 1951 · Harvard y Londres
 g.montones.s|Se llama Nim. En 1901 el matemático Charles Bouton encontró la manera de ganar siempre, y por eso se usa para enseñar binario.
-g.montones.p|En 1951 una máquina llamada Nimrod se dedicó solo a este juego en el Festival de Gran Bretaña. Luego la llevaron a Berlín, donde le ganó al ministro de Economía de Alemania. Casi nadie le preguntó por la computación: solo querían ganarle.
+g.montones.p|En 1951 una máquina llamada Nimrod se dedicó solo a este juego en el Festival de Gran Bretaña. Luego la llevaron a Berlín, donde le ganó al ministro de Economía de Alemania. Le ganó tres veces seguidas.
 mo.lamparas|Lámparas
 mo.normal|gana quien quite la última
 mo.reves|pierde quien quite la última
@@ -391,7 +394,7 @@ g.cuatro.l|Cuatro en línea, hasta que el piso cambia
 g.cuatro.r|Suelta una ficha en una columna. Gana quien junte cuatro en línea, en cualquier dirección. Una vez por partida puedes voltear el tablero: todo cae hacia el otro lado.
 g.cuatro.f|1974 · Aunque es más viejo
 g.cuatro.s|Se hizo famoso en 1974 con el tablero azul de plástico y las fichas rojas y amarillas.
-g.cuatro.p|Está resuelto desde 1988: dos personas, James Allen y Victor Allis, demostraron por separado, con días de diferencia, que quien empieza por el centro gana siempre si no se equivoca. Por eso aquí se puede voltear el tablero.
+g.cuatro.p|Está resuelto desde 1988: dos personas, James Allen y Victor Allis, demostraron por separado, con quince días de diferencia, que quien empieza por el centro gana siempre si no se equivoca. Por eso aquí se puede voltear el tablero.
 cu4.voltear|Voltear
 cu4.col|Columna {x}, {n} fichas
 cu4.pie|Suelta una ficha o voltea el tablero.
@@ -440,7 +443,7 @@ g.faroles.l|El laberinto cambia cuando lo resuelves
 g.faroles.r|Recorre el laberinto y prende todos los faroles. Te persiguen cuatro sombras y cada una piensa distinto. El farol grande las asusta por un rato. Al terminar, el laberinto se vuelve a armar.
 g.faroles.f|1980 · Japón
 g.faroles.s|Viene de Pac‑Man, que Toru Iwatani creó en 1980 pensando en gente que no iba a los salones de juego.
-g.faroles.p|Los cuatro fantasmas no persiguen igual: uno va directo, otro apunta más adelante de donde estás, otro combina dos posiciones y el último se acobarda cuando se acerca. Y el nivel 256 sale partido por un error de la memoria: nunca lo probaron.
+g.faroles.p|Los cuatro fantasmas no persiguen igual: uno va directo, otro apunta más adelante de donde estás, otro combina dos posiciones y el último se acobarda cuando se acerca. Y el nivel 256 sale partido por un error de la memoria: no se puede terminar.
 fa.listo|Laberinto {n}
 g.bodega.n|Bodega
 g.bodega.l|Solo se empuja. Casi siempre
@@ -512,7 +515,7 @@ g.ingenio.l|Encuentra la regla escondida
 g.ingenio.r|Hay nueve cuadros y falta uno. Descubre qué cambia de una columna a otra y de una fila a otra, y escoge el que falta. Son diez preguntas nuevas cada vez.
 g.ingenio.f|1936 · Inglaterra
 g.ingenio.s|Las pruebas de completar figuras vienen de las matrices que publicó John Raven en los años treinta. Se usan porque no dependen del idioma.
-g.ingenio.p|Alfred Binet, que hizo la primera prueba práctica en 1905, advirtió que no servía para ponerle a nadie un número fijo. Y los resultados subieron generación tras generación durante el siglo XX: nadie se volvió otra especie, cambió la costumbre de pensar así.
+g.ingenio.p|Alfred Binet, que hizo la primera prueba práctica en 1905, protestó en 1909 contra quienes creían que la inteligencia es una cantidad fija. Y los resultados subieron generación tras generación durante el siglo XX: nadie se volvió otra especie, cambió la costumbre de pensar así.
 in.pie|¿Cuál falta?
 in.si|Eso era.
 in.no|Cambiaba esto: {x}.

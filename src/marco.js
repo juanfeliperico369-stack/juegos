@@ -87,8 +87,7 @@ A.jugar = (id, o = {}) => {
     for (let j = 0; j < (locales === 1 ? 2 : locales); j++) for (const acc in TECLAS[j]) if (A.teclaDe(j, acc) === e.code) { if (d.tipo === 'lienzo' || /Arrow/.test(e.code)) e.preventDefault(); return tecla(locales === 1 ? 0 : j, acc, ab); }
     if (ab && a.j.cruda?.(e.code)) e.preventDefault();
   };
-  const PAD = [[14, 'izq'], [15, 'der'], [12, 'arr'], [13, 'aba'], [0, 'a'], [1, 'b'], [2, 'b'], [5, 'a']], antes = [{}, {}, {}, {}];
-  const mando = () => { if (!navigator.getGamepads) return; const l = navigator.getGamepads(); for (let i = 0; i < 4; i++) { const p = l[i]; if (!p) continue; const j = jug === 1 || red ? 0 : Math.min(i, jug - 1), n = {}; for (const [b, ac] of PAD) if (p.buttons[b]?.pressed) n[ac] = true; if (p.axes[0] < -0.5) n.izq = true; if (p.axes[0] > 0.5) n.der = true; if (p.axes[1] < -0.5) n.arr = true; if (p.axes[1] > 0.5) n.aba = true; for (const ac of ['izq', 'der', 'arr', 'aba', 'a', 'b']) if (!!n[ac] !== !!antes[i][ac]) tecla(j, ac, !!n[ac]); if (p.buttons[9]?.pressed && !antes[i].st) pausar(); n.st = p.buttons[9]?.pressed; antes[i] = n; } };
+  a.mando = (i, acc, ab) => tecla(jug === 1 || red ? 0 : Math.min(i, jug - 1), acc, ab); // lo llama src/mando.js
   const tactil = S.aj.botones === 'si' || (S.aj.botones === 'auto' && matchMedia('(pointer: coarse)').matches);
   if (d.mandos && tactil) { const n = red ? 1 : jug; nodo.classList.add('conmandos'); if (n > 2) nodo.classList.add('cuatro'); for (let j = 0; j < n; j++) { const lista = n > 1 && d.mandosVarios ? d.mandosVarios : d.mandos; nodo.append(el('div', { class: `mandos m${j} ${S.aj.zurdo ? 'zurdo' : ''}`, style: n > 1 ? `--j:${A.colorJ(j)}` : null }, lista.map(([acc, dib]) => { const b = el('button', { class: 'mando ' + acc, 'aria-label': T('acc.' + acc) }, dib); const p = (ab) => (e) => { e.preventDefault(); Son.arranca(); if (ab) try { b.setPointerCapture(e.pointerId); } catch { /* ya soltó */ } tecla(j, acc, ab); }; b.addEventListener('pointerdown', p(true)); b.addEventListener('pointerup', p(false)); b.addEventListener('pointercancel', p(false)); b.addEventListener('contextmenu', (e) => e.preventDefault()); return b; }))); } }
 
@@ -96,14 +95,14 @@ A.jugar = (id, o = {}) => {
   const PASO = 1 / 120; let acum = 0, antesT = 0, envia = 0;
   const dibuja = () => { g.setTransform(esc, 0, 0, esc, 0, 0); if (mod === 'espejo') { g.translate(d.w, 0); g.scale(-1, 1); } a.j.pinta(g); };
   const ciclo = (t) => {
-    if (!a.vivo) return; a.raf = requestAnimationFrame(ciclo); mando(); const dt = Math.min(0.1, (t - antesT) / 1000 || 0); antesT = t; if (a.pausa) return;
+    if (!a.vivo) return; a.raf = requestAnimationFrame(ciclo); const dt = Math.min(0.1, (t - antesT) / 1000 || 0); antesT = t; if (a.pausa) return;
     if (!(vivoRed && yo === 1)) { acum += dt * vel; while (acum >= PASO) { acum -= PASO; if (!a.listo) { c.t += PASO; a.j.paso?.(PASO); } } if (vivoRed && (envia += dt) > 1 / 30) { envia = 0; red.manda({ t: 'est', e: a.j.estado() }); } } else c.t += dt;
     if (a.vivo && g) dibuja();
   };
 
   /* ---------- pausa y final ---------- */
   function pausar() {
-    if (a.pausa || a.listo || !a.vivo) return; if (red && !vivoRed && d.lan !== 'marcas') { /* en turnos la pausa solo tapa tu pantalla */ } a.pausa = true; a.abajo.forEach(x => { for (const k in x) { if (x[k]) a.j.tecla?.(0, k, false); x[k] = false; } }); if (Son.x) Son.calla();
+    if (a.pausa || a.listo || !a.vivo) return; if (red && !vivoRed && d.lan !== 'marcas') { /* en turnos la pausa solo tapa tu pantalla */ } a.abajo.forEach((x, j) => { for (const k in x) if (x[k]) tecla(j, k, false); }); a.pausa = true; if (Son.x) Son.calla();
     const sigue = () => { a.pausa = false; Son.musica(d.sala); };
     A.dialogo({ titulo: T('pausa'), clase: 'angosto', alCerrar: sigue, cuerpo: [el('p', {}, T('g.' + id + '.r'))], botones: [[T('seguir'), sigue, 'si'], red ? null : [T('empezar_otra'), () => A.jugar(id, { ...o, sinIntro: true })], [T('ajustes'), () => A.vistaAjustes(sigue)], [T('salir'), () => sal()]].filter(Boolean) });
   }

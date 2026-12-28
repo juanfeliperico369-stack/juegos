@@ -12,7 +12,7 @@ A.ROLLOS = [ // [nombre, pulsos por minuto, notas «nota octava duración»] · 
 ];
 A.leeRollo = (s) => s.split(' ').map(n => { const [, l, k, o, d] = n.match(/^([a-g])(#?)(\d)(?::([\d.]+))?$/); return [{ c: 0, d: 2, e: 4, f: 5, g: 7, a: 9, b: 11 }[l] + (k ? 1 : 0) + 12 * (+o + 1), +(d || 1)]; });
 A.juego({
-  id: 'pianola', sala: 2, tipo: 'lienzo', w: 360, h: 560, max: 1, lan: 'marcas', meta: (d) => 220 + d * 110, mandos: null,
+  id: 'pianola', pad: { 2: 'izq', 0: 'aba', 3: 'arr', 1: 'der', 5: '' }, sala: 2, tipo: 'lienzo', w: 360, h: 560, max: 1, lan: 'marcas', meta: (d) => 220 + d * 110, mandos: null,
   iniciar(c) {
     const az = c.azar, MAXR = c.ayuda ? 6 : 3, LIN = 452, tr = [0.4, 0.55, 0.7, 0.8, 0.9, 1, 1.08, 1.16, 1.24, 1.32][c.dif - 1]; let ras = MAXR, k = c.opc.rollo ?? (c.dif < 4 ? az.ent(3) : az.ent(A.ROLLOS.length)), cam = 0, sig = 0, notas = [], alto = 0, vuelta = 0, marcha = false, racha = 0, golpes = [], luz = [0, 0, 0, 0], ppm = 100;
     const cargaR = () => { const [nom, p, s] = A.ROLLOS[k % A.ROLLOS.length]; ppm = p; const l = A.leeRollo(s); let y = 0, ant = -1, mAnt = 0, car = 1; notas = l.map(([m, d], i) => { car = i === 0 ? 1 : m === mAnt ? (car + 1 + (i % 2)) % 4 : lim(car + Math.sign(m - mAnt) * (Math.abs(m - mAnt) > 4 ? 2 : 1), -1, 4); if (car < 0) car = 1 + az.ent(3); if (car > 3) car = az.ent(3); if (car === ant) car = (car + 1) % 4; ant = car; mAnt = m; const q = { m, d, y, car, ok: 0 }; y += Math.max(0.5, d); return q; }); alto = y; sig = 0; cam = -4.2; c.pie(nom); };

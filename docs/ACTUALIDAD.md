@@ -1,10 +1,10 @@
 # Reporte de actualidad · 28 de diciembre de 2026
 
-**Cómo está el proyecto:** la versión 1.0.0 se juega completa en el navegador. Falta que la jueguen personas.
+**Cómo está el proyecto:** la versión 1.1.0 se juega completa en el navegador. Falta que la jueguen personas.
 
 | Pieza | Estado |
 |---|---|
-| Juego web | 21 juegos, 100 niveles, 9 idiomas, 898 KB |
+| Juego web | 21 juegos, 100 niveles, 9 idiomas, mando de consola, 908 KB |
 | Android | APK para la página y AAB para Google Play, firmados, cerca de 400 KB |
 | PC | Armador para Windows, Mac y Linux |
 | Pruebas | Reglas y textos en verde (más de 1.400 comprobaciones); recorrido en navegador sin errores |

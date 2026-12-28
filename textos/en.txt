@@ -147,6 +147,9 @@ a.b_no|Never
 a.zurdo|Left-handed buttons
 a.zurdo_x|Swaps the buttons to the other side
 a.teclas|Keys
+mando_si|Controller connected
+mando_no|Controller disconnected
+mando_x|A game controller works as soon as you connect it. The d-pad or stick moves, the bottom button selects, the right button goes back and Start pauses.
 a.teclas_ini|Restore the original keys
 a.partida|Your save
 a.partida_x|Take it to another device or keep it wherever you like. The file is yours.
@@ -293,7 +296,7 @@ g.ajedrez.l|Fifteen hundred years of the same fight
 g.ajedrez.r|Tap a piece, then a square. Checkmate wins. You can play ten machine levels, solve problems that are new every time, try a shuffled starting row or replay the 1912 machine's endgame.
 g.ajedrez.f|Around 600 CE · India and Persia
 g.ajedrez.s|It was born in India as chaturanga, moved on to Persia and reached Europe with the Arabs. In 1997 a computer beat the world champion in a match.
-g.ajedrez.p|The queen used to be the weakest piece: it moved one square diagonally. It became powerful around 1475, in Spain. And in 1912 the engineer Leonardo Torres Quevedo built a machine that played a rook-and-king endgame on its own, with nobody hidden inside.
+g.ajedrez.p|The queen used to be one of the weakest pieces: it moved one square diagonally. It became powerful around 1475, in Spain. And in 1912 the engineer Leonardo Torres Quevedo built a machine that played a rook-and-king endgame on its own, with nobody hidden inside.
 aj.jugadas|Moves
 aj.atras|Undo
 aj.girar|Flip
@@ -340,7 +343,7 @@ g.quince.n|Fifteen
 g.quince.l|Put the numbers in order, if you can
 g.quince.r|Tap a tile in the same row or column as the gap to slide it. Order the numbers from lowest to highest, with the gap at the end. Careful: some tables have no solution. If you think this is one of them, say so.
 g.quince.f|1880 · United States
-g.quince.s|It was a worldwide craze in 1880. Puzzle maker Sam Loyd claimed all his life that he had invented it, and offered a thousand dollars to anyone who could solve one version.
+g.quince.s|It was a worldwide craze in 1880. Puzzle maker Sam Loyd claimed for twenty years that he had invented it, and offered a thousand dollars to anyone who could solve one version.
 g.quince.p|He hadn't: it seems to have been the idea of Noyes Chapman, postmaster of a small town in New York. And the prize was never at risk: that version is impossible. Exactly half of all arrangements have no solution, as had already been proved in 1879.
 qu.imposible|It's impossible
 qu.hueco|Gap
@@ -352,8 +355,8 @@ g.bola.n|Silver Ball
 g.bola.l|The ball always drains. What counts is how long it takes
 g.bola.r|Hold and release to launch. Tap the left or right half to move the flippers. You may nudge the table, but not too much. Complete each decade's mission to travel to the next.
 g.bola.f|1931 to today · Chicago
-g.bola.s|It comes from bagatelle, a French parlor game. Flippers arrived in 1947; before that you could only launch the ball and nudge the table.
-g.bola.p|It was banned in New York from 1942 to 1976. Roger Sharpe saved it: he played in front of the city council and called where the ball would go, to prove it was skill. He got it right. Years later he said luck had helped too.
+g.bola.s|It comes from bagatelle, a French parlor game. Electric flippers arrived in 1947; before that you could only launch the ball and nudge the table.
+g.bola.p|It was banned in New York from 1942 to 1976. Roger Sharpe saved it: he played in front of the city council and called where the ball would go, to prove it was skill. He got it right. He himself called it "either skill or divine intervention".
 bo.lanza|Hold and release to launch
 bo.falta|Tilt: you pushed too hard
 bo.decada|The {x}s
@@ -362,14 +365,14 @@ g.pianola.n|Player Piano
 g.pianola.l|Play what's missing from the paper
 g.pianola.r|Notes come down four lanes. Tap each lane when its note reaches the line. You can also use the D, F, J and K keys. Three tears and the roll is over.
 g.pianola.f|1895 to 1930 · Fairs and parlors
-g.pianola.s|It was a piano that played itself by reading a roll of paper with holes. In the 1920s more player pianos than ordinary ones were sold in the United States.
+g.pianola.s|It was a piano that played itself by reading a roll of paper with holes. In 1923 more than half of the pianos sold in the United States were player pianos.
 g.pianola.p|In 1908 the US Supreme Court ruled that a roll wasn't a copy of the music, and the law had to be changed because of it. Later Conlon Nancarrow punched rolls by hand to write music no person can play.
 g.montones.n|Heaps
 g.montones.l|Take, take, and don't get stuck with the bad one
 g.montones.r|On your turn take as many counters as you like from a single heap. In normal mode, taking the last one wins; in reverse, it loses. The lamps show each heap in binary: if they add up to zero, whoever moves is in trouble.
 g.montones.f|1901 and 1951 · Harvard and London
 g.montones.s|It's called Nim. In 1901 mathematician Charles Bouton worked out how to always win, which is why it's used to teach binary.
-g.montones.p|In 1951 a machine called Nimrod played nothing but this at the Festival of Britain. It was then taken to Berlin, where it beat West Germany's economics minister. Hardly anyone asked about the computing: they just wanted to beat it.
+g.montones.p|In 1951 a machine called Nimrod played nothing but this at the Festival of Britain. It was then taken to Berlin, where it beat West Germany's economics minister. It won three times in a row.
 mo.lamparas|Lamps
 mo.normal|taking the last one wins
 mo.reves|taking the last one loses
@@ -384,7 +387,7 @@ g.cuatro.l|Four in a row, until the floor changes
 g.cuatro.r|Drop a piece into a column. Four in a row wins, in any direction. Once per match you can flip the board: everything falls the other way.
 g.cuatro.f|1974 · Though it's older
 g.cuatro.s|It became famous in 1974 with the blue plastic board and the red and yellow discs.
-g.cuatro.p|It has been solved since 1988: two people, James Allen and Victor Allis, proved separately and days apart that whoever starts in the center always wins if they make no mistakes. That's why you can flip the board here.
+g.cuatro.p|It has been solved since 1988: two people, James Allen and Victor Allis, proved separately and fifteen days apart that whoever starts in the center always wins if they make no mistakes. That's why you can flip the board here.
 cu4.voltear|Flip
 cu4.col|Column {x}, {n} pieces
 cu4.pie|Drop a piece or flip the board.
@@ -433,7 +436,7 @@ g.faroles.l|The maze changes when you solve it
 g.faroles.r|Run through the maze and light every lantern. Four shadows chase you, and each one thinks differently. The big lantern scares them for a while. When you finish, the maze rebuilds itself.
 g.faroles.f|1980 · Japan
 g.faroles.s|It comes from Pac‑Man, which Toru Iwatani created in 1980 with people who didn't go to arcades in mind.
-g.faroles.p|The four ghosts don't chase alike: one goes straight for you, one aims ahead of you, one combines two positions, and the last loses its nerve when it gets close. And level 256 comes out broken because of a memory error: nobody had tested that far.
+g.faroles.p|The four ghosts don't chase alike: one goes straight for you, one aims ahead of you, one combines two positions, and the last loses its nerve when it gets close. And level 256 comes out broken because of a memory error: it can't be finished.
 fa.listo|Maze {n}
 g.bodega.n|Warehouse
 g.bodega.l|Pushing only. Almost always
@@ -505,7 +508,7 @@ g.ingenio.l|Find the hidden rule
 g.ingenio.r|There are nine squares and one is missing. Work out what changes from column to column and from row to row, and choose the missing one. Ten new questions every time.
 g.ingenio.f|1936 · England
 g.ingenio.s|Pattern-completion tests come from the matrices John Raven published in the 1930s. They're used because they don't depend on language.
-g.ingenio.p|Alfred Binet, who made the first practical test in 1905, warned that it was no good for giving anyone a fixed number. And scores rose generation after generation during the 20th century: nobody became another species, people just got used to thinking this way.
+g.ingenio.p|Alfred Binet, who made the first practical test in 1905, protested in 1909 against those who believed intelligence is a fixed quantity. And scores rose generation after generation during the 20th century: nobody became another species, people just got used to thinking this way.
 in.pie|Which one is missing?
 in.si|That was it.
 in.no|This was changing: {x}.

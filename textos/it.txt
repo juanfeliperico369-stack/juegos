@@ -147,6 +147,9 @@ a.b_no|Mai
 a.zurdo|Pulsanti per mancini
 a.zurdo_x|Sposta i pulsanti dall'altro lato
 a.teclas|Tasti
+mando_si|Controller collegato
+mando_no|Controller scollegato
+mando_x|Un controller funziona appena lo colleghi. La croce o la levetta muovono, il tasto in basso sceglie, quello a destra torna indietro e Start mette in pausa.
 a.teclas_ini|Ripristina i tasti iniziali
 a.partida|La tua partita
 a.partida_x|Portala su un altro dispositivo o conservala dove vuoi. Il file è tuo.

@@ -13,16 +13,16 @@
 > 8. Rama y PR; nunca directo a `main`, nunca `push --force`, nunca llaves ni datos personales.
 > 9. Al cerrar: plan, bitácora, este relevo, `npm run documentos && npm run todo`, y un informe de cinco a diez líneas.
 
-## Estado (28‑dic‑2026, versión 1.0.0)
-**Hecho y comprobado:** los 21 juegos abren, los cien niveles cargan, los nueve idiomas caben a 360 px, dos navegadores juegan por red local, los cuatro finales aparecen los APK compilan firmados y la versión de Linux abre. El recorrido completo está en `pruebas/navegador.mjs`.
+## Estado (28‑dic‑2026, versión 1.1.0)
+**Hecho y comprobado:** los 21 juegos abren, los cien niveles cargan, los nueve idiomas caben a 360 px, dos navegadores juegan por red local, los cuatro finales aparecen, los APK compilan firmados y la versión de Linux abre. El recorrido completo está en `pruebas/navegador.mjs`.
 
-**Hecho sin probar en la realidad:** APK en un teléfono, cámara para el QR, red local entre teléfonos, dificultad con personas, traducciones con nativos, lector de pantalla, ZIP de Windows y de Mac.
+**Hecho sin probar en la realidad:** mando de consola (solo uno simulado), APK en un teléfono, cámara para el QR, red local entre teléfonos, dificultad con personas, traducciones con nativos, lector de pantalla, ZIP de Windows y de Mac.
 
-**No existe todavía:** anuncios, compras, iOS, mando de consola, historia larga en siete idiomas.
+**No existe todavía:** anuncios, compras, iOS, historia larga en siete idiomas.
 
 ## Lo que sigue
 1. Corregir lo que diga el autor al jugar.
-2. Mando de consola en PC.
+2. Historia larga en los otros siete idiomas; después, los juegos nuevos de `docs/PROPUESTAS.md`.
 3. Cuando haya cuentas: puente `window.Tienda` en Android con `anuncio()` y `comprar()`, y `COMPRAS: true` en `src/config.js`.
 4. Auditoría con `docs/PROMPT-AUDITORIA.md`.
 

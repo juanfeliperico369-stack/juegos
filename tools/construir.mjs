@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { leeTextos, leeHistoria } from './textos.mjs';
 const R = fileURLToPath(new URL('..', import.meta.url)), L = (p) => lee(R + p, 'utf8'), arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i > 0 ? process.argv[i + 1] : d; };
-export const ORDEN = ['nucleo', 'config', 'tinta', 'sonido', 'marco', 'motor-ajedrez', 'lan', 'cosas', 'casos', ...readdirSync(R + 'src/juegos').filter(f => f.endsWith('.js')).sort().map(f => 'juegos/' + f.slice(0, -3)), 'historia', 'app'];
+export const ORDEN = ['nucleo', 'config', 'tinta', 'sonido', 'marco', 'motor-ajedrez', 'mando', 'lan', 'cosas', 'casos', ...readdirSync(R + 'src/juegos').filter(f => f.endsWith('.js')).sort().map(f => 'juegos/' + f.slice(0, -3)), 'historia', 'app'];
 export function construye(canal = 'web') {
   const v = JSON.parse(L('package.json')).version, letra = (f, n, p) => `@font-face{font-family:${n};font-weight:${p};font-display:block;src:url(data:font/woff2;base64,${lee(R + 'src/letras/' + f).toString('base64')}) format("woff2")}`;
   const letras = letra('titulo-900.woff2', 'Titulo', 900) + letra('texto-400.woff2', 'Texto', 400) + letra('texto-700.woff2', 'Texto', 700);

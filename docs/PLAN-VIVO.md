@@ -1,6 +1,6 @@
 # Plan vivo
 
-> Cada pedido con su estado: **Completado · En proceso · Pendiente · No completado** (con motivo) **· Del autor** (solo tú puedes hacerlo). Versión 1.0.0, 28‑dic‑2026.
+> Cada pedido con su estado: **Completado · En proceso · Pendiente · No completado** (con motivo) **· Del autor** (solo tú puedes hacerlo). Versión 1.1.0, 28‑dic‑2026.
 
 ## Las diez fases
 No es una línea recta: si aparece una falla o una idea mejor, se vuelve atrás.
@@ -12,7 +12,7 @@ No es una línea recta: si aparece una falla o una idea mejor, se vuelve atrás.
 | 3 | Accesibilidad | En proceso | Hecho: contraste, formas además de color, tamaño, velocidad, quietud, mando zurdo, teclado. Falta: probar con lector de pantalla y con personas |
 | 4 | Segundo desarrollo (estabilizar) | En proceso | Tus comentarios después de jugar |
 | 5 | Errores | En proceso | Las pruebas cortas pasan. Falta un teléfono real |
-| 6 | Tercer desarrollo | Pendiente | Mando de consola, logros de Steam, anuncios y compras, historia en los otros siete idiomas |
+| 6 | Tercer desarrollo | En proceso | Hecho: mando de consola. Falta: logros de Steam, anuncios y compras, historia en los otros siete idiomas |
 | 7 | Detalles | Pendiente | Sonidos por sala, más poses, más trama |
 | 8 | Optimización | En proceso | 898 KB y arranque inmediato. Falta medir en un equipo viejo |
 | 9 | Reimaginar | Pendiente | Decidir qué juego sobra y cuál falta, con lo que diga la gente |
@@ -25,6 +25,8 @@ No es una línea recta: si aparece una falla o una idea mejor, se vuelve atrás.
 | Pinball, piano, ajedrez, encajar bloques, bola que cae, rompecabezas, «Dilemo», test de personalidad e ingenio | Completado | Bola de Plata, Pianola, Ajedrez, Baldosas, Caída, Quince, Dilemo, Espejo, Ingenio |
 | Ajedrez de normal a experto | Completado | Motor propio. No se ha medido su fuerza en Elo |
 | Hasta 4 en la misma pantalla | Completado | Cuatro personas en Rebote, Órbitas y Culebra; dos en Ur, Siembra, Ajedrez, Montones y Cuatro; el resto compara marcas |
+| Mando de consola | Completado | Menús y los 21 juegos, sin configurar nada; hasta cuatro mandos en Rebote, Órbitas y Culebra. Probado con un mando simulado, no con uno real |
+| Datos históricos con fuente | Completado | Cinco se corrigieron. Dos quedan sin fuente abierta: `INVESTIGACION.md` |
 | LAN | Completado | Probado entre dos navegadores del mismo equipo. Falta entre dos teléfonos |
 | Referencia de puntaje | Completado | Meta por nivel, marca propia y estrellas |
 | Personajes de palito, estética de novela gráfica | Completado | Todo dibujado por código |
@@ -49,4 +51,4 @@ No es una línea recta: si aparece una falla o una idea mejor, se vuelve atrás.
 | Auditoría con otra IA | Pendiente | El prompt está listo |
 
 ## Sin probar
-Teléfono real · leer el QR con la cámara · dos teléfonos en el mismo Wi‑Fi · dificultad con personas · traducciones con nativos · lector de pantalla.
+Mando real · teléfono real · leer el QR con la cámara · dos teléfonos en el mismo Wi‑Fi · dificultad con personas · traducciones con nativos · lector de pantalla.

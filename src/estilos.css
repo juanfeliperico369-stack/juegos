@@ -12,6 +12,8 @@ h1:focus,h2:focus{outline:0}
 p{margin:0 0 .8em;text-wrap:pretty}
 button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+.pad :is(button,a,input,select,textarea,summary):focus{outline:4px solid var(--azul);outline-offset:3px}
+.pad .rejilla .cel:focus{outline:4px solid var(--a);outline-offset:-4px;z-index:2}
 canvas{display:block;max-width:100%}
 .b{display:inline-flex;align-items:center;justify-content:center;gap:.4em;min-height:46px;padding:.45em 1em;background:var(--hoja);border:var(--borde);border-radius:3px;font-weight:700;cursor:pointer;text-decoration:none;color:var(--tinta);text-align:center;transition:transform .08s}
 .b:active{transform:translateY(2px)}

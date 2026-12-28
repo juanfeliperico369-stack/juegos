@@ -2,7 +2,7 @@
 'use strict';
 A.PIEZAS = ['1', '11', '111', '1111', '11111', '11/11', '10/11', '110/011', '111/010', '100/111', '111/111/111', '100/100/111', '10/01', '11/10/11'].map(s => { const r = []; s.split('/').forEach((f, y) => [...f].forEach((q, x) => { if (q === '1') r.push([x, y]); })); return r; });
 A.juego({
-  id: 'baldosas', sala: 8, tipo: 'lienzo', w: 360, h: 560, max: 1, lan: 'marcas', meta: (d) => 150 + d * 90, mandos: null,
+  id: 'baldosas', pad: { 4: 'otra', 5: 'otra', 3: 'otra' }, sala: 8, tipo: 'lienzo', w: 360, h: 560, max: 1, lan: 'marcas', meta: (d) => 150 + d * 90, mandos: null,
   iniciar(c) {
     const az = c.azar, Z = 37, OX = 13.5, OY = 12, CO = ['#5542ee', '#f0623d', '#16a88c', '#e9b31c']; let tab = Array(81).fill(0), bolsa = [], mano = [], giros = c.ayuda ? 9 : 3, limp = 0, combo = 0, arr = null, sel = -1, cur = [4, 4], efe = [], flota = [];
     const gira = (p) => { const m = Math.max(...p.map(q => q[1])); return p.map(([x, y]) => [m - y, x]); }, saca = () => { if (!bolsa.length) { bolsa = az.baraja([...A.PIEZAS.keys(), ...A.PIEZAS.keys()].filter(i => c.dif > 5 || i !== 10 || az() < 0.5)); } let p = A.PIEZAS[bolsa.pop()]; for (let i = az.ent(4); i > 0; i--) p = gira(p); return { p, co: 1 + az.ent(4) }; };
@@ -16,7 +16,7 @@ A.juego({
     const enMano = (x) => lim((x / 120) | 0, 0, 2), destino = (a) => { const p = mano[a.k].p, w = Math.max(...p.map(q => q[0])) + 1, h = Math.max(...p.map(q => q[1])) + 1; return [Math.round((a.x - w * Z / 2 - OX) / Z), Math.round((a.y - a.sube - h * Z / 2 - OY) / Z)]; };
     return {
       toca(x, y, f, id, q, tipo) { if (f === 'baja' && y > 372) { const k = enMano(x); if (mano[k]) arr = { k, x, y, x0: x, y0: y, sube: tipo === 'mouse' ? 0 : 62, id }; } else if (arr && arr.id === id) { if (f === 'mueve') { arr.x = x; arr.y = y; } else { const a = arr; arr = null; if (Math.hypot(a.x - a.x0, a.y - a.y0) < 9) girar(a.k); else { const [X, Y] = destino(a); if (a.y - a.sube < 372) pon(a.k, X, Y); } } } },
-      tecla(j, a, ab) { if (!ab) return; if (sel < 0 || !mano[sel]) { const i = mano.findIndex(Boolean); if (sel < 0 || !mano[sel]) sel = i; if (a !== 'a' && !A.DIR[a]) return; } if (A.DIR[a]) { cur = [lim(cur[0] + A.DIR[a][0], 0, 8), lim(cur[1] + A.DIR[a][1], 0, 8)]; } else if (a === 'a') { if (pon(sel, ...cur)) sel = mano.findIndex(Boolean); } else girar(sel); },
+      tecla(j, a, ab) { if (!ab) return; if (a === 'otra') { for (let i = 1; i < 4; i++) if (mano[(sel + i + 3) % 3]) { sel = (sel + i + 3) % 3; return; } return; } if (sel < 0 || !mano[sel]) { const i = mano.findIndex(Boolean); if (sel < 0 || !mano[sel]) sel = i; if (a !== 'a' && !A.DIR[a]) return; } if (A.DIR[a]) { cur = [lim(cur[0] + A.DIR[a][0], 0, 8), lim(cur[1] + A.DIR[a][1], 0, 8)]; } else if (a === 'a') { if (pon(sel, ...cur)) sel = mano.findIndex(Boolean); } else girar(sel); },
       cruda(k) { const i = ['Digit1', 'Digit2', 'Digit3'].indexOf(k); if (i >= 0 && mano[i]) { sel = i; return true; } },
       paso(dt) { efe.forEach(q => q.t -= dt); efe = efe.filter(q => q.t > 0); flota.forEach(q => { q.t -= dt; q.y -= dt * 34; }); flota = flota.filter(q => q.t > 0); },
       pinta(g) {

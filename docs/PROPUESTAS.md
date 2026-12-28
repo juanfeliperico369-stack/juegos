@@ -20,7 +20,7 @@ Mi favorito es **Cien Luces**, con el subtítulo «un archivo de juegos».
 - «Lo que se sabe» y «lo que casi nadie sabe» en cada juego.
 
 ## Para la próxima versión, en orden
-1. **Mando de consola** en PC: es lo primero que va a pedir quien lo compre.
+1. ~~Mando de consola~~: hecho en la 1.1.0.
 2. **La sala de la gente:** una sala once con el juego que gane una votación.
 3. **Modo salón:** la pantalla se queda sola mostrando partidas, para bibliotecas y ferias.
 4. **Guía para profes:** una página por dilema.

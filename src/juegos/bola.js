@@ -1,7 +1,7 @@
 // BOLA DE PLATA · una mesa que cambia de década cada vez que se encienden las cuatro dianas.
 'use strict';
 A.juego({
-  id: 'bola', sala: 2, tipo: 'lienzo', w: 360, h: 560, max: 1, lan: 'marcas', meta: (d) => 1500 + d * 900, mandos: [['izq', '◣'], ['arr', '⇈'], ['der', '◢']],
+  id: 'bola', sala: 2, tipo: 'lienzo', w: 360, h: 560, max: 1, lan: 'marcas', pad: { 4: 'izq', 6: 'izq', 5: 'der', 7: 'der', 3: 'arr' }, meta: (d) => 1500 + d * 900, mandos: [['izq', '◣'], ['arr', '⇈'], ['der', '◢']],
   iniciar(c) {
     const R = 7.5, MAXB = c.ayuda ? 5 : 3, DEC = ['1947', '1956', '1968', '1977', '1986', '1992']; let quedan = MAXB, dec = 0, bolas = [], carga = null, inc = 0, falta = 0, sac = 0, tx = null, prot = 0;
     const seg = (x1, y1, x2, y2, o = {}) => ({ x1, y1, x2, y2, ...o }), arco = Array.from({ length: 25 }, (_, i) => { const a = Math.PI + i * Math.PI / 24; return [180 + Math.cos(a) * 168, 185 + Math.sin(a) * 168]; });

@@ -147,6 +147,9 @@ a.b_no|从不显示
 a.zurdo|左手按键
 a.zurdo_x|按键换到另一侧
 a.teclas|键位
+mando_si|手柄已连接
+mando_no|手柄已断开
+mando_x|手柄连接后即可使用。方向键或摇杆移动，下方按键确认，右侧按键返回，Start 键暂停。
 a.teclas_ini|恢复默认键位
 a.partida|你的存档
 a.partida_x|可以带到另一台设备，或存放在任何地方。文件归你所有。

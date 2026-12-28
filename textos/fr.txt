@@ -147,6 +147,9 @@ a.b_no|Jamais
 a.zurdo|Boutons pour gauchers
 a.zurdo_x|Change les boutons de côté
 a.teclas|Touches
+mando_si|Manette connectée
+mando_no|Manette déconnectée
+mando_x|Une manette fonctionne dès qu’elle est branchée. La croix ou le stick déplacent, le bouton du bas valide, celui de droite revient en arrière et Start met en pause.
 a.teclas_ini|Rétablir les touches d'origine
 a.partida|Votre partie
 a.partida_x|Emportez-la sur un autre appareil ou gardez-la où vous voulez. Le fichier est à vous.

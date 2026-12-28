@@ -12,6 +12,7 @@ description: Trabajar en Archivo de Juegos (repositorio juegos) - el mapa del c�
 | `src/tinta.js` | El dibujo: salas (paleta), personajes, objetos, trama, letra en lienzo |
 | `src/sonido.js` | Música y efectos generados con WebAudio |
 | `src/marco.js` | Ciclo de juego a paso fijo (1/120), mandos, pausa, resultado, jugadores |
+| `src/mando.js` | Mandos y flechas: mueve la atención por los menús y tableros (`A.enfocaHacia`) y pasa los botones al juego. Un juego cambia sus botones con `pad: { botón: 'acción' }` |
 | `src/motor-ajedrez.js` | Motor de ajedrez propio; corre en un Worker |
 | `src/lan.js` | Dos equipos en el mismo Wi-Fi: WebRTC sin servidor, con código QR o texto |
 | `src/cosas.js` | Lo que se consigue, los logros y los secretos |
