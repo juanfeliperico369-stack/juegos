@@ -1,0 +1,3 @@
+-keepclassmembers class * { @android.webkit.JavascriptInterface <methods>; }
+-keepnames class com.onezero.archivo.** { *; }
+-keepattributes SourceFile,LineNumberTable

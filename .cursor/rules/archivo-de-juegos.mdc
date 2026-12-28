@@ -1,0 +1,5 @@
+---
+description: Reglas de Archivo de Juegos
+alwaysApply: true
+---
+Lee `CLAUDE.md`, `docs/RELEVO.md` y `.agents/skills/archivo-de-juegos-desarrollo/SKILL.md` antes de cambiar algo.

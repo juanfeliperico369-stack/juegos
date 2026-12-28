@@ -1,0 +1,29 @@
+plugins { id 'com.android.application' }
+def pkg = new groovy.json.JsonSlurper().parse(file('../../package.json'))
+def partes = pkg.version.tokenize('.')*.toInteger()
+def llave = System.getenv('AJ_LLAVE')
+def completa = System.getenv('AJ_CANAL') != 'tienda'
+android {
+    bundle { language { enableSplit = false } }
+    namespace 'com.onezero.archivo'
+    compileSdk 36
+    defaultConfig {
+        // Sin el nombre comercial a propósito: el nombre puede cambiar y las copias instaladas se siguen actualizando.
+        applicationId completa ? 'com.onezero.archivo.completa' : 'com.onezero.archivo'
+        minSdk 24
+        targetSdk 36
+        versionName pkg.version
+        versionCode partes[0] * 10000 + partes[1] * 100 + partes[2]
+        resValue 'string', 'app', 'Archivo de Juegos'
+    }
+    signingConfigs {
+        // La llave nunca va en el repositorio: llega por variables de entorno (docs/legal/LLAVES-Y-SECRETOS.md).
+        if (llave) oficial { storeFile file(llave); storePassword System.getenv('AJ_CLAVE'); keyAlias System.getenv('AJ_ALIAS') ?: 'archivo'; keyPassword System.getenv('AJ_CLAVE') }
+    }
+    buildTypes {
+        debug { applicationIdSuffix '.prueba'; versionNameSuffix '-prueba' }
+        release { minifyEnabled true; shrinkResources true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'reglas.pro'; if (llave) signingConfig signingConfigs.oficial }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { checkReleaseBuilds false; checkOnly "NewApi", "InlinedApi", "MissingPermission"; abortOnError true }
+}

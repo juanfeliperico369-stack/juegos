@@ -10,6 +10,7 @@
     "canales": "node tools/construir.mjs && node tools/construir.mjs --canal tienda && node tools/construir.mjs --canal premium && node tools/construir.mjs --canal pc",
     "prueba": "node pruebas/logica.mjs && node pruebas/textos.mjs",
     "navegador": "node pruebas/navegador.mjs",
+    "documentos": "node tools/documentos.mjs",
     "todo": "node tools/todo.mjs",
     "simulacion": "node tools/simulacion.mjs"
   }
